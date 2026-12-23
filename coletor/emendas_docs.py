@@ -20,7 +20,13 @@ TERMO = {
     "03.739.004/0001-84": "Braços Abertos",
     "04.599.274/0001-08": "Ágape",
     "45.198.504/0001-04": "APAE",
-    "47.431.697/0001-19": "Santa Casa",
+    "47.431.697/0001-19": ["Santa Casa termo", "Santa Casa convênio", "Santa Casa aditivo", "Santa Casa fomento", "Santa Casa colaboração"],
+    "01.213.963/0001-36": "Fundação Carlos",
+    "47.437.371/0001-07": "Educandário",
+    "20.115.915/0001-50": "Tecendo Vidas",
+    "48.276.828/0001-01": "Benevides",
+    "24.410.707/0001-34": "Efraim",
+    "28.544.216/0003-07": "Irmã Lourdes",
     "65.058.794/0001-90": "Gumercindo",
     "47.437.751/0001-33": "Asilo São Vicente",
     "26.927.955/0001-82": "ADAMC",
@@ -86,7 +92,7 @@ def buscar(termo):
     return out
 
 
-def main():
+def entidades_emendas():
     E = json.loads((RAIZ / "dados/emendas-portal.json").read_text(encoding="utf-8"))["emendas"]
     ents = {}
     for e in E:
@@ -95,6 +101,11 @@ def main():
         if not m or FORA.search(b) or re.search(r"\d{11}", m.group(1)):
             continue
         ents[m.group(2)] = m.group(1)
+    return ents
+
+
+def main(ents=None):
+    ents = ents or entidades_emendas()
     ant = {}
     arq = RAIZ / "dados/emendas-docs.json"
     if arq.exists():
@@ -105,9 +116,16 @@ def main():
     saida = {}
     for cnpj, nome in sorted(ents.items()):
         termo = TERMO.get(cnpj) or termo_auto(nome)
-        chave = sem(termo)
-        docs = []
-        for p in buscar(termo):
+        termos = termo if isinstance(termo, list) else [termo]
+        chave = sem(re.sub(r" (termo|convênio|aditivo|fomento|colaboração)$", "", termos[0]))
+        docs, vistos = [], set()
+        achados = []
+        for t in termos:
+            for p in buscar(t):
+                if p["id"] not in vistos:
+                    vistos.add(p["id"])
+                    achados.append(p)
+        for p in achados:
             tit = html.unescape(re.sub("<[^>]+>", "", p["title"]["rendered"])).strip()
             corpo = p.get("content", {}).get("rendered", "")
             if chave not in sem(tit) and chave not in sem(html.unescape(re.sub("<[^>]+>", " ", corpo))[:3000]):
@@ -121,8 +139,8 @@ def main():
             for d, r in zip(falta, ex.map(lambda d: pdfs_da_pagina(d["url"]), falta)):
                 d["pdfs"] = r
         docs.sort(key=lambda d: d["data"])
-        saida[cnpj] = {"nome": nome, "termo": termo, "docs": docs}
-        print(f"{nome[:50]:50} {termo:30} {len(docs)}")
+        saida[cnpj] = {"nome": nome, "termo": termos[0], "docs": docs}
+        print(f"{nome[:50]:50} {termos[0]:30} {len(docs)}")
     (RAIZ / "dados/emendas-docs.json").write_text(json.dumps({"fonte": "Site da Prefeitura de Cruzeiro (cruzeiro.sp.gov.br)", "entidades": saida}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

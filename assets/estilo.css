@@ -593,3 +593,11 @@ body{padding-bottom:64px}
 .fr-ctl{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-bottom:10px}.fr-ctl .abas{margin-bottom:0}.fr-chk{display:flex;gap:8px;align-items:center;font-size:15px;cursor:pointer}.fr-chk input{width:18px;height:18px}
 .aviso-site{background:#FFF7E6;border-bottom:1px solid #F2D39B;font-size:14px;color:#5A4520}.aviso-site .wrap{padding-top:8px;padding-bottom:8px}.aviso-site a{color:#8A5A00;font-weight:600}
 .em-det h4{font-size:14px;margin:14px 0 6px}.em-det .tempo{margin-top:10px}
+.ts-barras{display:flex;align-items:flex-end;gap:4px;margin:12px 0 16px;overflow-x:auto;padding-bottom:2px}
+.ts-b{display:flex;flex-direction:column;align-items:center;min-width:34px;font-size:11px;color:var(--muted)}
+.ts-b i{display:block;width:22px;background:var(--verde);border-radius:4px 4px 0 0}
+.ts-b i.emp{background:#B9DDB0}
+.ts-v{font-size:10px;white-space:nowrap;margin-bottom:2px}.ts-a{margin-top:3px}
+.ts-sinais{margin:0 0 8px;padding:10px 14px 10px 30px;background:#FFF6E5;border:1px solid #F0D9A8;border-radius:8px;font-size:14px}
+.ts-tab{font-size:13px;margin:8px 0}
+.ts-ent h4{font-size:14px;margin:16px 0 6px}
