@@ -41,10 +41,11 @@ def mes(am):
         if h_ == "SC" and tr: D[(ym[:4], dg[:3].decode())] += 1
     return am, (C, D)
 C, D, falta = collections.Counter(), collections.Counter(), []
-with cf.ProcessPoolExecutor(4) as ex:
+with cf.ProcessPoolExecutor(6) as ex:
     for am, r in ex.map(mes, [(a, m) for a in range(2021, 2027) for m in range(1, 13) if (a, m) <= (2026, 11)]):
         if r is None: falta.append(am)
         else: C += r[0]; D += r[1]
 print("FALTA", falta)
-print("JSONC " + json.dumps(["|".join(k) + "=" + str(v) for k, v in sorted(C.items())]))
-print("JSOND " + json.dumps(["|".join(k) + "=" + str(v) for k, v in sorted(D.items()) if v > 2]))
+for nome, x in (("C", C), ("D", D)):
+    l = ["|".join(k) + "=" + str(v) for k, v in sorted(x.items()) if nome == "C" or v > 2]
+    for j in range(0, len(l), 40): print("DADO" + nome + " " + ";".join(l[j:j + 40]), flush=True)
