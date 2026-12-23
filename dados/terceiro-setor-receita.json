@@ -1,1 +1,442 @@
-{}
+{
+ "00.980.711/0001-70": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2005-08-27",
+  "abertura": "1995-12-28",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "01.213.963/0001-36": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2005-03-25",
+  "abertura": "1996-05-20",
+  "natureza": "Fundacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "03.222.678/0001-07": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "1999-06-16",
+  "abertura": "1999-06-16",
+  "natureza": "Associacao Privada",
+  "atividade": "Ensino de esportes",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "03.739.004/0001-84": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2000-03-30",
+  "abertura": "2000-03-30",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "04.599.274/0001-08": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2001-06-28",
+  "abertura": "2001-06-28",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química e grupos similares não",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "10.664.105/0001-07": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2008-11-12",
+  "abertura": "2008-11-12",
+  "natureza": "Associacao Privada",
+  "atividade": "Outras atividades esportivas não especificadas anteriormente",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "15.585.000/0001-78": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2012-04-25",
+  "abertura": "2012-04-25",
+  "natureza": "Associacao Privada",
+  "atividade": "Albergues assistenciais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "15.585.000/0002-59": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2022-08-15",
+  "abertura": "2022-08-15",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "16.913.798/0001-00": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2019-02-19",
+  "abertura": "2012-08-22",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química e grupos similares não",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "17.873.455/0001-14": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2013-03-11",
+  "abertura": "2013-03-11",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de organizações associativas ligadas à cultura e à arte",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "20.115.915/0001-50": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2014-04-07",
+  "abertura": "2014-04-07",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "21.825.790/0001-14": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2015-01-22",
+  "abertura": "2015-01-22",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades associativas não especificadas anteriormente",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "22.436.865/0001-38": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2015-04-20",
+  "abertura": "2015-04-20",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "24.410.707/0001-34": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2016-03-07",
+  "abertura": "2016-03-07",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química e grupos similares não",
+  "municipio": "LAVRINHAS",
+  "uf": "SP"
+ },
+ "26.250.206/0001-63": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2019-04-02",
+  "abertura": "2016-08-10",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades associativas não especificadas anteriormente",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "26.927.955/0001-82": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2016-12-05",
+  "abertura": "2016-12-05",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "27.568.018/0001-40": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2017-04-03",
+  "abertura": "2017-04-03",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de organizações associativas ligadas à cultura e à arte",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "27.718.941/0001-11": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2017-01-24",
+  "abertura": "2017-01-24",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "28.544.216/0003-07": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2020-07-13",
+  "abertura": "2020-07-13",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de assistência social prestadas em residências coletivas e particulares não especificadas anteriormente",
+  "municipio": "LORENA",
+  "uf": "SP"
+ },
+ "28.852.001/0001-83": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2017-10-05",
+  "abertura": "2017-10-05",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "32.247.952/0001-09": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2018-12-04",
+  "abertura": "2018-12-04",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades associativas não especificadas anteriormente",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "35.689.490/0001-60": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2019-06-06",
+  "abertura": "2019-06-06",
+  "natureza": "Associacao Privada",
+  "atividade": "Produção e promoção de eventos esportivos",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "36.760.938/0001-57": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2020-01-20",
+  "abertura": "2020-01-20",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "41.475.790/0001-49": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2020-12-23",
+  "abertura": "2020-12-23",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "45.198.504/0001-04": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "1998-07-28",
+  "abertura": "1972-05-08",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "45.387.578/0001-80": {
+  "consultado": "2026-12-23",
+  "situacao": "BAIXADA",
+  "data_situacao": "2025-02-05",
+  "abertura": "1987-02-13",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "45.388.287/0001-07": {
+  "consultado": "2026-12-23",
+  "situacao": "BAIXADA",
+  "data_situacao": "2010-07-20",
+  "abertura": "1988-10-07",
+  "natureza": "Associacao Privada",
+  "atividade": "Orfanatos",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "45.388.634/0001-00": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2005-11-03",
+  "abertura": "1989-11-16",
+  "natureza": "Entidade Sindical",
+  "atividade": "Atividades de organizações sindicais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "45.388.857/0001-69": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "1998-07-28",
+  "abertura": "1990-11-12",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "46.472.560/0001-40": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2022-04-07",
+  "abertura": "2022-04-07",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "46.706.059/0001-09": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2022-05-17",
+  "abertura": "2022-05-17",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "47.431.697/0001-19": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2003-10-04",
+  "abertura": "1971-05-18",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de atendimento em pronto-socorro e unidades hospitalares para atendimento a urgências",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "47.437.371/0001-07": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2000-07-15",
+  "abertura": "1969-08-26",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "47.437.751/0001-33": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2005-09-24",
+  "abertura": "1969-11-03",
+  "natureza": "Associacao Privada",
+  "atividade": "Instituições de longa permanência para idosos",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "48.276.828/0001-01": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "1998-07-28",
+  "abertura": "1978-01-17",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CACHOEIRA PAULISTA",
+  "uf": "SP"
+ },
+ "50.439.546/0001-11": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "1998-07-28",
+  "abertura": "1981-02-26",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de associações de defesa de direitos sociais",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "51.638.153/0001-08": {
+  "consultado": "2026-12-23",
+  "situacao": "BAIXADA",
+  "data_situacao": "2024-11-26",
+  "abertura": "1984-09-19",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "51.638.302/0001-20": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "1998-07-28",
+  "abertura": "1985-05-22",
+  "natureza": "Associacao Privada",
+  "atividade": "Educação infantil - creche",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "52.065.891/0001-68": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2023-09-04",
+  "abertura": "2023-09-04",
+  "natureza": "Associacao Privada",
+  "atividade": "Ensino de esportes",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "54.017.761/0001-85": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2024-02-22",
+  "abertura": "2024-02-22",
+  "natureza": "Associacao Privada",
+  "atividade": "Ensino de esportes",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "54.909.000/0001-38": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2024-04-26",
+  "abertura": "2024-04-26",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades de organizações associativas ligadas à cultura e à arte",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "64.018.651/0001-91": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2025-11-19",
+  "abertura": "2025-11-19",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades associativas não especificadas anteriormente",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "65.058.794/0001-90": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "1998-07-28",
+  "abertura": "1992-09-17",
+  "natureza": "Associacao Privada",
+  "atividade": "Serviços de assistência social sem alojamento",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ },
+ "66.685.600/0001-49": {
+  "consultado": "2026-12-23",
+  "situacao": "ATIVA",
+  "data_situacao": "2026-04-16",
+  "abertura": "2026-04-16",
+  "natureza": "Associacao Privada",
+  "atividade": "Atividades associativas não especificadas anteriormente",
+  "municipio": "CRUZEIRO",
+  "uf": "SP"
+ }
+}

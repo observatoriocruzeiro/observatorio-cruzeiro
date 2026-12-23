@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T16:25",
+ "atualizado": "2026-12-23T19:50",
  "fonte": "Pagamentos: TCE-SP (Prefeitura). Emendas: Portal da Transparência. Publicações: site da Prefeitura. Situação cadastral: Receita Federal (via BrasilAPI).",
  "entidades": [
   {
@@ -371,7 +371,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2003-10-04",
+    "abertura": "1971-05-18",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de atendimento em pronto-socorro e unidades hospitalares para atendimento a urgências",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -567,7 +576,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2005-03-25",
+    "abertura": "1996-05-20",
+    "natureza": "Fundacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -1366,7 +1384,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "1998-07-28",
+    "abertura": "1972-05-08",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -1808,8 +1835,22 @@
      ]
     }
    ],
-   "receita": {},
-   "sinais": []
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2017-01-24",
+    "abertura": "2017-01-24",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
+   "sinais": [
+    {
+     "tipo": "nova",
+     "texto": "Aberta em 2017 e já recebeu da Prefeitura em 2018."
+    }
+   ]
   },
   {
    "cnpj": "03.739.004/0001-84",
@@ -2232,7 +2273,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2000-03-30",
+    "abertura": "2000-03-30",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -2656,7 +2706,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2012-04-25",
+    "abertura": "2012-04-25",
+    "natureza": "Associacao Privada",
+    "atividade": "Albergues assistenciais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -2703,7 +2762,16 @@
    "total": 3062354.55,
    "emendas": [],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2020-07-13",
+    "abertura": "2020-07-13",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de assistência social prestadas em residências coletivas e particulares não especificadas anteriormente",
+    "municipio": "LORENA",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -3172,7 +3240,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2005-09-24",
+    "abertura": "1969-11-03",
+    "natureza": "Associacao Privada",
+    "atividade": "Instituições de longa permanência para idosos",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -3337,7 +3414,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2001-06-28",
+    "abertura": "2001-06-28",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química e grupos similares não",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -3634,7 +3720,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "1998-07-28",
+    "abertura": "1985-05-22",
+    "natureza": "Associacao Privada",
+    "atividade": "Educação infantil - creche",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -3756,7 +3851,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2000-07-15",
+    "abertura": "1969-08-26",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -4255,7 +4359,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "1998-07-28",
+    "abertura": "1992-09-17",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -4316,7 +4429,16 @@
    "total": 960533.59,
    "emendas": [],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "BAIXADA",
+    "data_situacao": "2024-11-26",
+    "abertura": "1984-09-19",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -4377,7 +4499,16 @@
    "total": 909490.62,
    "emendas": [],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2016-03-07",
+    "abertura": "2016-03-07",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química e grupos similares não",
+    "municipio": "LAVRINHAS",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -4473,7 +4604,16 @@
    "total": 897051.21,
    "emendas": [],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "1998-07-28",
+    "abertura": "1978-01-17",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CACHOEIRA PAULISTA",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -4727,7 +4867,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2014-04-07",
+    "abertura": "2014-04-07",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -4797,7 +4946,16 @@
     }
    ],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2019-02-19",
+    "abertura": "2012-08-22",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química e grupos similares não",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -5161,8 +5319,22 @@
      ]
     }
    ],
-   "receita": {},
-   "sinais": []
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2022-05-17",
+    "abertura": "2022-05-17",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
+   "sinais": [
+    {
+     "tipo": "nova",
+     "texto": "Aberta em 2022 e já recebeu da Prefeitura em 2023."
+    }
+   ]
   },
   {
    "cnpj": "17.873.455/0001-14",
@@ -5374,12 +5546,25 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2013-03-11",
+    "abertura": "2013-03-11",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de organizações associativas ligadas à cultura e à arte",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
      "ano": 2023,
      "texto": "Recebeu em 2023, mas não achamos termo, convocação ou chamamento publicado no site da Prefeitura em 2022 ou 2023."
+    },
+    {
+     "tipo": "nova",
+     "texto": "Aberta em 2013 e já recebeu da Prefeitura em 2013."
     }
    ]
   },
@@ -5448,7 +5633,16 @@
    "total": 250361.68,
    "emendas": [],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "BAIXADA",
+    "data_situacao": "2025-02-05",
+    "abertura": "1987-02-13",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -5667,7 +5861,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2016-12-05",
+    "abertura": "2016-12-05",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -5707,7 +5910,16 @@
    "total": 193193.72,
    "emendas": [],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "BAIXADA",
+    "data_situacao": "2010-07-20",
+    "abertura": "1988-10-07",
+    "natureza": "Associacao Privada",
+    "atividade": "Orfanatos",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -6180,7 +6392,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2020-12-23",
+    "abertura": "2020-12-23",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -6334,7 +6555,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2019-06-06",
+    "abertura": "2019-06-06",
+    "natureza": "Associacao Privada",
+    "atividade": "Produção e promoção de eventos esportivos",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -6427,7 +6657,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2019-04-02",
+    "abertura": "2016-08-10",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades associativas não especificadas anteriormente",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -6574,7 +6813,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2022-04-07",
+    "abertura": "2022-04-07",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -6618,7 +6866,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2005-11-03",
+    "abertura": "1989-11-16",
+    "natureza": "Entidade Sindical",
+    "atividade": "Atividades de organizações sindicais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -6773,7 +7030,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2020-01-20",
+    "abertura": "2020-01-20",
+    "natureza": "Associacao Privada",
+    "atividade": "Serviços de assistência social sem alojamento",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -6840,7 +7106,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2024-04-26",
+    "abertura": "2024-04-26",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de organizações associativas ligadas à cultura e à arte",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -6917,7 +7192,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "1999-06-16",
+    "abertura": "1999-06-16",
+    "natureza": "Associacao Privada",
+    "atividade": "Ensino de esportes",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7025,7 +7309,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2017-10-05",
+    "abertura": "2017-10-05",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7092,7 +7385,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2024-02-22",
+    "abertura": "2024-02-22",
+    "natureza": "Associacao Privada",
+    "atividade": "Ensino de esportes",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7143,7 +7445,16 @@
     }
    ],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "1998-07-28",
+    "abertura": "1990-11-12",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
@@ -7173,12 +7484,25 @@
    "total": 15000.0,
    "emendas": [],
    "docs": [],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2025-11-19",
+    "abertura": "2025-11-19",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades associativas não especificadas anteriormente",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": [
     {
      "tipo": "sem_termo",
      "ano": 2026,
      "texto": "Recebeu em 2026, mas não achamos termo, convocação ou chamamento publicado no site da Prefeitura em 2025 ou 2026."
+    },
+    {
+     "tipo": "nova",
+     "texto": "Aberta em 2025 e já recebeu da Prefeitura em 2026."
     }
    ]
   },
@@ -7312,7 +7636,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2005-08-27",
+    "abertura": "1995-12-28",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7431,7 +7764,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2008-11-12",
+    "abertura": "2008-11-12",
+    "natureza": "Associacao Privada",
+    "atividade": "Outras atividades esportivas não especificadas anteriormente",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7486,7 +7828,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2015-04-20",
+    "abertura": "2015-04-20",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7553,7 +7904,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2017-04-03",
+    "abertura": "2017-04-03",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de organizações associativas ligadas à cultura e à arte",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7676,7 +8036,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2018-12-04",
+    "abertura": "2018-12-04",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades associativas não especificadas anteriormente",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7806,8 +8175,22 @@
      ]
     }
    ],
-   "receita": {},
-   "sinais": []
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2023-09-04",
+    "abertura": "2023-09-04",
+    "natureza": "Associacao Privada",
+    "atividade": "Ensino de esportes",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
+   "sinais": [
+    {
+     "tipo": "nova",
+     "texto": "Aberta em 2023 e já recebeu da Prefeitura em 2024."
+    }
+   ]
   },
   {
    "cnpj": "50.439.546/0001-11",
@@ -7848,7 +8231,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "1998-07-28",
+    "abertura": "1981-02-26",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades de associações de defesa de direitos sociais",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7896,7 +8288,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2015-01-22",
+    "abertura": "2015-01-22",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades associativas não especificadas anteriormente",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   },
   {
@@ -7936,7 +8337,16 @@
      ]
     }
    ],
-   "receita": {},
+   "receita": {
+    "consultado": "2026-12-23",
+    "situacao": "ATIVA",
+    "data_situacao": "2026-04-16",
+    "abertura": "2026-04-16",
+    "natureza": "Associacao Privada",
+    "atividade": "Atividades associativas não especificadas anteriormente",
+    "municipio": "CRUZEIRO",
+    "uf": "SP"
+   },
    "sinais": []
   }
  ]
