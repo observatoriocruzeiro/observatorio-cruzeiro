@@ -430,7 +430,7 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 /* Faixa de certidões (CAUC) */
 .faixa-cauc{background:#fff;border-bottom:1px solid var(--borda)}
 .faixa-cauc .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding-top:12px;padding-bottom:12px;font-size:14px}
-.fc-tit{font-weight:700;margin-right:4px}
+.fc-tit{font-weight:700;margin-right:4px}.fc-data{font-weight:400;color:var(--muted);margin-left:4px}
 .fc-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;border:1px solid;font-weight:600;font-size:13px}
 .fc-ok{color:#1d5f12;border-color:#9fcf96;background:#eef8ec}
 .fc-pendente{color:#a3271f;border-color:#e8a29d;background:#fdecea}

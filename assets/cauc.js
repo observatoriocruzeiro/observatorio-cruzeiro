@@ -43,7 +43,7 @@
       O.municipio_detalhes, d.mudancas);
     elO.forEach(function (el) {
       var k = el.getAttribute('data-cauc-orgao'), o = O[k]; if (!o) return;
-      faixa(el, 'Certidões (CNDs) do ' + esc(o.nome), o.itens,
+      faixa(el, 'Certidões (CNDs) do ' + esc(o.nome) + ' <small class="fc-data">consulta de ' + dt(o.data_pesquisa) + '</small>', o.itens,
         'Extrato do CAUC (Tesouro Nacional) consultado em ' + dt(o.data_pesquisa) + ' pelo CNPJ do ' + esc(o.nome) + ' (' + esc(o.cnpj) + '). Esta consulta exige verificação manual, por isso é atualizada periodicamente, e não todo dia. <a href="' + esc(o.pdf) + '" rel="noopener">Ver o extrato em PDF</a>.',
         o.detalhes);
     });
