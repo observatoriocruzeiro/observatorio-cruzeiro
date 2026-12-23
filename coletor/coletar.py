@@ -831,6 +831,11 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"ERRO emendas do portal: {e}", file=sys.stderr)
         try:
+            import emendas_docs
+            emendas_docs.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO documentos das emendas: {e}", file=sys.stderr)
+        try:
             import contratos_resumo
             contratos_resumo.main()
         except Exception as e:  # noqa: BLE001

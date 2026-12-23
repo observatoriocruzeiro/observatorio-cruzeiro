@@ -40,6 +40,13 @@
     var k = datas.length ? mesesEntre(e.primeiro_recebimento, datas[0]) : 0;
     return k >= 1 ? duracao(k) + ' entre a chegada e o 1º empenho' : '';
   }
+  var PUB = {};
+  function publicacoes(e) {
+    var m = /(\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2})/.exec(e.beneficiario || ''), x = m && PUB[m[1]];
+    if (!x || !x.docs.length) return [];
+    var ini = String(e.ano || 0), fim = String((+e.exercicio || +e.ano || 9998) + 1);
+    return x.docs.filter(function (d) { var a = d.data.slice(0, 4); return a >= ini && a <= fim; });
+  }
   function iso(d) { d = String(d || ''); return /^\d{2}\/\d{2}\/\d{4}/.test(d) ? d.slice(6, 10) + '-' + d.slice(3, 5) + '-' + d.slice(0, 2) : d; }
   function br(d) { d = iso(d); return /^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4) : d; }
   function linhaDoTempo(e) {
@@ -54,13 +61,14 @@
     return '<ol class="tempo">' + passos.map(function (p) { return '<li class="' + (p.d ? 'feito' : '') + '"><span>' + esc(p.n) + '</span><b>' + (p.d ? esc(p.d) : '—') + '</b></li>'; }).join('') + '</ol>';
   }
   function detalhe(e) {
-    var emp = e.empenhos || [], oc = e.ocorrencias || [], docs = e.docs || [];
-    var nD = docs.length;
+    var emp = e.empenhos || [], oc = e.ocorrencias || [], docs = e.docs || [], pub = publicacoes(e);
+    var nD = docs.length + pub.length;
     var resumoTxt = 'Ver linha do tempo, documentos' + (emp.length ? ' e empenhos' : '');
     return '<details class="fc-detalhes em-det"><summary>' + resumoTxt + (nD ? ' (' + nD + (nD === 1 ? ' documento' : ' documentos') + ')' : '') + '</summary>' +
       linhaDoTempo(e) +
       (oc.length ? '<h4>Ocorrências registradas no portal</h4><ul class="lista-caixa">' + oc.map(function (o) { return '<li><b>' + esc(br(o.data)) + '</b> · ' + esc(o.tipo) + '<br><small>' + esc(o.texto) + '</small></li>'; }).join('') + '</ul>' : '') +
-      (nD ? '<h4>Documentos (' + nD + ')</h4><ul class="docs">' + docs.map(function (x) { return '<li><a href="' + esc(x.url) + '" rel="noopener" target="_blank">' + esc(x.nome) + '</a></li>'; }).join('') + '</ul>' : '<p class="nota-mini">Nenhum documento publicado no portal para esta emenda.</p>') +
+      (docs.length ? '<h4>Documentos do módulo de emendas (' + docs.length + ')</h4><ul class="docs">' + docs.map(function (x) { return '<li><a href="' + esc(x.url) + '" rel="noopener" target="_blank">' + esc(x.nome) + '</a></li>'; }).join('') + '</ul>' : (pub.length ? '' : '<p class="nota-mini">Nenhum documento publicado no portal para esta emenda.</p>')) +
+      (pub.length ? '<h4>Publicações da Prefeitura sobre a parceria com a entidade (' + pub.length + ')</h4><p class="nota-mini">Convocações, planos de trabalho, termos e aditivos publicados no site da Prefeitura entre ' + esc(e.ano) + ' e ' + esc((+e.exercicio || +e.ano) + 1) + '. Podem se referir a outras emendas ou repasses para a mesma entidade.</p><ul class="lista-caixa">' + pub.map(function (d) { return '<li><b>' + esc(br(d.data)) + '</b> · <a href="' + esc(d.url) + '" rel="noopener" target="_blank">' + esc(d.titulo) + '</a>' + ((d.pdfs || []).length ? '<br><small>' + d.pdfs.map(function (f) { return '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">📄 ' + esc(f.nome) + '</a>'; }).join(' · ') + '</small>' : '') + '</li>'; }).join('') + '</ul>' : '') +
       (emp.length ? '<h4>Empenhos</h4><ul class="lista-caixa">' + emp.map(linhaEmp).join('') + '</ul>' : '') +
       '</details>';
   }
@@ -153,7 +161,9 @@
     fetch('dados/emendas-portal.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { emendas: [] }; }).catch(function () { return { emendas: [] }; }),
     fetch('dados/emendas-fotos.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { fotos: {} }; }).catch(function () { return { fotos: {} }; }),
     fetch('dados/emendas-manuais.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { emendas: [] }; }).catch(function () { return { emendas: [] }; }),
-    fetch('dados/emendas-transferegov.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { planos: {} }; }).catch(function () { return { planos: {} }; })]).then(function (res) {
+    fetch('dados/emendas-transferegov.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { planos: {} }; }).catch(function () { return { planos: {} }; }),
+    fetch('dados/emendas-docs.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { entidades: {} }; }).catch(function () { return { entidades: {} }; })]).then(function (res) {
+    PUB = (res[5] && res[5].entidades) || {};
     var FOTOS = (res[2] && res[2].fotos) || {};
     var d = res[0], P = res[1].emendas || [], porNum = {}, usados = {};
     d.emendas.forEach(function (e) { if (e.numero) porNum[dig(e.numero)] = e; });

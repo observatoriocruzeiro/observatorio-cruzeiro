@@ -59,6 +59,7 @@ def credor(txt):
     """'NOME - 00.000.000/0000-00' → mantém se for CNPJ; pessoa física vira 'Pessoa física'."""
     t = str(txt or "")
     if re.search(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}", t):
+        t = re.sub(r"\s*\b\d{11}\b", "", t)  # MEI: o nome traz o CPF do titular (LGPD)
         return re.sub(r"\s+", " ", t).strip()
     return "Pessoa física" if t.strip() else ""
 

@@ -2599,7 +2599,7 @@
     {
      "empenho": "10152",
      "data": "22/11/2024",
-     "credor": "ANA CLAUDIA DA SILVA RIBEIRO 16954209856 - 35.675.934/0001-08",
+     "credor": "ANA CLAUDIA DA SILVA RIBEIRO - 35.675.934/0001-08",
      "historico": "SOLICITAÇÃO DE EMPENHO REFERENTE A CONTRATAÇÃO DE PEÇA TEATRAL, CONFORME SC 2035/2024",
      "empenhado": 5000.0,
      "liquidado": 10000.0,
@@ -2608,7 +2608,7 @@
     {
      "empenho": "11179",
      "data": "17/12/2024",
-     "credor": "ANA CLAUDIA DA SILVA RIBEIRO 16954209856 - 35.675.934/0001-08",
+     "credor": "ANA CLAUDIA DA SILVA RIBEIRO - 35.675.934/0001-08",
      "historico": "SOLICITAÇÃO DE EMPENHO REFERENTE A A CONTRATAÇÃO DE PEÇA TEATRAL , CONFORME SC 2110/2024",
      "empenhado": 5000.0,
      "liquidado": 10000.0,
@@ -16802,7 +16802,7 @@
    "tipo": "Individual (Finalidade Definida)",
    "exercicio": "2026",
    "prazo": "2026",
-   "beneficiario": "RODOLFO LUIZ DE OLIVEIRA 29184995874 - 33.734.548/0001-14",
+   "beneficiario": "RODOLFO LUIZ DE OLIVEIRA - 33.734.548/0001-14",
    "area": "Cultura",
    "lei": "Lei 5449/2024",
    "repassado": 0.0,
@@ -16814,7 +16814,7 @@
     {
      "empenho": "10792",
      "data": "20/10/2026",
-     "credor": "RODOLFO LUIZ DE OLIVEIRA 29184995874 - 33.734.548/0001-14",
+     "credor": "RODOLFO LUIZ DE OLIVEIRA - 33.734.548/0001-14",
      "historico": "Repasse para projeto de investimento da Associação Cultural VIVA DE ARTES",
      "empenhado": 10000.0,
      "liquidado": 10000.0,

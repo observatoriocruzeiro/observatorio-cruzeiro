@@ -29,6 +29,8 @@ jobs:
           python-version: "3.12"
       - name: Coletar Portal da Transparência
         run: python3 coletor/coletar.py
+      - name: Tirar CPF de nomes de MEI (LGPD)
+        run: python3 coletor/scrub_cpf.py dados arquivo
       - name: Guardar dados novos
         run: |
           git config user.name "Robô do Observatório"
@@ -59,6 +61,7 @@ jobs:
           mkdir -p _site
           cp index.html prefeitura.html educacao.html licitacoes.html casos.html controle.html agenda.html orcamento.html publicacoes.html saae.html camara.html esc.html santacasa.html emendas.html convenios.html frota.html _site/
           cp -r assets dados arquivo _site/
+          python3 coletor/scrub_cpf.py _site/dados _site/arquivo
           # Carimba a versão nos links de CSS/JS: o navegador nunca fica com a versão velha.
           V=$(git rev-parse --short HEAD)-$(date +%s)
           sed -i "s/__V__/$V/g" _site/*.html
