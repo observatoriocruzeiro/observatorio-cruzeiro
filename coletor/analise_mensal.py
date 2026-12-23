@@ -24,9 +24,10 @@ def mes(am):
     cols = [g(k) for k in ("CNES", "MUNIC_RES", "DT_SAIDA", "ESPEC", "PROC_REA", "COBRANCA", "DIAG_PRINC", "CAR_INT", "MORTE")]
     C = collections.Counter(); D = collections.Counter()
     for h, r, dt, e, p, cb, dg, ur, mo in zip(*cols):
-        ym = dt[:6].decode(); h_ = "SC" if h == SC else "VIZ" if h in VIZ else "OUT"; tr = cb == b"31"
+        ym = dt[:6].decode(); h_ = "SC" if h == SC else "LOR" if h == b"2087111" else "GUA" if h == b"2081512" else "APA" if h == b"2083051" else "OUT"; tr = cb == b"31"
         def k(n):
             C[(h_, ym, n)] += 1
+            if r == b"351340": C[(h_ + "_MOR", ym, n)] += 1
         if h_ != "OUT":
             k("n"); tr and k("transf")
             if int(e or 0) == 1: k("cir_leito"); tr and k("cir_leito_transf"); mo == b"1" and k("cir_leito_morte")
