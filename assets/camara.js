@@ -50,6 +50,58 @@
     var b = $('#cm-mais'); b.hidden = L.length <= MOSTRA; b.textContent = 'Ver mais (' + (L.length - MOSTRA) + ' restantes)';
   }
 
+
+  var CTR = {}, LIC = {};
+  function dt(d) { d = String(d || ''); return /^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4) : d; }
+  function modal(d) {
+    var m = {};
+    d.empenhos.forEach(function (e) {
+      var k = e.modalidade && !/outros|n[aã]o aplic/i.test(e.modalidade) ? e.modalidade : 'Sem modalidade informada';
+      k = k.replace(/^Inexig[ií]vel$/i, 'Inexigibilidade').replace(/^Dispensa de licita[cç][aã]o$/i, 'Dispensa de licitação');
+      m[k] = (m[k] || 0) + e.empenhado;
+    });
+    var L = Object.keys(m).map(function (k) { return { nome: k, empenhado: m[k] }; }).sort(function (a, b) { return b.empenhado - a.empenhado; });
+    var tot = L.reduce(function (t, x) { return t + x.empenhado; }, 0) || 1;
+    $('#cm-modal').innerHTML = '<ul class="cm-barras">' + L.map(function (x) {
+      return '<li><div class="cm-bl"><span>' + esc(x.nome) + '</span><b>' + curto(x.empenhado) + ' · ' + Math.round(x.empenhado / tot * 100) + '%</b></div><i style="width:' + Math.max(1, x.empenhado / L[0].empenhado * 100).toFixed(1) + '%"></i></li>';
+    }).join('') + '</ul><p class="nota-mini">"Sem modalidade informada" inclui adiantamentos, tarifas, contas de consumo e outras despesas que não passam por contratação.</p>';
+  }
+  function contratos(a) {
+    var c = CTR[a];
+    if (!c) { $('#cm-ctr-kpis').innerHTML = ''; $('#cm-ctr').innerHTML = '<p class="nota-mini">Carregando…</p>'; return; }
+    var L = c.contratos.slice().sort(function (x, y) { return String(y.assinatura).localeCompare(String(x.assinatura)); });
+    var tot = L.reduce(function (t, x) { return t + (x.valor_total || 0); }, 0), sem = L.filter(function (x) { return x.sem_licitacao; });
+    $('#cm-ctr-kpis').innerHTML = '<div class="kpi"><b>' + L.length + '</b><span>contratos</span><small>' + curto(tot) + ' no total, com aditivos</small></div>' +
+      '<div class="kpi"><b>' + sem.length + '</b><span>sem licitação</span><small>dispensa ou inexigibilidade · ' + curto(sem.reduce(function (t, x) { return t + (x.valor_total || 0); }, 0)) + '</small></div>';
+    $('#cm-ctr').innerHTML = L.length ? L.map(function (x) {
+      var aj = (x.ajustes || []).length ? '<p class="nota-mini">' + x.ajustes.length + (x.ajustes.length > 1 ? ' aditivos' : ' aditivo') + ': ' + x.ajustes.map(function (j) { return esc(j.tipo || 'ajuste') + (j.data ? ' em ' + esc(dt(j.data)) : '') + (j.valor ? ' (' + brl.format(j.valor) + ')' : ''); }).join('; ') + '</p>' : '';
+      return '<details class="contrato"><summary><div class="c-topo"><span class="c-num">Contrato ' + esc(x.numero) + '</span><span class="selo' + (x.sem_licitacao ? ' selo-sem' : '') + '">' + esc((x.modalidade || '').replace(/\s*-\s*[\d\s\/]+$/, '')) + '</span></div>' +
+        '<div class="c-linha"><div class="c-quem"><strong>' + esc(cap(x.contratado)) + '</strong><small>' + esc(x.objeto.length > 180 ? x.objeto.slice(0, 180) + '…' : x.objeto) + '</small></div>' +
+        '<div class="c-valor"><b>' + brl.format(x.valor_total || 0) + '</b><small>assinado em ' + esc(dt(x.assinatura)) + '</small></div></div></summary>' +
+        '<div class="c-corpo"><p>' + esc(x.objeto) + '</p><p class="nota-mini">Vigência: ' + esc(dt(x.inicio)) + ' a ' + esc(dt(x.fim)) + ' · Processo ' + esc(x.processo || '—') + ' · ' + esc(x.modalidade || '') + ' · Situação: ' + esc(x.situacao || '—') + (x.cnpj ? ' · CNPJ ' + esc(x.cnpj) : '') + '</p>' + aj +
+        (x.pdf ? '<p><a href="' + esc(x.pdf) + '" rel="noopener" target="_blank">📄 Ver o contrato (PDF)</a></p>' : '') + '</div></details>';
+    }).join('') : '<p class="nota-mini">Nenhum contrato publicado neste ano.</p>';
+  }
+  function licit(a) {
+    var c = LIC[a];
+    if (!c) { $('#cm-lic').innerHTML = '<p class="nota-mini">Carregando…</p>'; return; }
+    var L = c.licitacoes;
+    $('#cm-lic').innerHTML = L.length ? L.map(function (x) {
+      var venc = (x.vencedores || []).map(function (v) { return esc(cap(v.nome)) + ' (' + brl.format(v.valor) + ')'; }).join('; ');
+      var docs = (x.anexos || []).map(function (d) { return '<li><a href="' + esc(d.url) + '" rel="noopener" target="_blank">' + esc(d.nome) + '</a>' + (d.data ? ' <small>' + esc(dt(d.data)) + '</small>' : '') + '</li>'; }).join('');
+      return '<details class="contrato"><summary><div class="c-topo"><span class="c-num">' + esc(x.modalidade) + ' ' + esc(x.edital || '') + '</span><span class="selo">' + esc(x.situacao) + '</span></div>' +
+        '<div class="c-linha"><div class="c-quem"><strong>' + esc(x.objeto.length > 200 ? x.objeto.slice(0, 200) + '…' : x.objeto) + '</strong><small>Processo ' + esc(x.processo) + (x.datas && x.datas.homologacao ? ' · homologada em ' + esc(dt(x.datas.homologacao)) : '') + '</small></div>' +
+        '<div class="c-valor"><b>' + brl.format(x.valor_homologado || x.valor_estimado || 0) + '</b><small>' + (x.valor_homologado ? 'homologado' : 'estimado') + '</small></div></div></summary>' +
+        '<div class="c-corpo"><p>' + esc(x.objeto) + '</p>' + (venc ? '<p><b>Vencedores:</b> ' + venc + '</p>' : '') +
+        ((x.contratos || []).length ? '<p><b>Contrato:</b> ' + x.contratos.map(function (k) { return esc(k.numero) + ' com ' + esc(cap(k.contratado)); }).join('; ') + '</p>' : '') +
+        (docs ? '<h4>Documentos (' + x.anexos.length + ')</h4><ul class="docs">' + docs + '</ul>' : '') + '</div></details>';
+    }).join('') : '<p class="nota-mini">Nenhuma licitação publicada pela Câmara neste ano. Contratações por dispensa e inexigibilidade aparecem em Contratos.</p>';
+  }
+  function extras(a) {
+    contratos(a); licit(a);
+    if (!CTR[a]) fetch('dados/camara-contratos-' + a + '.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { contratos: [] }; }).catch(function () { return { contratos: [] }; }).then(function (d) { CTR[a] = d; if (ANO === a) contratos(a); });
+    if (!LIC[a]) fetch('dados/camara-licitacoes-' + a + '.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { licitacoes: [] }; }).catch(function () { return { licitacoes: [] }; }).then(function (d) { LIC[a] = d; if (ANO === a) licit(a); });
+  }
   function mostrar(a) {
     ANO = a; var d = D[a]; if (!d) return;
     document.querySelectorAll('[data-ano]').forEach(function (el) { el.textContent = a; });
@@ -57,7 +109,7 @@
     kpis(d);
     $('#cm-elementos').innerHTML = barraLista(d.elementos, 12);
     $('#cm-forn').innerHTML = barraLista(d.fornecedores, 12) + '<p class="nota-mini">Sem a folha de pagamento.' + (d.pessoa_fisica ? ' Pessoas físicas, somadas e sem nome: ' + curto(d.pessoa_fisica.empenhado) + '.' : '') + '</p>';
-    meses(d);
+    meses(d); modal(d); extras(a);
     MOSTRA = 40; lista();
   }
 

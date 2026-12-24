@@ -789,6 +789,18 @@ def main():
         indice(chave)
     if len(anos) == 1:
         try:
+            import camara_contratos
+            hoje = datetime.now(BRT)
+            camara_contratos.main([hoje.year - 1, hoje.year] if hoje.month == 1 else [hoje.year])
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO contratos da Câmara: {e}", file=sys.stderr)
+        if datetime.now(BRT).day == 1 or os.environ.get("VEREADORES"):
+            try:
+                import vereadores
+                vereadores.main()
+            except Exception as e:  # noqa: BLE001
+                print(f"ERRO vereadores: {e}", file=sys.stderr)
+        try:
             coletar_divida()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO dívida: {e}", file=sys.stderr)

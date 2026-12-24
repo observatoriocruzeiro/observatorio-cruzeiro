@@ -40,6 +40,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p>A Câmara aprova as leis da cidade, vota o orçamento e fiscaliza a Prefeitura. Aqui você vê quanto ela gastou, com o quê e com quem, e como falar com cada vereador.</p>
 <div class="hero-linha"><div class="ano-sel"><label for="sel-ano">Ver outro ano</label><select id="sel-ano"></select></div>
 <p class="atualizado" id="atualizado">Carregando dados…</p></div>
+<p class="hero-fonte">Fonte: dados publicados pela própria Câmara, no Portal da Transparência do município, e enviados por ela ao Tribunal de Contas (TCE-SP).</p>
 </div>
 <a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
 </div>
@@ -73,6 +74,23 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </div>
 </section>
 
+<section class="wrap sec" aria-labelledby="t-como">
+<h2 id="t-como">Como foi contratado em <span data-ano></span></h2>
+<p class="sub">Quanto a Câmara empenhou em compras e serviços por forma de contratação, sem a folha de pagamento.</p>
+<div id="cm-modal"></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-contr" id="contratos">
+<h2 id="t-contr">Contratos assinados em <span data-ano></span></h2>
+<div class="kpis" id="cm-ctr-kpis"></div>
+<div class="ctrl-lista" id="cm-ctr"></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-lic" id="licitacoes">
+<h2 id="t-lic">Licitações de <span data-ano></span></h2>
+<div class="ctrl-lista" id="cm-lic"></div>
+</section>
+
 <section class="wrap sec" aria-labelledby="t-mes">
 <h2 id="t-mes">Mês a mês em <span data-ano></span></h2>
 <div id="cm-meses"></div>
@@ -98,7 +116,9 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <section class="wrap duo" id="fonte">
 <div class="box">
 <h2>De onde vêm os números</h2>
-<p><b>Gastos:</b> arquivos de despesa que o município entrega ao Tribunal de Contas do Estado (TCE-SP), órgão Câmara Municipal. Atualizados todo dia; o TCE recebe os dados com cerca de um mês de atraso.</p>
+<p><b>Gastos (empenhos):</b> dados que a Câmara envia ao Tribunal de Contas do Estado (TCE-SP), órgão Câmara Municipal. O TCE publica com cerca de um mês de atraso.</p>
+<p><b>Contratos e licitações:</b> publicados pela Câmara no Portal da Transparência do município (entidade Câmara Municipal).</p>
+<p><b>Atualização:</b> gastos, contratos e licitações são conferidos todo dia; os contatos dos vereadores, uma vez por mês (dia 1º).</p>
 <p><b>Vereadores:</b> site da Câmara Municipal de Cruzeiro, página de cada vereador.</p>
 </div>
 <div class="box">
