@@ -193,6 +193,13 @@
     $('#ses-busca').oninput = function () { SMOSTRA = 10; sessoes(); };
     $('#ses-mais').onclick = function () { SMOSTRA += 20; sessoes(); };
   }).catch(function () {});
+
+  fetch('dados/emendas-portal.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+    var por = {};
+    (d.emendas || []).forEach(function (e) { if (e.esfera !== 'municipal') return; var a = e.exercicio || e.ano; var x = por[a] = por[a] || { n: 0, ind: 0, pago: 0 }; x.n++; x.ind += e.indicado || 0; x.pago += e.pago || 0; });
+    var anos = Object.keys(por).sort().reverse().slice(0, 2);
+    $('#cm-emi').innerHTML = anos.map(function (a) { var x = por[a]; return '<div class="kpi"><b>' + curto(x.ind) + '</b><span>indicados para ' + a + '</span><small>' + x.n + ' emendas · ' + curto(x.pago) + ' pagos até agora</small></div>'; }).join('');
+  }).catch(function () {});
   fetch('dados/camara-pessoal.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (p) { window._PES = p; pessoal(p, D[ANO]); }).catch(function () {});
   fetch('dados/vereadores.json?' + Date.now()).then(function (r) { return r.json(); }).then(vereadores).catch(function () {});
   fetch('dados/camara-anos.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (x) {
