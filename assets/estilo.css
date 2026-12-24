@@ -638,3 +638,4 @@ body{padding-bottom:64px}
 .at-det{margin-top:16px}.at-det-topo{display:flex;justify-content:space-between;align-items:center}.at-det h4{margin:16px 0 6px}.at-lista{padding-left:0;list-style:none;margin:0}.at-lista li{padding:7px 0;border-bottom:1px solid var(--linha,#eee);font-size:15px}.at-st{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:1px 7px;margin-right:4px}.at-st.ok{background:#e3f3df;color:#1d6b16}.at-st.tr{background:#fff3d6;color:#7a5a00}.at-st.arq{background:#ececea;color:#555}
 .nota-box{margin-top:18px}
 .tab-ativ tbody th,.tab-ativ thead th:first-child{position:sticky;left:0;background:#fff;z-index:1}
+#cm-estag-txt p{margin:0 0 10px}

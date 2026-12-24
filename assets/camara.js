@@ -148,6 +148,16 @@
     }).join('');
     $('#cm-pes-nota').textContent = 'Fonte: Portal da Transparência do município, remunerações da Câmara Municipal, ' + mesN + ' de ' + comp[0] + '. Remuneração bruta do mês, que pode incluir 13º, férias e outros valores eventuais. Sem nomes.';
   }
+
+  function estag(a, d) {
+    var L = (d.empenhos || []).filter(function (e) { return /INTEGRA[CÇ][AÃ]O EMPRESA ESCOLA/i.test(e.credor); });
+    var emp = L.reduce(function (s, e) { return s + (e.empenhado || 0); }, 0), pago = L.reduce(function (s, e) { return s + (e.pago || 0); }, 0);
+    $('#cm-estag-txt').innerHTML = '<p>Os estagiários <b>não aparecem</b> na lista de remunerações da Câmara: eles recebem bolsa por meio do CIEE (Centro de Integração Empresa-Escola), contratado pela Câmara. Por isso não sabemos, pelos dados públicos, <b>quantos são</b> nem em que setores ficam.</p>' +
+      '<p>O que está publicado é o contrato: <b>nº 004/2025</b>, com dispensa de licitação (processo 12/2025), assinado em 13/05/2025. O valor é de R$ 176.799,36 por 12 meses, cerca de R$ 14,7 mil por mês, e foi prorrogado até 12/05/2027 (total de R$ 354.183,36). ' +
+      (L.length ? 'Em ' + a + ', a Câmara empenhou <b>' + curto(emp) + '</b> para o CIEE e pagou ' + curto(pago) + '.' : 'Não há empenho ao CIEE nos dados de ' + a + ' até agora.') + '</p>' +
+      '<p>Pago ao CIEE, ano a ano: ' + ANOS.slice().sort().map(function (y) { var t = (D[y].empenhos || []).filter(function (e) { return /INTEGRA[CÇ][AÃ]O EMPRESA ESCOLA/i.test(e.credor); }).reduce(function (s, e) { return s + (e.pago || 0); }, 0); return y + ': ' + curto(t); }).join(' · ') + (D[ANOS.slice().sort().pop()].ate_mes < 12 ? ' (último ano até ' + MES[D[ANOS.slice().sort().pop()].ate_mes - 1] + ')' : '') + '.</p>' +
+      '<p class="nota-mini">Em 2025 a Câmara também aderiu por seis meses ao programa estadual Estágio SP, para estudantes do ensino médio (R$ 5.400). O número de estagiários pode ser pedido à Câmara pela Lei de Acesso à Informação.</p>';
+  }
   function mostrar(a) {
     ANO = a; var d = D[a]; if (!d) return;
     document.querySelectorAll('[data-ano]').forEach(function (el) { el.textContent = a; });
@@ -156,7 +166,7 @@
     $('#cm-el-pizza').innerHTML = pizza(d.elementos.map(function (x) { return { nome: x.nome, v: x.empenhado }; }), 5, curto);
     $('#cm-elementos').innerHTML = barraLista(d.elementos, 12);
     $('#cm-forn').innerHTML = barraLista(d.fornecedores, 12) + '<p class="nota-mini">Não inclui salários. ' + (d.pessoa_fisica ? 'Além das empresas, a Câmara pagou ' + curto(d.pessoa_fisica.empenhado) + ' a pessoas físicas (palestrantes, autônomos, reembolsos), em ' + d.pessoa_fisica.empenhos + ' empenhos; pela LGPD, elas não aparecem pelo nome.' : '') + '</p>';
-    meses(d); modal(d); extras(a); emiPizza();
+    meses(d); modal(d); extras(a); emiPizza(); estag(a, d);
     if (window._PES) pessoal(window._PES, d);
     MOSTRA = 40; lista();
   }
