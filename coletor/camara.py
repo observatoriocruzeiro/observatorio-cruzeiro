@@ -40,6 +40,7 @@ def processar_ano(caminho, ano):
     txt = open(caminho, encoding="latin1").read()
     emp = {}
     ate = 0
+    meses = [{"empenhado": 0.0, "liquidado": 0.0, "pago": 0.0} for _ in range(12)]
     for row in csv.DictReader(io.StringIO(txt), delimiter=";"):
         if "MARA" not in (row.get("ds_orgao") or "").upper():
             continue
@@ -47,6 +48,15 @@ def processar_ano(caminho, ano):
         nr = (row.get("nr_empenho") or "").strip()
         tp = row.get("tp_despesa") or ""
         v = num(row.get("vl_despesa"))
+        mi = int(row.get("mes_referencia") or 1) - 1
+        if tp == "Empenhado":
+            meses[mi]["empenhado"] += v
+        elif tp.startswith("Anula"):
+            meses[mi]["empenhado"] -= abs(v)
+        elif tp == "Valor Liquidado":
+            meses[mi]["liquidado"] += v
+        elif tp == "Valor Pago":
+            meses[mi]["pago"] += v
         e = emp.get(nr)
         if e is None:
             nome, tipo = credor(row)
@@ -75,6 +85,7 @@ def processar_ano(caminho, ano):
         if e["tipo"] == "PF":
             e["historico"] = ""  # o histórico de pagamento a pessoa física pode trazer nome
     tot = {k: round(sum(e[k] for e in emp.values()), 2) for k in ("empenhado", "liquidado", "pago")}
+    folha = {k: round(sum(e[k] for e in emp.values() if FOLHA.match(e["cod"])), 2) for k in ("empenhado", "liquidado", "pago")}
     por_el = defaultdict(lambda: {"empenhado": 0.0, "pago": 0.0})
     por_forn = defaultdict(lambda: {"empenhado": 0.0, "pago": 0.0, "n": 0})
     for e in emp.values():
@@ -91,7 +102,7 @@ def processar_ano(caminho, ano):
     pf = por_forn.get("Pessoa física")
     lista = [{k: e[k] for k in ("nr", "data", "credor", "elemento", "modalidade", "historico", "empenhado", "liquidado", "pago")}
              for e in sorted(emp.values(), key=lambda e: (e["data"][6:10] + e["data"][3:5] + e["data"][:2], e["nr"])) if not FOLHA.match(e["cod"]) and (e["empenhado"] or e["pago"])]
-    return {"ano": ano, "ate_mes": ate, "ate_mes_nome": MESES[ate], "total": tot, "elementos": elementos, "fornecedores": fornecedores,
+    return {"ano": ano, "ate_mes": ate, "ate_mes_nome": MESES[ate], "total": tot, "folha": folha, "meses": [{k: round(v, 2) for k, v in m.items()} for m in meses[:ate]], "elementos": elementos, "fornecedores": fornecedores,
             "pessoa_fisica": {"empenhado": round(pf["empenhado"], 2), "pago": round(pf["pago"], 2), "empenhos": pf["n"]} if pf else None,
             "empenhos": lista,
             "fonte": "TCE-SP, Portal da Transparência Municipal (arquivo de despesas do município, órgão Câmara Municipal)"}

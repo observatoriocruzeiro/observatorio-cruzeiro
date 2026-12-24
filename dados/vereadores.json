@@ -1,0 +1,143 @@
+{
+ "atualizado": "2026-12-24",
+ "fonte": "Site da Câmara Municipal de Cruzeiro (página Vereadores e página de cada vereador)",
+ "camara": {
+  "telefone": "(12) 3143-7591",
+  "email": "comunicacao@cmcruzeiro.sp.gov.br",
+  "endereco": "Av. Major Novaes, 499 – Centro, Cruzeiro/SP, 12701-330",
+  "horario": "8h às 18h",
+  "site": "https://www.cmcruzeiro.sp.gov.br/"
+ },
+ "vereadores": [
+  {
+   "nome": "Paulo Filipe",
+   "completo": "Paulo Filipe da Silva Almeida",
+   "partido": "UNIÃO",
+   "mesa": "Presidente",
+   "email": "",
+   "celular": "(12) 98176-1048",
+   "rede": "https://www.instagram.com/paulofilipecrz/",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/paulo-silva-sp-817"
+  },
+  {
+   "nome": "Sergio Antonio",
+   "completo": "Sérgio Antônio dos Santos",
+   "partido": "MDB",
+   "mesa": "Vice-presidente",
+   "email": "sergiosantos@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/sergio-antonio-sp-918"
+  },
+  {
+   "nome": "Masulck",
+   "completo": "Douglas Duarte Masulck",
+   "partido": "NOVO",
+   "mesa": "1º Secretário",
+   "email": "douglasmasulck@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/masulck-sp-563"
+  },
+  {
+   "nome": "Anderson Ferrer",
+   "completo": "Anderson Ferrer Pereira",
+   "partido": "PSD",
+   "mesa": "2º Secretário",
+   "email": "andersonferrer@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/anderson-ferrer-sp-636"
+  },
+  {
+   "nome": "Avelar",
+   "completo": "Carlos Eduardo Avelar de Barros",
+   "partido": "PL",
+   "mesa": "",
+   "email": "carlosavelar@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "https://www.instagram.com/eduardoavelarcrz/",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/avelar-sp-921"
+  },
+  {
+   "nome": "Babu Branco",
+   "completo": "José Marcos de Paiva Branco",
+   "partido": "PSD",
+   "mesa": "",
+   "email": "babubranco@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/babu-branco-sp-856"
+  },
+  {
+   "nome": "Du Ferreira",
+   "completo": "Carlos Eduardo de Oliveira Ferreira",
+   "partido": "UNIÃO",
+   "mesa": "",
+   "email": "duferreira@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/du-ferreira-sp-517"
+  },
+  {
+   "nome": "Edson Coutinho",
+   "completo": "Edson de Oliveira Coutinho",
+   "partido": "UNIÃO",
+   "mesa": "",
+   "email": "edsoncoutinho@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/edson-coutinho-sp-140"
+  },
+  {
+   "nome": "Eunice Nascimento",
+   "completo": "Eunice de Cássia Nascimento",
+   "partido": "PL",
+   "mesa": "",
+   "email": "eunice@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/eunice-nascimento-sp-122"
+  },
+  {
+   "nome": "Higmar Lopes",
+   "completo": "Higmar da Silva Lopes",
+   "partido": "NOVO",
+   "mesa": "",
+   "email": "",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/higmar-lopes-sp-392"
+  },
+  {
+   "nome": "Juninho Bibi",
+   "completo": "Ademilson F. M. Junior",
+   "partido": "PL",
+   "mesa": "",
+   "email": "ademilsonjunior@cmcruzeiro.sp.gov.br",
+   "celular": "(12) 98829-9779",
+   "rede": "https://www.instagram.com/juninho_bibi/",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/juninho-bibi-sp-209"
+  },
+  {
+   "nome": "Marinho da Marron",
+   "completo": "Marinho da Marron",
+   "partido": "REPUBLICANOS",
+   "mesa": "",
+   "email": "",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/marinho-sp-323"
+  },
+  {
+   "nome": "Tatiana Silva",
+   "completo": "Tatiana A. do Nascimento",
+   "partido": "PSD",
+   "mesa": "",
+   "email": "tatianasilva@cmcruzeiro.sp.gov.br",
+   "celular": "",
+   "rede": "",
+   "pagina": "https://www.cmcruzeiro.sp.gov.br/index.php/mesa-diretora-vereadores/tatiana-silva"
+  }
+ ]
+}
