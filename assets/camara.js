@@ -228,4 +228,74 @@
     $('#cm-todos').onclick = function () { ABERTO = true; lista(); };
     mostrar(+sel.value);
   }).catch(function (e) { console.error(e); });
+
+  // ===== Atividade legislativa (Sem Papel) =====
+  var AT = null, RIM = 20;
+  var SP = 'https://cruzeiro.camarasempapel.com.br';
+  function spLink(x, tipo) { return SP + '/spl/processo.aspx?id=' + x.id + '&tipo=' + tipo + '&ano_proposicao=' + x.ano; }
+  function spDoc(id) { return SP + '/Sistema/Protocolo/Processo2/Digital.aspx?id=' + id; }
+  function autores(au) { return au.map(function (a) { return esc(AT.autores[a] || ''); }).join(', '); }
+  function cx(t) { return esc(cap(t)); }
+  function atividade() {
+    var sel = $('#at-ano').value, anos = sel === 'ambos' ? ['2025', '2026'] : [sel];
+    $('#at-ano-rot').textContent = sel === 'ambos' ? '2025 e 2026' : sel;
+    var V = [];
+    for (var a = 0; a <= 13; a++) {
+      var c = AT.contagem[a]; if (!c) continue;
+      var t = { a: a, IND: 0, REQ: 0, RI: 0, RIr: 0, PL: 0, PLa: 0, PDL: 0, PES: 0 };
+      anos.forEach(function (y) { var o = c[y] || {}; for (var k in t) if (k !== 'a') t[k] += o[k] || 0; });
+      if (t.IND + t.REQ + t.RI + t.PL + t.PDL + t.PES) V.push(t);
+    }
+    V.sort(function (x, y) { return (y.PL + y.RI + y.IND + y.REQ) - (x.PL + x.RI + x.IND + x.REQ); });
+    var h = '<thead><tr><th>Vereador</th><th>Indicações</th><th>Requerimentos</th><th>Req. de informação</th><th>Projetos de lei <small>(aprovados)</small></th><th>Decretos legislativos</th><th>Votos de pesar</th></tr></thead><tbody>';
+    h += V.map(function (t) {
+      return '<tr><th><button type="button" class="link-btn" data-at="' + t.a + '">' + esc(AT.autores[t.a]) + '</button>' + (t.a === 13 ? ' <small>(até 2025)</small>' : '') + '</th><td>' + t.IND + '</td><td>' + t.REQ + '</td><td>' + t.RI + (t.RI ? ' <small>(' + t.RIr + ' com resposta)</small>' : '') + '</td><td>' + t.PL + (t.PL ? ' <small>(' + t.PLa + ')</small>' : '') + '</td><td>' + t.PDL + '</td><td>' + t.PES + '</td></tr>';
+    }).join('') + '</tbody>';
+    $('#at-tab').innerHTML = h;
+    $('#at-tab').querySelectorAll('[data-at]').forEach(function (b) { b.onclick = function () { detalhe(+b.dataset.at, anos); }; });
+    $('#at-det').innerHTML = '';
+  }
+  function detalhe(a, anos) {
+    var pl = AT.pl.filter(function (x) { return x.au.indexOf(a) >= 0 && anos.indexOf(String(x.ano)) >= 0; });
+    var ri = AT.ri.filter(function (x) { return x.au.indexOf(a) >= 0 && anos.indexOf(String(x.ano)) >= 0; });
+    var h = '<div class="box at-det"><div class="at-det-topo"><h3 class="h3-painel">' + esc(AT.autores[a]) + '</h3><button type="button" class="link-btn" id="at-fechar">Fechar ✕</button></div>';
+    h += '<h4>Projetos de lei (' + pl.length + ')</h4>' + (pl.length ? '<ul class="at-lista">' + pl.map(function (x) {
+      return '<li><span class="at-st ' + (x.aprovado ? 'ok' : /Arquivado/.test(x.st) ? 'arq' : 'tr') + '">' + (x.aprovado ? 'Aprovado' : /Arquivado/.test(x.st) ? 'Arquivado' : 'Tramitando') + '</span> <b>PL ' + x.n + '/' + x.ano + '</b> · ' + dt(x.data) + ' · ' + cx(x.em) + (x.au.length > 1 ? ' <small>(com ' + autores(x.au.filter(function (y) { return y !== a; })) + ')</small>' : '') + ' <a href="' + spDoc(x.id) + '" rel="noopener" target="_blank">íntegra →</a></li>';
+    }).join('') + '</ul>' : '<p class="nota-mini">Nenhum no período.</p>');
+    h += '<h4>Requerimentos de informação (' + ri.length + ')</h4>' + (ri.length ? '<p><button type="button" class="link-btn" id="at-ver-ri">Ver na lista de requerimentos, com as respostas →</button></p>' : '<p class="nota-mini">Nenhum no período.</p>');
+    h += '<p class="nota-mini">Indicações, requerimentos de plenário e votos de pesar podem ser consultados um a um no <a href="' + SP + '/spl/consulta-autor.aspx" rel="noopener" target="_blank">Sem Papel, por autor</a>.</p></div>';
+    $('#at-det').innerHTML = h;
+    $('#at-fechar').onclick = function () { $('#at-det').innerHTML = ''; };
+    var b = $('#at-ver-ri'); if (b) b.onclick = function () { $('#ri-autor').value = a; $('#ri-ano').value = anos.length === 1 ? anos[0] : ''; RIM = 20; reqs(); $('#requerimentos').scrollIntoView({ behavior: 'smooth' }); };
+    $('#at-det').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  function reqs() {
+    var au = $('#ri-autor').value, an = $('#ri-ano').value, si = $('#ri-sit').value, q = sem($('#ri-busca').value).trim();
+    var L = AT.ri.filter(function (x) {
+      return (!au || x.au.indexOf(+au) >= 0) && (!an || String(x.ano) === an) && (!si || (si === 'com') === !!x.resp) && (!q || sem(x.em + ' ' + autores(x.au)).indexOf(q) >= 0);
+    });
+    var com = L.filter(function (x) { return x.resp; }), d = com.map(function (x) { return x.resp.dias; }).sort(function (a, b) { return a - b; });
+    var med = d.length ? d[Math.floor(d.length / 2)] : null;
+    $('#ri-kpis').innerHTML = '<div class="kpi"><b>' + L.length + '</b><span>requerimentos de informação</span></div><div class="kpi"><b>' + com.length + '</b><span>com resposta registrada na Câmara</span><small>' + (L.length ? Math.round(com.length / L.length * 100) + '% do total' : '') + '</small></div><div class="kpi"><b>' + (med == null ? '—' : med + ' dias') + '</b><span>tempo típico até a resposta</span><small>mediana, em dias corridos</small></div>';
+    $('#ri-lista').innerHTML = L.slice(0, RIM).map(function (x) {
+      var r = x.resp;
+      return '<details class="contrato"><summary><div class="c-topo"><span class="c-num">RI ' + x.n + '/' + x.ano + ' · ' + dt(x.data) + '</span>' + (r ? '<span class="selo">Respondido em ' + r.dias + ' dias</span>' : '<span class="selo breve">Sem resposta registrada</span>') + '</div><div class="c-linha"><div class="c-quem"><strong>' + cx(x.em) + '</strong><small>' + autores(x.au) + '</small></div></div></summary>' +
+        '<div class="c-corpo"><dl><dt>Autor</dt><dd>' + autores(x.au) + '</dd><dt>Protocolado</dt><dd>' + dt(x.data) + '</dd><dt>Situação na Câmara</dt><dd>' + esc(x.st) + '</dd>' +
+        (r ? '<dt>Resposta da Prefeitura</dt><dd>protocolada em ' + dt(r.data) + ' (RI ' + r.n + '/' + r.ano + '), ' + r.dias + ' dias corridos depois, cerca de ' + r.uteis + ' dias úteis · <a href="' + spDoc(r.id) + '" rel="noopener" target="_blank">ler a resposta →</a></dd>' : '<dt>Resposta</dt><dd>não localizada no sistema da Câmara</dd>') +
+        '</dl><p><a href="' + spDoc(x.id) + '" rel="noopener" target="_blank">Íntegra e anexos do requerimento →</a> · <a href="' + spLink(x, 12) + '" rel="noopener" target="_blank">ficha no Sem Papel</a></p></div></details>';
+    }).join('') || '<p class="nota-mini">Nenhum requerimento encontrado.</p>';
+    var b = $('#ri-mais'); b.hidden = L.length <= RIM; b.textContent = 'Ver mais (' + (L.length - RIM) + ')';
+  }
+  fetch('dados/camara-atividade.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+    AT = d;
+    $('#at-data').textContent = dt(d.atualizado);
+    $('#at-exec').textContent = d.executivo.pl_2025_2026 + ' projetos de lei em 2025 e 2026, ' + d.executivo.pl_aprovados + ' aprovados';
+    var ids = {}; d.ri.forEach(function (x) { x.au.forEach(function (a) { if (a <= 13) ids[a] = 1; }); });
+    $('#ri-autor').innerHTML += Object.keys(ids).sort(function (a, b) { return d.autores[a].localeCompare(d.autores[b]); }).map(function (a) { return '<option value="' + a + '">' + esc(d.autores[a]) + '</option>'; }).join('');
+    $('#at-ano').onchange = atividade; atividade();
+    ['#ri-autor', '#ri-ano', '#ri-sit'].forEach(function (s) { $(s).onchange = function () { RIM = 20; reqs(); }; });
+    $('#ri-busca').oninput = function () { RIM = 20; reqs(); };
+    $('#ri-mais').onclick = function () { RIM += 40; reqs(); };
+    reqs();
+  }).catch(function (e) { console.error(e); });
 })();

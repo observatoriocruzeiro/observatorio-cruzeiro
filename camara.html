@@ -150,9 +150,29 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="ctrl-lista" id="ses-lista"></div>
 <button type="button" class="btn-mais" id="ses-mais" hidden>Ver mais sessões</button>
 </section>
-<section class="wrap sec">
-<h2>Em levantamento</h2>
-<ul class="lista-dev"><li>Atividade de cada vereador: projetos de lei, indicações e requerimentos, com o andamento de cada um.</li><li>Requerimentos de informação e as respostas da Prefeitura, com busca por vereador, tempo de resposta e anexos.</li></ul>
+<section class="wrap sec" aria-labelledby="t-ativ" id="atividade">
+<h2 id="t-ativ">O que cada vereador apresentou</h2>
+<p class="sub">Proposições protocoladas na Câmara em <span id="at-ano-rot">2026</span>, por autor, segundo o sistema de processo legislativo da Câmara (Sem Papel). Clique no nome para ver os projetos de lei e os requerimentos de informação, com o andamento de cada um.</p>
+<div class="filtros"><label>Ano<select id="at-ano"><option value="2026">2026</option><option value="2025">2025</option><option value="ambos">2025 e 2026</option></select></label></div>
+<div class="tab-wrap"><table class="tab-ativ" id="at-tab"></table></div>
+<div id="at-det"></div>
+<div class="box nota-box">
+<p><b>Como ler:</b> <b>indicação</b> é um pedido do vereador à Prefeitura (um conserto, uma limpeza, uma obra). <b>Requerimento</b> é um pedido votado em plenário. <b>Requerimento de informação</b> é uma pergunta oficial à Prefeitura, que tem de responder. <b>Projeto de lei</b> é proposta de nova lei. <b>Decreto legislativo</b> cuida de assuntos da própria Câmara, como títulos e honrarias. <b>Voto de pesar</b> é homenagem a quem morreu.</p>
+<p class="nota-mini">Quantidade não mede qualidade: uma indicação de capina e um projeto de lei contam igual aqui. Projetos assinados por vários vereadores aparecem para cada um. Projetos da Prefeitura: <span id="at-exec"></span>. Fonte: Sem Papel da Câmara, consultado em <span id="at-data"></span>; esta parte é atualizada manualmente.</p>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-ri" id="requerimentos">
+<h2 id="t-ri">Requerimentos de informação e respostas da Prefeitura</h2>
+<p class="sub">Perguntas oficiais dos vereadores à Prefeitura em 2025 e 2026 e as respostas que a Prefeitura protocolou na Câmara.</p>
+<div class="kpis" id="ri-kpis"></div>
+<div class="filtros"><label>Vereador<select id="ri-autor"><option value="">Todos</option></select></label><label>Ano<select id="ri-ano"><option value="">2025 e 2026</option><option value="2026">2026</option><option value="2025">2025</option></select></label><label>Situação<select id="ri-sit"><option value="">Todas</option><option value="com">Com resposta registrada</option><option value="sem">Sem resposta registrada</option></select></label><label>Buscar<input type="search" id="ri-busca" placeholder="Assunto: Santa Casa, SAAE, GCM..."></label></div>
+<div class="ctrl-lista" id="ri-lista"></div>
+<button type="button" class="btn-mais" id="ri-mais" hidden>Ver mais</button>
+<div class="box nota-box">
+<p><b>Prazo:</b> pela Lei Orgânica do Município de 2026, o Prefeito tem 20 dias úteis para responder, com a contagem suspensa no recesso. Não responder no prazo é infração político-administrativa.</p>
+<p class="nota-mini"><b>Sobre o tempo de resposta:</b> contamos da data em que o requerimento foi protocolado na Câmara até a data em que a resposta da Prefeitura foi protocolada lá. O prazo legal começa quando a Prefeitura recebe o ofício e para no recesso, então esse número é uma aproximação, não prova de atraso. "Sem resposta registrada" quer dizer que não achamos, no sistema da Câmara, uma resposta que cite o número do requerimento; a resposta pode ter chegado de outro jeito. Os documentos completos, com anexos, ficam no link "Íntegra e anexos".</p>
+</div>
 </section>
 <section class="wrap duo" id="fonte">
 <div class="box">
@@ -160,6 +180,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p><b>Gastos (empenhos):</b> dados que a Câmara envia ao Tribunal de Contas do Estado (TCE-SP), órgão Câmara Municipal. O TCE publica com cerca de um mês de atraso.</p>
 <p><b>Contratos e licitações:</b> publicados pela Câmara no Portal da Transparência do município (entidade Câmara Municipal).</p>
 <p><b>Atualização:</b> gastos, contratos e licitações são conferidos todo dia; os contatos dos vereadores, uma vez por mês (dia 1º).</p>
+<p><b>Atividade legislativa e requerimentos:</b> sistema Sem Papel da Câmara (processo legislativo eletrônico). O sistema não aceita acesso automático de fora, então esta parte é atualizada manualmente.</p>
 <p><b>Vereadores e sessões:</b> site da Câmara Municipal de Cruzeiro (página de cada vereador e notícias das sessões). Vídeos: TV Câmara.</p>
 </div>
 <div class="box">
