@@ -629,5 +629,7 @@ body{padding-bottom:64px}
 
 .cards-5>.card{min-width:0}
 .card-foto{aspect-ratio:auto!important;height:110px!important}
-.card-foto-vazia{display:flex;align-items:center;justify-content:center;background:#e4e4de}
-.card-foto-vazia .ico{margin:0}
+.sc-hist{display:grid;grid-template-columns:minmax(260px,1fr) 1.2fr;gap:32px;align-items:center;margin-bottom:28px}
+.sc-hist-foto{margin:0}.sc-hist-foto img{width:100%;height:auto;border-radius:12px;display:block}.sc-hist-foto figcaption{font-size:13px;color:var(--cinza,#666);margin-top:8px}
+.sc-hist-txt h2{margin-top:0}
+@media(max-width:760px){.sc-hist{grid-template-columns:1fr;gap:16px}}
