@@ -118,13 +118,20 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <button type="button" class="btn-mais" id="cm-mais" hidden>Ver mais</button>
 </section>
 
-<section class="wrap sec">
-<h2>Sessões</h2>
-<p>As sessões da Câmara que divulgamos estão na <a href="agenda.html">Agenda</a>.</p>
+<section class="wrap sec" aria-labelledby="t-ses" id="sessoes">
+<h2 id="t-ses">Sessões</h2>
+<p class="sub">O que a Câmara publicou sobre cada sessão. Os vídeos ficam na TV Câmara; as próximas sessões que divulgamos estão na <a href="agenda.html">Agenda</a>.</p>
+<p class="ses-links"><a class="btn" href="https://cruzeiro.tvcamara.app.br/" rel="noopener" target="_blank">▶ Assistir na TV Câmara</a>
+<a href="https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia" rel="noopener" target="_blank">Ordem do dia</a> ·
+<a href="https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/atas" rel="noopener" target="_blank">Atas</a> ·
+<a href="https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/relatorio-de-votacao" rel="noopener" target="_blank">Relatório de votação</a></p>
+<div class="filtros"><label>Buscar nas sessões<input type="search" id="ses-busca" placeholder="Projeto, assunto, vereador"></label></div>
+<div class="ctrl-lista" id="ses-lista"></div>
+<button type="button" class="btn-mais" id="ses-mais" hidden>Ver mais sessões</button>
 </section>
 <section class="wrap sec">
 <h2>Em levantamento</h2>
-<ul class="lista-dev"><li>Atividade de cada vereador: projetos de lei, indicações e requerimentos, com o andamento de cada um.</li><li>Requerimentos de informação e as respostas da Prefeitura, com busca por vereador, tempo de resposta e anexos.</li><li>Sessões com o vídeo da TV Câmara e o resumo do que aconteceu.</li></ul>
+<ul class="lista-dev"><li>Atividade de cada vereador: projetos de lei, indicações e requerimentos, com o andamento de cada um.</li><li>Requerimentos de informação e as respostas da Prefeitura, com busca por vereador, tempo de resposta e anexos.</li></ul>
 </section>
 <section class="wrap duo" id="fonte">
 <div class="box">
@@ -132,7 +139,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p><b>Gastos (empenhos):</b> dados que a Câmara envia ao Tribunal de Contas do Estado (TCE-SP), órgão Câmara Municipal. O TCE publica com cerca de um mês de atraso.</p>
 <p><b>Contratos e licitações:</b> publicados pela Câmara no Portal da Transparência do município (entidade Câmara Municipal).</p>
 <p><b>Atualização:</b> gastos, contratos e licitações são conferidos todo dia; os contatos dos vereadores, uma vez por mês (dia 1º).</p>
-<p><b>Vereadores:</b> site da Câmara Municipal de Cruzeiro, página de cada vereador.</p>
+<p><b>Vereadores e sessões:</b> site da Câmara Municipal de Cruzeiro (página de cada vereador e notícias das sessões). Vídeos: TV Câmara.</p>
 </div>
 <div class="box">
 <h2>Achou um erro?</h2>

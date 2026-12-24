@@ -799,6 +799,11 @@ def main():
             camara_pessoal.main()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO pessoal da Câmara: {e}", file=sys.stderr)
+        try:
+            import camara_sessoes
+            camara_sessoes.main(1)
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO sessões da Câmara: {e}", file=sys.stderr)
         if datetime.now(BRT).day == 1 or os.environ.get("VEREADORES"):
             try:
                 import vereadores

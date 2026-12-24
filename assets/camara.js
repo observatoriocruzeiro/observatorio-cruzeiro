@@ -176,6 +176,23 @@
     $('#cm-ver-geral').innerHTML = '<h3 class="h3-painel">Canais gerais da Câmara</h3><p>Telefone ' + tel(c.telefone) + ' · <a href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a><br>' + esc(c.endereco) + ' · atendimento das ' + esc(c.horario) + '<br><a href="' + esc(c.site) + '" rel="noopener" target="_blank">Site da Câmara</a></p><p class="nota-mini">Contatos conferidos em ' + v.atualizado.split('-').reverse().join('/') + '.</p>';
   }
 
+
+  var SES = [], SMOSTRA = 10;
+  function sessoes() {
+    var q = sem($('#ses-busca').value).trim();
+    var L = SES.filter(function (x) { return !q || sem(x.titulo + ' ' + x.resumo).indexOf(q) >= 0; });
+    $('#ses-lista').innerHTML = L.slice(0, SMOSTRA).map(function (x) {
+      return '<details class="contrato"><summary><div class="c-topo"><span class="c-num">' + esc(dt(x.data)) + '</span></div><div class="c-linha"><div class="c-quem"><strong>' + esc(x.titulo) + '</strong>' + (x.resumo ? '<small>' + esc(x.resumo.slice(0, 160)) + (x.resumo.length > 160 ? '…' : '') + '</small>' : '') + '</div></div></summary>' +
+        '<div class="c-corpo">' + (x.resumo ? '<p>' + esc(x.resumo) + '</p>' : '') + '<p><a href="' + esc(x.url) + '" rel="noopener" target="_blank">Ler no site da Câmara →</a>' +
+        (x.pdfs || []).map(function (u) { return ' · <a href="' + esc(u) + '" rel="noopener" target="_blank">📄 ' + esc(decodeURIComponent(u.split('/').pop())) + '</a>'; }).join('') + '</p></div></details>';
+    }).join('') || '<p class="nota-mini">Nenhuma sessão encontrada.</p>';
+    var b = $('#ses-mais'); b.hidden = L.length <= SMOSTRA; b.textContent = 'Ver mais sessões (' + (L.length - SMOSTRA) + ')';
+  }
+  fetch('dados/camara-sessoes.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+    SES = d.sessoes || []; sessoes();
+    $('#ses-busca').oninput = function () { SMOSTRA = 10; sessoes(); };
+    $('#ses-mais').onclick = function () { SMOSTRA += 20; sessoes(); };
+  }).catch(function () {});
   fetch('dados/camara-pessoal.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (p) { window._PES = p; pessoal(p, D[ANO]); }).catch(function () {});
   fetch('dados/vereadores.json?' + Date.now()).then(function (r) { return r.json(); }).then(vereadores).catch(function () {});
   fetch('dados/camara-anos.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (x) {

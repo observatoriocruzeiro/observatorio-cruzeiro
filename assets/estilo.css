@@ -617,3 +617,4 @@ body{padding-bottom:64px}
 .hero-fonte{font-size:13px;opacity:.85;margin:8px 0 0}
 .pz{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:4px 0 14px}.pz svg{flex:none}.pz-leg{list-style:none;margin:0;padding:0;font-size:13px;flex:1;min-width:180px}.pz-leg li{display:flex;align-items:center;gap:8px;margin:3px 0}.pz-leg i{width:12px;height:12px;border-radius:3px;flex:none}.pz-leg span{flex:1}
 .bs-sub{margin:-4px 0 8px}
+.ses-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 14px}
