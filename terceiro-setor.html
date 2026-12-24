@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Terceiro Setor · Observatório Cidadão de Cruzeiro</title>
-<meta name="description" content="Entidades sem fins lucrativos que recebem dinheiro da Prefeitura de Cruzeiro: quanto, por quais termos e emendas.">
+<meta name="description" content="Entidades sem fins lucrativos que recebem dinheiro da Prefeitura de Cruzeiro: quanto cada uma recebeu por ano.">
 <link rel="icon" type="image/png" href="assets/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="hero-txt">
 <p class="eyebrow-claro">Terceiro Setor</p>
 <h1>Entidades que recebem dinheiro da Prefeitura</h1>
-<p>Associações, institutos, lares e fundações: quanto cada uma recebeu por ano, por quais emendas e com quais termos publicados.</p>
+<p>Associações, institutos, lares e fundações: quanto cada uma recebeu da Prefeitura, ano a ano.</p>
 </div>
 <a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
 </div>
@@ -46,16 +46,11 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <section class="wrap sec">
 <div class="kpis" id="ts-kpis"></div>
 </section>
-<section class="wrap sec" id="sinais">
-<h2>Para acompanhar</h2>
-<p class="sub">Situações que merecem atenção, apontadas só com dados públicos. Não são acusação: o documento pode existir em outro lugar. Se você tem o documento, mande para o Observatório.</p>
-<div id="ts-sinais"></div>
-</section>
 <section class="wrap sec" id="entidades">
 <h2>Entidades</h2>
 <div class="filtros">
 <label>Buscar<input type="search" id="ts-busca" placeholder="Nome ou CNPJ"></label>
-<label>Mostrar<select id="ts-filtro"><option value="">Todas</option><option value="recentes">Receberam em 2025 ou 2026</option><option value="emendas">Com emenda</option><option value="sinais">Com ponto de atenção</option></select></label>
+<label>Mostrar<select id="ts-filtro"><option value="">Todas</option><option value="recentes">Receberam em 2025 ou 2026</option></select></label>
 </div>
 <p class="contagem" id="ts-qtd"></p>
 <div id="ts-lista" class="ctrl-lista"></div>
@@ -64,13 +59,11 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="box">
 <h2>De onde vêm os números</h2>
 <p><b>Valores:</b> pagamentos da Prefeitura informados ao Tribunal de Contas (TCE-SP), por CNPJ e por ano. Até 2015 o TCE só traz o valor empenhado; nesses anos mostramos o empenhado. Não inclui o que o SAAE, a Câmara ou o Estado pagam direto às entidades.</p>
-<p><b>Entram na lista</b> as entidades sem fins lucrativos que receberam por subvenção, termo de fomento, termo de colaboração, convênio ou contribuição, e as que receberam emenda parlamentar.</p>
-<p><b>Publicações:</b> convocações, chamamentos, termos, aditivos, portarias e pareceres do site da Prefeitura, buscados pelo nome da entidade. O site da Prefeitura começa em 2022; documentos anteriores não aparecem.</p>
-<p><b>Situação na Receita:</b> consulta pública ao CNPJ, renovada a cada 30 dias.</p>
+<p><b>Entram na lista</b> as entidades sem fins lucrativos que receberam por subvenção, termo de fomento, termo de colaboração, convênio ou contribuição, e as que receberam emenda parlamentar. As emendas de cada entidade estão na página de <a href="emendas.html">Emendas</a>.</p>
 </div>
 <div class="box">
 <h2>Achou um erro?</h2>
-<p>Se uma entidade está faltando, se um termo existe e não apareceu aqui, ou se algum valor não bate, avise pelo e-mail <b>observatoriocruzeiro@gmail.com</b>. Corrigimos e registramos a correção.</p>
+<p>Se uma entidade está faltando ou se algum valor não bate, avise pelo e-mail <b>observatoriocruzeiro@gmail.com</b>. Corrigimos e registramos a correção.</p>
 </div>
 </section>
 <script src="assets/terceiro-setor.js?v=__V__"></script>

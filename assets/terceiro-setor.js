@@ -23,25 +23,17 @@
     var p = e.pagamentos, rc = e.receita || {}, anos = Object.keys(p).sort();
     var ult = anos.length ? anos[anos.length - 1] : null;
     var id = 'e' + dig(e.cnpj);
-    var rec = rc.situacao ? '<span class="selo ' + (/ativa/i.test(rc.situacao) ? 'selo-ok' : 'selo-sem') + '">Receita: ' + esc(rc.situacao) + '</span>' : '';
-    var em = e.emendas.length ? '<h4>Emendas parlamentares (' + e.emendas.length + ')</h4><ul class="lista-caixa">' + e.emendas.slice().sort(function (a, b) { return String(b.numero).localeCompare(String(a.numero)); }).map(function (x) {
-      return '<li><b>' + esc(x.numero) + '</b> · ' + esc(titulo(x.autor)) + ' · indicada ' + curto(x.indicado) + ' · empenhada ' + curto(x.empenhado) + ' · paga ' + curto(x.pago) + (x.situacao ? ' <small>(' + esc(x.situacao) + ')</small>' : '') + '<br><small>' + esc(x.objeto || '') + ' · <a href="emendas.html#' + (x.esfera || 'municipal') + '">ver em Emendas</a></small></li>';
-    }).join('') + '</ul>' : '';
-    var docs = e.docs.length ? '<h4>Publicações da Prefeitura (' + e.docs.length + ')</h4><ul class="lista-caixa ts-docs">' + e.docs.slice().reverse().map(function (d) {
-      return '<li><b>' + esc(br(d.data)) + '</b> · <a href="' + esc(d.url) + '" rel="noopener" target="_blank">' + esc(d.titulo) + '</a>' + ((d.pdfs || []).length ? '<br><small>' + d.pdfs.map(function (f) { return '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">📄 ' + esc(f.nome) + '</a>'; }).join(' · ') + '</small>' : '') + '</li>';
-    }).join('') + '</ul>' : '<p class="nota-mini">Nenhuma convocação, termo ou aditivo desta entidade encontrado no site da Prefeitura.</p>';
+    var rec = '' && rc.situacao ? '<span class="selo ' + (/ativa/i.test(rc.situacao) ? 'selo-ok' : 'selo-sem') + '">Receita: ' + esc(rc.situacao) + '</span>' : '';
     var tab = anos.length ? '<table class="tabela ts-tab"><thead><tr><th>Ano</th><th class="r">Empenhado</th><th class="r">Pago</th><th>Como</th></tr></thead><tbody>' + anos.slice().reverse().map(function (a) {
       return '<tr><td>' + a + '</td><td class="r">' + brl.format(p[a].empenhado) + '</td><td class="r">' + (p[a].so_empenho ? '<small>não informado</small>' : brl.format(p[a].pago)) + '</td><td><small>' + esc(p[a].como || '') + '</small></td></tr>';
     }).join('') + '</tbody></table>' : '';
-    var si = e.sinais.length ? '<ul class="ts-sinais">' + e.sinais.map(function (s) { return '<li>' + esc(s.texto) + '</li>'; }).join('') + '</ul>' : '';
     return '<details class="contrato ts-ent" id="' + id + '"><summary>' +
-      '<div class="c-topo"><span class="c-num">CNPJ ' + esc(e.cnpj) + (e.filiais.length ? ' e filial' : '') + '</span>' + rec + (e.sinais.length ? '<span class="selo selo-atencao">' + e.sinais.length + (e.sinais.length > 1 ? ' pontos' : ' ponto') + ' de atenção</span>' : '') + '</div>' +
-      '<div class="c-linha"><div class="c-quem"><strong>' + esc(titulo(e.nome)) + '</strong><small>' + (ult ? 'recebe desde ' + anos[0] + ', último registro em ' + ult : 'sem pagamento registrado') + ' · ' + e.emendas.length + (e.emendas.length === 1 ? ' emenda' : ' emendas') + ' · ' + e.docs.length + (e.docs.length === 1 ? ' publicação' : ' publicações') + '</small></div>' +
+      '<div class="c-topo"><span class="c-num">CNPJ ' + esc(e.cnpj) + (e.filiais.length ? ' e filial' : '') + '</span>' + rec + '' + '</div>' +
+      '<div class="c-linha"><div class="c-quem"><strong>' + esc(titulo(e.nome)) + '</strong><small>' + (ult ? 'recebe desde ' + anos[0] + ', último registro em ' + ult : 'sem pagamento registrado') + '</small></div>' +
       '<div class="c-valor"><b>' + curto(e.total) + '</b><small>no total' + (ult ? ' · ' + curto(p[ult].valor) + ' em ' + ult : '') + '</small></div></div>' +
-      '</summary><div class="c-corpo">' + si + barras(p) +
+      '</summary><div class="c-corpo">' + barras(p) +
       (PAGINAS[e.cnpj] ? '<p><a href="' + PAGINAS[e.cnpj] + '">Veja a página completa desta entidade →</a></p>' : '') +
-      (rc.abertura ? '<p class="nota-mini">Aberta em ' + esc(br(rc.abertura)) + (rc.atividade ? ' · ' + esc(rc.atividade) : '') + (rc.natureza ? ' · ' + esc(rc.natureza) : '') + '. Consulta à Receita em ' + esc(br(rc.consultado)) + '.</p>' : '') +
-      tab + em + docs + '</div></details>';
+      tab + '</div></details>';
   }
 
   function desenhar() {
@@ -49,8 +41,6 @@
     var lista = L.filter(function (e) {
       if (q && sem(e.nome + ' ' + e.cnpj).indexOf(q) < 0 && !(dig(q).length >= 4 && dig(e.cnpj).indexOf(dig(q)) >= 0)) return false;
       if (f === 'recentes' && !(e.pagamentos[ANO] || e.pagamentos[ANO - 1])) return false;
-      if (f === 'emendas' && !e.emendas.length) return false;
-      if (f === 'sinais' && !e.sinais.length) return false;
       return true;
     });
     $('#ts-qtd').textContent = lista.length + (lista.length === 1 ? ' entidade' : ' entidades');
@@ -68,11 +58,7 @@
       '<div class="kpi"><b>' + n(ANO) + '</b><span>entidades receberam em ' + ANO + '</span><small>' + n(ANO - 1) + ' em ' + (ANO - 1) + '</small></div>' +
       '<div class="kpi"><b>' + curto(soma(ANO)) + '</b><span>pagos em ' + ANO + '</span><small>' + curto(soma(ANO - 1)) + ' em ' + (ANO - 1) + '</small></div>' +
       '<div class="kpi"><b>' + curto(semSC(ANO)) + '</b><span>sem a Santa Casa, em ' + ANO + '</span><small>' + curto(semSC(ANO - 1)) + ' em ' + (ANO - 1) + '</small></div>' +
-      '<div class="kpi"><b>' + L.reduce(function (t, e) { return t + e.docs.length; }, 0) + '</b><span>publicações da Prefeitura</span><small>convocações, termos e aditivos desde 2022</small></div>';
-    var S = L.filter(function (e) { return e.sinais.length; });
-    $('#ts-sinais').innerHTML = S.length ? '<ul class="lista-caixa">' + S.map(function (e) {
-      return '<li><a href="#e' + dig(e.cnpj) + '"><b>' + esc(titulo(e.nome)) + '</b></a> · ' + curto(e.total) + ' no total<br><small>' + e.sinais.map(function (s) { return esc(s.texto); }).join('<br>') + '</small></li>';
-    }).join('') + '</ul>' : '<p class="nota-mini">Nenhum ponto de atenção no momento.</p>';
+      '';
     $('#ts-busca').oninput = desenhar; $('#ts-filtro').onchange = desenhar;
     desenhar();
     function abrir() {
@@ -81,6 +67,5 @@
       var el = document.getElementById(h); if (el) { el.open = true; el.scrollIntoView({ block: 'start' }); }
     }
     abrir(); window.addEventListener('hashchange', abrir);
-    document.addEventListener('click', function (ev) { var a = ev.target.closest('#ts-sinais a'); if (a) setTimeout(abrir, 0); });
   });
 })();

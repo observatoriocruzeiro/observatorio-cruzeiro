@@ -68,7 +68,7 @@
       linhaDoTempo(e) +
       (oc.length ? '<h4>Ocorrências registradas no portal</h4><ul class="lista-caixa">' + oc.map(function (o) { return '<li><b>' + esc(br(o.data)) + '</b> · ' + esc(o.tipo) + '<br><small>' + esc(o.texto) + '</small></li>'; }).join('') + '</ul>' : '') +
       (docs.length ? '<h4>Documentos do módulo de emendas (' + docs.length + ')</h4><ul class="docs">' + docs.map(function (x) { return '<li><a href="' + esc(x.url) + '" rel="noopener" target="_blank">' + esc(x.nome) + '</a></li>'; }).join('') + '</ul>' : (pub.length ? '' : '<p class="nota-mini">Nenhum documento publicado no portal para esta emenda.</p>')) +
-      (pub.length ? '<p class="em-ts"><a href="terceiro-setor.html#e' + dig(e.beneficiario.match(/\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}/)[0]) + '">Ver as ' + pub.length + ' publicações da Prefeitura sobre a parceria (convocações, planos de trabalho, termos e aditivos) e tudo o que a entidade recebeu →</a></p>' : '') +
+      (pub.length ? '<p class="em-ts"><a href="terceiro-setor.html#e' + dig(e.beneficiario.match(/\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}/)[0]) + '">Ver quanto a entidade recebeu da Prefeitura, ano a ano →</a></p>' : '') +
       (emp.length ? '<h4>Empenhos</h4><ul class="lista-caixa">' + emp.map(linhaEmp).join('') + '</ul>' : '') +
       '</details>';
   }

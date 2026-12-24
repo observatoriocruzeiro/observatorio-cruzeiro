@@ -115,7 +115,7 @@ def main():
             sinais.append({"tipo": "nova", "texto": f"Aberta em {rc['abertura'][:4]} e já recebeu da Prefeitura em {min(rec_anos)}."})
         saida.append({"cnpj": principal, "filiais": [c for c in cs if c != principal], "nome": ents[principal],
                       "pagamentos": {str(a): anos[a] for a in sorted(anos)}, "total": round(sum(v["valor"] for v in anos.values()), 2),
-                      "emendas": em, "docs": ds, "receita": rc, "sinais": sinais})
+                      "emendas": em})
     saida.sort(key=lambda x: -x["total"])
     (RAIZ / "dados/terceiro-setor.json").write_text(json.dumps({"atualizado": dt.datetime.now().isoformat(timespec="minutes"),
         "fonte": "Pagamentos: TCE-SP (Prefeitura). Emendas: Portal da Transparência. Publicações: site da Prefeitura. Situação cadastral: Receita Federal (via BrasilAPI).",
