@@ -77,12 +77,15 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="duo">
 <div class="box">
 <h3 class="h3-painel">O que são</h3>
-<p>Todo ano, cada vereador pode indicar para onde vai uma parte do orçamento da Prefeitura: uma entidade, uma obra, a compra de um equipamento, um serviço. Essas indicações são as <b>emendas impositivas</b>: entram na lei do orçamento (LOA) e a Prefeitura é obrigada a executá-las, a não ser que haja um impedimento técnico justificado.</p>
-<p>A regra segue o modelo da Constituição Federal (art. 166) e precisa estar prevista na Lei Orgânica do Município. O dinheiro continua sendo da Prefeitura: quem empenha, contrata e paga é ela. O vereador só escolhe o destino.</p>
+<p>Quando a Câmara vota o orçamento da Prefeitura para o ano seguinte (a LOA, aprovada no fim de cada ano), cada vereador pode indicar para onde vai uma parte desse dinheiro: uma entidade, uma obra, a compra de um equipamento, um serviço. Essas indicações são as <b>emendas impositivas</b>. Uma emenda indicada em 2025, por exemplo, entra no orçamento de 2026 e é executada em 2026.</p>
+<p>A Prefeitura é obrigada a executá-las, a não ser que haja impedimento técnico justificado e documentado. O dinheiro continua sendo da Prefeitura: quem empenha, contrata e paga é ela. O vereador escolhe o destino.</p>
+<p><b>Quanto e para onde:</b> pela Lei Orgânica do Município de 2026 (art. 100), as emendas impositivas individuais correspondem a <b>1,2% da receita corrente líquida</b>, e <b>metade desse valor tem de ir para a saúde</b>. A regra segue o modelo da Constituição Federal (art. 166). Deixar de executá-las sem justificativa técnica é infração político-administrativa do Prefeito.</p>
 </div>
 <div class="box">
 <h3 class="h3-painel">Em números</h3>
 <div class="kpis" id="cm-emi"></div>
+<h3 class="h3-painel">Para onde foram no orçamento de <span data-ano></span></h3>
+<div id="cm-emi-pizza"></div>
 <p><a class="btn" href="emendas.html#municipal">Veja aqui as emendas impositivas de cada vereador →</a></p>
 <p class="nota-mini">Na página de Emendas: quanto cada vereador indicou, para quem, e se o dinheiro já foi empenhado, pago e entregue.</p>
 </div>

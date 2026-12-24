@@ -156,7 +156,7 @@
     $('#cm-el-pizza').innerHTML = pizza(d.elementos.map(function (x) { return { nome: x.nome, v: x.empenhado }; }), 5, curto);
     $('#cm-elementos').innerHTML = barraLista(d.elementos, 12);
     $('#cm-forn').innerHTML = barraLista(d.fornecedores, 12) + '<p class="nota-mini">Não inclui salários. ' + (d.pessoa_fisica ? 'Além das empresas, a Câmara pagou ' + curto(d.pessoa_fisica.empenhado) + ' a pessoas físicas (palestrantes, autônomos, reembolsos), em ' + d.pessoa_fisica.empenhos + ' empenhos; pela LGPD, elas não aparecem pelo nome.' : '') + '</p>';
-    meses(d); modal(d); extras(a);
+    meses(d); modal(d); extras(a); emiPizza();
     if (window._PES) pessoal(window._PES, d);
     MOSTRA = 40; lista();
   }
@@ -194,11 +194,23 @@
     $('#ses-mais').onclick = function () { SMOSTRA += 20; sessoes(); };
   }).catch(function () {});
 
+  var EMI = null;
+  function emiPizza() {
+    if (!EMI || !ANO) return;
+    var a = String(ANO), m = {}, tot = 0;
+    EMI.forEach(function (e) { if (String(e.exercicio || e.ano) !== a) return; var k = e.area || 'Não informado'; m[k] = (m[k] || 0) + (e.indicado || 0); tot += e.indicado || 0; });
+    var L = Object.keys(m).map(function (k) { return { nome: k, v: m[k] }; }).sort(function (x, y) { return y.v - x.v; });
+    if (!L.length) { $('#cm-emi-pizza').innerHTML = '<p class="nota-mini">Não há emendas municipais registradas no portal para o orçamento de ' + a + '.</p>'; return; }
+    var saude = (m['Saúde'] || 0) / (tot || 1) * 100;
+    $('#cm-emi-pizza').innerHTML = pizza(L, 5, curto) + '<p class="nota-mini">Valor indicado por área. Saúde: ' + curto(m['Saúde'] || 0) + ', ' + saude.toFixed(0).replace('.', ',') + '% do total de ' + curto(tot) + '. A regra de metade para a saúde citada ao lado é a da Lei Orgânica promulgada em outubro de 2026; orçamentos anteriores seguiam a Lei Orgânica anterior.</p>';
+  }
   fetch('dados/emendas-portal.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
     var por = {};
-    (d.emendas || []).forEach(function (e) { if (e.esfera !== 'municipal') return; var a = e.exercicio || e.ano; var x = por[a] = por[a] || { n: 0, ind: 0, pago: 0 }; x.n++; x.ind += e.indicado || 0; x.pago += e.pago || 0; });
+    EMI = (d.emendas || []).filter(function (e) { return e.esfera === 'municipal'; });
+    EMI.forEach(function (e) { var a = e.exercicio || e.ano; var x = por[a] = por[a] || { n: 0, ind: 0, pago: 0 }; x.n++; x.ind += e.indicado || 0; x.pago += e.pago || 0; });
     var anos = Object.keys(por).sort().reverse().slice(0, 2);
-    $('#cm-emi').innerHTML = anos.map(function (a) { var x = por[a]; return '<div class="kpi"><b>' + curto(x.ind) + '</b><span>indicados para ' + a + '</span><small>' + x.n + ' emendas · ' + curto(x.pago) + ' pagos até agora</small></div>'; }).join('');
+    $('#cm-emi').innerHTML = anos.map(function (a) { var x = por[a]; return '<div class="kpi"><b>' + curto(x.ind) + '</b><span>no orçamento de ' + a + '</span><small>indicadas em ' + (a - 1) + ' · ' + x.n + ' emendas · ' + curto(x.pago) + ' pagos até agora</small></div>'; }).join('');
+    emiPizza();
   }).catch(function () {});
   fetch('dados/camara-pessoal.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (p) { window._PES = p; pessoal(p, D[ANO]); }).catch(function () {});
   fetch('dados/vereadores.json?' + Date.now()).then(function (r) { return r.json(); }).then(vereadores).catch(function () {});
