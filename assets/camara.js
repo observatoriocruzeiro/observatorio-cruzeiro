@@ -79,6 +79,6 @@
     $('#cm-ano2').onchange = function () { MOSTRA = 40; listaAno(); };
     $('#cm-busca').oninput = function () { MOSTRA = 40; listaAno(); };
     $('#cm-mais').onclick = function () { MOSTRA += 80; listaAno(); };
-    painelAno(); listaAno(); escola();
+    painelAno(); listaAno(); if (document.getElementById('cm-elecruz')) escola();
   }).catch(function (e) { console.error(e); });
 })();
