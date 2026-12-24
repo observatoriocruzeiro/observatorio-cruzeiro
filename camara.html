@@ -43,7 +43,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </div>
 </section>
 <main>
-<section class="wrap sec"><div class="aviso-anos aviso-dev"><b>Página em desenvolvimento.</b> Estamos preparando os dados de projetos, votações e gastos detalhados da Câmara. Os números abaixo já são oficiais e se atualizam sozinhos.</div></section>
+<section class="wrap sec"><div class="aviso-anos aviso-dev"><b>Página em desenvolvimento.</b> Estamos preparando os dados de projetos e votações da Câmara. Os números abaixo já são oficiais e se atualizam sozinhos.</div></section>
 
 <section class="wrap sec" aria-labelledby="t-res"><h2 id="t-res">Resumo <span class="selo-ano" id="res-ano"></span></h2><div class="kpis-padrao" id="kpis-padrao" data-orgao="camara"></div></section>
 <section class="wrap sec" aria-labelledby="t-anos">
@@ -52,15 +52,44 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div id="serie-orgao" data-orgao="camara"></div>
 <p class="nota-mini">Fonte: arquivos que o município entrega ao Tribunal de Contas do Estado (TCE-SP). Gasto = empenhado no ano, sem correção pela inflação.</p>
 </section>
+<section class="wrap sec" aria-labelledby="t-onde">
+<h2 id="t-onde">Para onde vai o dinheiro <span class="selo-ano" id="cm-ano-rot"></span></h2>
+<div class="filtros"><label>Ano<select id="cm-ano"></select></label></div>
+<p class="sub" id="cm-sub"></p>
+<div class="duo">
+<div class="box"><h3 class="h3-painel">Por tipo de despesa</h3><div id="cm-elementos"></div></div>
+<div class="box"><h3 class="h3-painel">Maiores fornecedores</h3><div id="cm-forn"></div></div>
+</div>
+</section>
+<section class="wrap sec" aria-labelledby="t-elecruz" id="elecruz">
+<h2 id="t-elecruz">Escola do Legislativo (ELECRUZ) e cursos</h2>
+<p class="sub">A Escola do Legislativo de Cruzeiro foi lançada em sessão solene em 16/12/2025. Abaixo, os empenhos da Câmara que citam a Escola e os gastos com cursos e capacitação, em todos os anos.</p>
+<div class="kpis" id="cm-elecruz-kpis"></div>
+<h3 class="h3-painel">Empenhos que citam a Escola do Legislativo</h3>
+<div id="cm-elecruz"></div>
+<h3 class="h3-painel">Cursos, capacitações e seminários</h3>
+<div id="cm-cursos"></div>
+<p class="nota-mini" id="cm-elecruz-nota"></p>
+</section>
+<section class="wrap sec" aria-labelledby="t-emp" id="empenhos">
+<h2 id="t-emp">Todos os empenhos da Câmara</h2>
+<p class="sub">Cada compra ou contratação da Câmara, com o que diz o empenho. Não inclui a folha de pagamento. Pagamentos a pessoa física aparecem sem nome (LGPD).</p>
+<div class="filtros"><label>Ano<select id="cm-ano2"></select></label><label>Buscar<input type="search" id="cm-busca" placeholder="Empresa, objeto ou número"></label></div>
+<p class="contagem" id="cm-qtd"></p>
+<div class="tabela-box"><table class="tabela" id="cm-tab"><thead><tr><th>Data</th><th>Empenho</th><th>Fornecedor e objeto</th><th class="r">Empenhado</th><th class="r">Pago</th></tr></thead><tbody></tbody></table></div>
+<button type="button" class="btn-mais" id="cm-mais" hidden>Ver mais</button>
+<p class="nota-mini">Fonte: arquivos de despesa que o município entrega ao TCE-SP (órgão Câmara Municipal). Valor empenhado já descontadas as anulações.</p>
+</section>
 <section class="wrap sec">
 <h2>Sessões</h2>
 <p>As sessões da Câmara que divulgamos estão na <a href="agenda.html">Agenda</a>.</p>
 </section>
 <section class="wrap sec">
 <h2>Em levantamento</h2>
-<ul class="lista-dev"><li>Projetos de lei apresentados e aprovados, com o andamento de cada um.</li><li>Quem votou como nas votações importantes.</li><li>Gastos detalhados: salários, diárias, assessores e contratos.</li></ul>
+<ul class="lista-dev"><li>Projetos de lei apresentados e aprovados, com o andamento de cada um.</li><li>Quem votou como nas votações importantes.</li><li>Salários por cargo, diárias e assessores.</li></ul>
 </section>
 <script src="assets/orgao.js?v=__V__"></script>
+<script src="assets/camara.js?v=__V__"></script>
 </main>
 
 <footer>
