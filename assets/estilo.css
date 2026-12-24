@@ -626,3 +626,8 @@ body{padding-bottom:64px}
 .top>.nav-grupos{flex-basis:100%}
 @media(max-width:560px){.marca img.logo-full{height:36px}.top-acoes{gap:12px}.top-acoes .btn{padding:8px 12px;font-size:14px}}
 .texto-longo{max-width:760px}.texto-longo p{font-size:17px;line-height:1.65}
+
+.cards-5>.card{min-width:0}
+.card-foto{aspect-ratio:auto!important;height:110px!important}
+.card-foto-vazia{display:flex;align-items:center;justify-content:center;background:#e4e4de}
+.card-foto-vazia .ico{margin:0}
