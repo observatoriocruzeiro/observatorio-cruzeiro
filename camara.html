@@ -59,6 +59,18 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="box ver-geral" id="cm-ver-geral"></div>
 </section>
 
+<section class="wrap sec" aria-labelledby="t-pes" id="pessoal">
+<h2 id="t-pes">Quem trabalha na Câmara e quanto ganha</h2>
+<p class="sub" id="cm-pes-sub"></p>
+<div class="duo">
+<div class="box"><h3 class="h3-painel">Por tipo de vínculo</h3><div id="cm-pes-pizza"></div></div>
+<div class="box"><h3 class="h3-painel">Quantas pessoas, ano a ano</h3><div id="cm-pes-serie"></div></div>
+</div>
+<h3 class="h3-painel">Por cargo</h3>
+<div class="tabela-box"><table class="tabela" id="cm-pes-tab"><thead><tr><th>Cargo</th><th>Vínculo</th><th class="r">Quantos</th><th class="r">Remuneração no mês</th><th class="r">Custo no mês</th></tr></thead><tbody></tbody></table></div>
+<p class="nota-mini" id="cm-pes-nota"></p>
+</section>
+
 <section class="wrap sec" aria-labelledby="t-anos">
 <h2 id="t-anos">Ano a ano</h2>
 <p class="sub">O gasto da Câmara quase dobrou: de R$ 6,3 milhões em 2018 para R$ 12,1 milhões em 2025.</p>
@@ -69,7 +81,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <section class="wrap sec" aria-labelledby="t-onde">
 <h2 id="t-onde">Onde foi aplicado em <span data-ano></span></h2>
 <div class="duo">
-<div class="box"><h3 class="h3-painel">Por tipo de despesa</h3><div id="cm-elementos"></div></div>
+<div class="box"><h3 class="h3-painel">Por tipo de despesa</h3><div id="cm-el-pizza"></div><div id="cm-elementos"></div></div>
 <div class="box"><h3 class="h3-painel">Empresas que mais receberam</h3><div id="cm-forn"></div></div>
 </div>
 </section>
@@ -77,7 +89,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <section class="wrap sec" aria-labelledby="t-como">
 <h2 id="t-como">Como foi contratado em <span data-ano></span></h2>
 <p class="sub">Quanto a Câmara empenhou em compras e serviços por forma de contratação, sem a folha de pagamento.</p>
-<div id="cm-modal"></div>
+<div class="duo"><div class="box"><div id="cm-modal-pizza"></div></div><div class="box"><div id="cm-modal"></div></div></div>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-contr" id="contratos">
@@ -98,10 +110,11 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <section class="wrap sec" aria-labelledby="t-emp" id="empenhos">
 <h2 id="t-emp">Todos os empenhos de <span data-ano></span></h2>
-<p class="sub">Cada compra ou contratação da Câmara, com o que diz o empenho. Não inclui a folha de pagamento. Pagamentos a pessoa física aparecem sem nome (LGPD).</p>
+<p class="sub">Cada compra ou contratação da Câmara, com o que diz o empenho. Não inclui a folha de pagamento. Pagamentos a pessoa física aparecem sem nome (LGPD). A lista fica fechada: busque abaixo ou clique em "Ver todos".</p>
 <div class="filtros"><label>Buscar<input type="search" id="cm-busca" placeholder="Empresa, objeto ou número"></label></div>
 <p class="contagem" id="cm-qtd"></p>
 <div class="tabela-box"><table class="tabela" id="cm-tab"><thead><tr><th>Data</th><th>Empenho</th><th>Fornecedor e objeto</th><th class="r">Empenhado</th><th class="r">Pago</th></tr></thead><tbody></tbody></table></div>
+<button type="button" class="btn-mais" id="cm-todos">Ver todos os empenhos</button>
 <button type="button" class="btn-mais" id="cm-mais" hidden>Ver mais</button>
 </section>
 
@@ -111,7 +124,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </section>
 <section class="wrap sec">
 <h2>Em levantamento</h2>
-<ul class="lista-dev"><li>Projetos de lei apresentados e aprovados, com o andamento de cada um.</li><li>Quem votou como nas votações importantes.</li><li>Salários por cargo, diárias e assessores.</li></ul>
+<ul class="lista-dev"><li>Atividade de cada vereador: projetos de lei, indicações e requerimentos, com o andamento de cada um.</li><li>Requerimentos de informação e as respostas da Prefeitura, com busca por vereador, tempo de resposta e anexos.</li><li>Sessões com o vídeo da TV Câmara e o resumo do que aconteceu.</li></ul>
 </section>
 <section class="wrap duo" id="fonte">
 <div class="box">

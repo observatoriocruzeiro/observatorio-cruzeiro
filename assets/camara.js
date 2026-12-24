@@ -5,8 +5,26 @@
   function curto(v) { v = v || 0; return Math.abs(v) >= 1e6 ? 'R$ ' + (v / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + ' mi' : Math.abs(v) >= 1e3 ? 'R$ ' + (v / 1e3).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mil' : brl.format(v); }
   function sem(t) { return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   function cap(t) { t = String(t || ''); return t === t.toUpperCase() ? t.toLowerCase().replace(/(^|\s)(\S)/g, function (m, a, b) { return a + b.toUpperCase(); }).replace(/ (De|Da|Do|Dos|Das|E) /g, function (m) { return m.toLowerCase(); }).replace(/\b(Ltda|Me|Epp|Eireli|S\/a|Uvesp|Cie)\b/gi, function (m) { return m.toUpperCase(); }) : t; }
+
+  var CORES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2'], CINZA = '#b8b8b0';
+  function pizza(itens, n, fmt) {
+    var top = itens.slice(0, n), resto = itens.slice(n).reduce(function (t, x) { return t + x.v; }, 0);
+    if (resto > 0) top = top.concat([{ nome: 'Outros', v: resto, outros: true }]);
+    var tot = top.reduce(function (t, x) { return t + Math.max(0, x.v); }, 0) || 1, a0 = -Math.PI / 2, R = 70, r = 44, c = 80;
+    var arcos = top.map(function (x, i) {
+      var f = Math.max(0, x.v) / tot, a1 = a0 + f * 2 * Math.PI, big = f > 0.5 ? 1 : 0;
+      var p = function (ang, rad) { return (c + rad * Math.cos(ang)).toFixed(2) + ' ' + (c + rad * Math.sin(ang)).toFixed(2); };
+      var d = f >= 0.9999 ? 'M ' + p(-Math.PI / 2, R) + ' A ' + R + ' ' + R + ' 0 1 1 ' + p(Math.PI * 1.5 - 0.0001, R) + ' L ' + p(Math.PI * 1.5 - 0.0001, r) + ' A ' + r + ' ' + r + ' 0 1 0 ' + p(-Math.PI / 2, r) + ' Z'
+        : 'M ' + p(a0, R) + ' A ' + R + ' ' + R + ' 0 ' + big + ' 1 ' + p(a1, R) + ' L ' + p(a1, r) + ' A ' + r + ' ' + r + ' 0 ' + big + ' 0 ' + p(a0, r) + ' Z';
+      var cor = x.outros ? CINZA : CORES[i % CORES.length];
+      a0 = a1; x.cor = cor; x.pct = Math.round(f * 100);
+      return '<path d="' + d + '" fill="' + cor + '" stroke="#fff" stroke-width="2"><title>' + esc(x.nome) + ': ' + fmt(x.v) + ' (' + x.pct + '%)</title></path>';
+    }).join('');
+    return '<div class="pz"><svg viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Gráfico de pizza">' + arcos + '</svg><ul class="pz-leg">' +
+      top.map(function (x) { return '<li><i style="background:' + x.cor + '"></i><span>' + esc(cap(x.nome)) + '</span><b>' + x.pct + '%</b></li>'; }).join('') + '</ul></div>';
+  }
   var MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
-  var D = {}, ANOS = [], ANO = null, MOSTRA = 40;
+  var D = {}, ANOS = [], ANO = null, MOSTRA = 40, ABERTO = false;
 
   function barraLista(itens, n) {
     var mx = itens.length ? itens[0].empenhado : 1;
@@ -45,6 +63,10 @@
     var d = D[ANO]; if (!d) return;
     var q = sem($('#cm-busca').value).trim();
     var L = d.empenhos.slice().reverse().filter(function (e) { return !q || sem(e.credor + ' ' + e.historico + ' ' + e.nr + ' ' + e.elemento).indexOf(q) >= 0; });
+    var mostra = ABERTO || q;
+    $('#cm-tab').hidden = !mostra; $('#cm-todos').hidden = !!mostra;
+    $('#cm-todos').textContent = 'Ver todos os ' + d.empenhos.length + ' empenhos de ' + ANO;
+    if (!mostra) { $('#cm-qtd').textContent = d.empenhos.length + ' empenhos · ' + brl.format(d.empenhos.reduce(function (t, e) { return t + e.empenhado; }, 0)) + ' empenhados'; $('#cm-mais').hidden = true; return; }
     $('#cm-qtd').textContent = L.length + (L.length === 1 ? ' empenho' : ' empenhos') + ' · ' + brl.format(L.reduce(function (t, e) { return t + e.empenhado; }, 0)) + ' empenhados';
     $('#cm-tab tbody').innerHTML = L.slice(0, MOSTRA).map(linha).join('');
     var b = $('#cm-mais'); b.hidden = L.length <= MOSTRA; b.textContent = 'Ver mais (' + (L.length - MOSTRA) + ' restantes)';
@@ -62,6 +84,7 @@
     });
     var L = Object.keys(m).map(function (k) { return { nome: k, empenhado: m[k] }; }).sort(function (a, b) { return b.empenhado - a.empenhado; });
     var tot = L.reduce(function (t, x) { return t + x.empenhado; }, 0) || 1;
+    $('#cm-modal-pizza').innerHTML = pizza(L.map(function (x) { return { nome: x.nome, v: x.empenhado }; }), 5, curto);
     $('#cm-modal').innerHTML = '<ul class="cm-barras">' + L.map(function (x) {
       return '<li><div class="cm-bl"><span>' + esc(x.nome) + '</span><b>' + curto(x.empenhado) + ' · ' + Math.round(x.empenhado / tot * 100) + '%</b></div><i style="width:' + Math.max(1, x.empenhado / L[0].empenhado * 100).toFixed(1) + '%"></i></li>';
     }).join('') + '</ul><p class="nota-mini">"Sem modalidade informada" inclui adiantamentos, tarifas, contas de consumo e outras despesas que não passam por contratação.</p>';
@@ -102,14 +125,39 @@
     if (!CTR[a]) fetch('dados/camara-contratos-' + a + '.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { contratos: [] }; }).catch(function () { return { contratos: [] }; }).then(function (d) { CTR[a] = d; if (ANO === a) contratos(a); });
     if (!LIC[a]) fetch('dados/camara-licitacoes-' + a + '.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { licitacoes: [] }; }).catch(function () { return { licitacoes: [] }; }).then(function (d) { LIC[a] = d; if (ANO === a) licit(a); });
   }
+
+  function pessoal(P, d) {
+    var R = P.retrato; if (!R) return;
+    var NOME = { agentes: 'Vereadores (agentes políticos)', comissionados: 'Comissionados', efetivos: 'Concursados (efetivos)', aposentados: 'Aposentados', outros: 'Outros' };
+    var comp = R.competencia.split('-'), mesN = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'][+comp[1] - 1];
+    var rs = R.resumo, ks = Object.keys(rs).sort(function (a, b) { return rs[b].custo - rs[a].custo; });
+    var qt = ks.reduce(function (t, k) { return t + rs[k].qtd; }, 0), ct = ks.reduce(function (t, k) { return t + rs[k].custo; }, 0);
+    var di = d ? d.elementos.filter(function (e) { return /di[aá]rias/i.test(e.nome); }).reduce(function (t, e) { return t + e.empenhado; }, 0) : 0;
+    $('#cm-pes-sub').innerHTML = 'Em ' + mesN + ' de ' + comp[0] + ', a Câmara pagou <b>' + qt + ' pessoas</b>, num total de <b>' + curto(ct) + '</b> no mês: ' +
+      ks.map(function (k) { return rs[k].qtd + ' ' + NOME[k].toLowerCase(); }).join(', ') + '.' + (d ? ' Diárias em ' + d.ano + ': ' + curto(di) + '.' : '');
+    $('#cm-pes-pizza').innerHTML = pizza(ks.map(function (k) { return { nome: NOME[k] + ' (' + rs[k].qtd + ')', v: rs[k].custo }; }), 5, curto) + '<p class="nota-mini">Fatia = parte do custo da folha no mês.</p>';
+    var porAno = {};
+    P.serie.forEach(function (s) { var a = s.competencia.slice(0, 4), m = +s.competencia.slice(5); if (!porAno[a] || m <= 6 || +porAno[a].competencia.slice(5) < 6) porAno[a] = porAno[a] && +porAno[a].competencia.slice(5) === 6 ? porAno[a] : s; });
+    var anos = Object.keys(porAno).sort(), mx = Math.max.apply(null, anos.map(function (a) { var s = porAno[a]; return Object.keys(NOME).reduce(function (t, k) { return t + ((s[k] || {}).qtd || 0); }, 0); }));
+    $('#cm-pes-serie').innerHTML = '<div class="barras-saae">' + anos.slice().reverse().map(function (a) {
+      var s = porAno[a], q = function (k) { return (s[k] || {}).qtd || 0; }, tot = q('agentes') + q('comissionados') + q('efetivos') + q('aposentados');
+      return '<div class="bs-lin"><span class="bs-rot"><b>' + a + '</b> <small>' + s.competencia.slice(5) + '/' + a.slice(2) + '</small></span><span class="bs-bar"><span style="width:' + (100 * tot / mx).toFixed(1) + '%;background:#237A16"></span></span><span class="bs-val">' + tot + ' pessoas</span></div><div class="bs-sub nota-mini">' + q('agentes') + ' vereadores · ' + q('comissionados') + ' comissionados · ' + q('efetivos') + ' concursados · ' + q('aposentados') + ' aposentados</div>';
+    }).join('') + '</div><p class="nota-mini">Junho de cada ano (ou o último mês disponível), para evitar meses de troca de mandato. Inclui aposentados pagos pela Câmara.</p>';
+    $('#cm-pes-tab tbody').innerHTML = R.linhas.map(function (l) {
+      return '<tr><td>' + esc(l.cargo) + '</td><td>' + esc(NOME[l.tipo] || l.tipo) + '</td><td class="r">' + l.qtd + '</td><td class="r nw">' + (l.min === l.max ? brl.format(l.min) : brl.format(l.min) + ' a ' + brl.format(l.max)) + '</td><td class="r nw">' + brl.format(l.total) + '</td></tr>';
+    }).join('');
+    $('#cm-pes-nota').textContent = 'Fonte: Portal da Transparência do município, remunerações da Câmara Municipal, ' + mesN + ' de ' + comp[0] + '. Remuneração bruta do mês, que pode incluir 13º, férias e outros valores eventuais. Sem nomes.';
+  }
   function mostrar(a) {
     ANO = a; var d = D[a]; if (!d) return;
     document.querySelectorAll('[data-ano]').forEach(function (el) { el.textContent = a; });
     $('#atualizado').textContent = 'Dados do TCE-SP até ' + MES[d.ate_mes - 1] + ' de ' + a + '.';
     kpis(d);
+    $('#cm-el-pizza').innerHTML = pizza(d.elementos.map(function (x) { return { nome: x.nome, v: x.empenhado }; }), 5, curto);
     $('#cm-elementos').innerHTML = barraLista(d.elementos, 12);
-    $('#cm-forn').innerHTML = barraLista(d.fornecedores, 12) + '<p class="nota-mini">Sem a folha de pagamento.' + (d.pessoa_fisica ? ' Pessoas físicas, somadas e sem nome: ' + curto(d.pessoa_fisica.empenhado) + '.' : '') + '</p>';
+    $('#cm-forn').innerHTML = barraLista(d.fornecedores, 12) + '<p class="nota-mini">Não inclui salários. ' + (d.pessoa_fisica ? 'Além das empresas, a Câmara pagou ' + curto(d.pessoa_fisica.empenhado) + ' a pessoas físicas (palestrantes, autônomos, reembolsos), em ' + d.pessoa_fisica.empenhos + ' empenhos; pela LGPD, elas não aparecem pelo nome.' : '') + '</p>';
     meses(d); modal(d); extras(a);
+    if (window._PES) pessoal(window._PES, d);
     MOSTRA = 40; lista();
   }
 
@@ -128,6 +176,7 @@
     $('#cm-ver-geral').innerHTML = '<h3 class="h3-painel">Canais gerais da Câmara</h3><p>Telefone ' + tel(c.telefone) + ' · <a href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a><br>' + esc(c.endereco) + ' · atendimento das ' + esc(c.horario) + '<br><a href="' + esc(c.site) + '" rel="noopener" target="_blank">Site da Câmara</a></p><p class="nota-mini">Contatos conferidos em ' + v.atualizado.split('-').reverse().join('/') + '.</p>';
   }
 
+  fetch('dados/camara-pessoal.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (p) { window._PES = p; pessoal(p, D[ANO]); }).catch(function () {});
   fetch('dados/vereadores.json?' + Date.now()).then(function (r) { return r.json(); }).then(vereadores).catch(function () {});
   fetch('dados/camara-anos.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (x) {
     ANOS = x.anos;
@@ -140,6 +189,7 @@
     sel.onchange = function () { mostrar(+sel.value); };
     $('#cm-busca').oninput = function () { MOSTRA = 40; lista(); };
     $('#cm-mais').onclick = function () { MOSTRA += 80; lista(); };
+    $('#cm-todos').onclick = function () { ABERTO = true; lista(); };
     mostrar(+sel.value);
   }).catch(function (e) { console.error(e); });
 })();

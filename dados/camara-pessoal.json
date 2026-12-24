@@ -1,0 +1,1570 @@
+{
+ "fonte": "Portal da Transparência do município, remunerações da Câmara Municipal (entidade 1)",
+ "obs": "Remuneração bruta do mês; pode incluir 13º, férias e outros valores eventuais.",
+ "serie": [
+  {
+   "competencia": "2021-01",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 101457.68
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "outros": {
+    "qtd": 3,
+    "custo": 0.0
+   },
+   "aposentados": {
+    "qtd": 8,
+    "custo": 44612.37
+   }
+  },
+  {
+   "competencia": "2021-02",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 99059.38
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 8,
+    "custo": 44612.37
+   }
+  },
+  {
+   "competencia": "2021-03",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 115663.73
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 8,
+    "custo": 44612.37
+   }
+  },
+  {
+   "competencia": "2021-04",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 115663.73
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 8,
+    "custo": 44612.37
+   }
+  },
+  {
+   "competencia": "2021-05",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 108127.38
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 8,
+    "custo": 44612.37
+   }
+  },
+  {
+   "competencia": "2021-06",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 22,
+    "custo": 107977.44
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 8,
+    "custo": 44612.37
+   }
+  },
+  {
+   "competencia": "2021-07",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 22,
+    "custo": 107977.44
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 8,
+    "custo": 44612.37
+   }
+  },
+  {
+   "competencia": "2021-08",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 113357.84
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 41753.58
+   }
+  },
+  {
+   "competencia": "2021-09",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 115663.73
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 41753.58
+   }
+  },
+  {
+   "competencia": "2021-10",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 115663.73
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 41753.58
+   }
+  },
+  {
+   "competencia": "2021-11",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 115663.73
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 41753.58
+   }
+  },
+  {
+   "competencia": "2021-12",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 87654.1
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 115663.73
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 41753.58
+   }
+  },
+  {
+   "competencia": "2022-01",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 88538.9
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 115663.73
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 41753.58
+   }
+  },
+  {
+   "competencia": "2022-02",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 97658.39
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-03",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 97658.39
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-04",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 97658.39
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-05",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 97658.39
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-06",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 99613.75
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-07",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 99613.75
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-08",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 99613.75
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-09",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 100782.66
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 127577.18
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-10",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 100782.66
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 123751.63
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-11",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 101424.39
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 117418.1
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2022-12",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 101719.84
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   },
+   "comissionados": {
+    "qtd": 2,
+    "custo": 0.0
+   }
+  },
+  {
+   "competencia": "2023-01",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 101719.84
+   },
+   "comissionados": {
+    "qtd": 17,
+    "custo": 89410.08
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 7,
+    "custo": 46054.2
+   }
+  },
+  {
+   "competencia": "2023-02",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 108893.34
+   },
+   "comissionados": {
+    "qtd": 21,
+    "custo": 119363.52
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 6,
+    "custo": 45869.96
+   }
+  },
+  {
+   "competencia": "2023-03",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 109165.74
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136231.53
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 6,
+    "custo": 45869.96
+   }
+  },
+  {
+   "competencia": "2023-04",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 110922.05
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136915.79
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 6,
+    "custo": 45869.96
+   }
+  },
+  {
+   "competencia": "2023-05",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 113242.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 130753.85
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 6,
+    "custo": 45869.96
+   }
+  },
+  {
+   "competencia": "2023-06",
+   "efetivos": {
+    "qtd": 17,
+    "custo": 115609.63
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136915.79
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2023-07",
+   "efetivos": {
+    "qtd": 16,
+    "custo": 112945.74
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136915.79
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2023-08",
+   "efetivos": {
+    "qtd": 16,
+    "custo": 113783.48
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136915.79
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2023-09",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 114101.74
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136915.79
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2023-10",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 119330.01
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 123772.09
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2023-11",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 124398.03
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 132973.08
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2023-12",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 124398.03
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 134796.36
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2024-01",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 124398.03
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136915.79
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 43590.33
+   }
+  },
+  {
+   "competencia": "2024-02",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 130145.2
+   },
+   "comissionados": {
+    "qtd": 21,
+    "custo": 134650.81
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-03",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 130145.2
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 136960.66
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-04",
+   "efetivos": {
+    "qtd": 15,
+    "custo": 130145.2
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 142293.17
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-05",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 115424.83
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 143241.33
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-06",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 115424.83
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 143241.33
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-07",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 115424.83
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 143241.33
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-08",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 115424.83
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 143241.33
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-09",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 115424.83
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 143241.33
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-10",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 128938.88
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 16,
+    "custo": 113174.51
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-11",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 131560.92
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "comissionados": {
+    "qtd": 16,
+    "custo": 113174.51
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2024-12",
+   "efetivos": {
+    "qtd": 14,
+    "custo": 142420.57
+   },
+   "agentes": {
+    "qtd": 10,
+    "custo": 57770.16
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2025-01",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 136689.16
+   },
+   "comissionados": {
+    "qtd": 5,
+    "custo": 41178.29
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 45604.21
+   }
+  },
+  {
+   "competencia": "2025-02",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 131274.78
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 181476.0
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-03",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 131274.78
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-04",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 133455.23
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-05",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 133455.23
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-06",
+   "agentes": {
+    "qtd": 13,
+    "custo": 146823.34
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 133455.23
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 182676.58
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-07",
+   "agentes": {
+    "qtd": 13,
+    "custo": 149133.79
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 133455.23
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 182126.58
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-08",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 133455.23
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-09",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 14,
+    "custo": 133455.23
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-10",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 135434.65
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-11",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 138912.6
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2025-12",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 138912.6
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2026-01",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 138912.6
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 185059.91
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2026-02",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 139985.76
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 184876.58
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 47806.8
+   }
+  },
+  {
+   "competencia": "2026-03",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 145627.44
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 189411.64
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-04",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 145627.44
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 192462.31
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-05",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 145627.44
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 192462.31
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-06",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 145627.44
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 192462.31
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-07",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 149172.11
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 189411.64
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-08",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 149172.11
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 190746.31
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-09",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 149172.11
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 192288.98
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-10",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 149172.11
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 192462.31
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  },
+  {
+   "competencia": "2026-11",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 149172.11
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 192462.31
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  }
+ ],
+ "retrato": {
+  "competencia": "2026-11",
+  "linhas": [
+   {
+    "cargo": "Vereador",
+    "tipo": "agentes",
+    "qtd": 12,
+    "min": 11552.23,
+    "max": 11552.23,
+    "total": 138626.76
+   },
+   {
+    "cargo": "Chefe de Gabinete de Vereador",
+    "tipo": "comissionados",
+    "qtd": 12,
+    "min": 5720.0,
+    "max": 5720.0,
+    "total": 68640.0
+   },
+   {
+    "cargo": "Assessor Parlamentar",
+    "tipo": "comissionados",
+    "qtd": 13,
+    "min": 5200.0,
+    "max": 5200.0,
+    "total": 67600.0
+   },
+   {
+    "cargo": "APOSENTADO",
+    "tipo": "aposentados",
+    "qtd": 5,
+    "min": 2941.79,
+    "max": 27828.07,
+    "total": 49719.08
+   },
+   {
+    "cargo": "Coordenador Contábil",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 21739.28,
+    "max": 21739.28,
+    "total": 21739.28
+   },
+   {
+    "cargo": "Diretor",
+    "tipo": "comissionados",
+    "qtd": 2,
+    "min": 9587.76,
+    "max": 10377.83,
+    "total": 19965.59
+   },
+   {
+    "cargo": "Tecnico Contábil",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 18745.71,
+    "max": 18745.71,
+    "total": 18745.71
+   },
+   {
+    "cargo": "Assessor da Presidência",
+    "tipo": "comissionados",
+    "qtd": 2,
+    "min": 7072.0,
+    "max": 8429.06,
+    "total": 15501.06
+   },
+   {
+    "cargo": "Supervisor de Recursos Humanos",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 13266.85,
+    "max": 13266.85,
+    "total": 13266.85
+   },
+   {
+    "cargo": "Presidente da Camara",
+    "tipo": "agentes",
+    "qtd": 1,
+    "min": 13202.55,
+    "max": 13202.55,
+    "total": 13202.55
+   },
+   {
+    "cargo": "Tecnico de Materiais e Suprimentos",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 12943.27,
+    "max": 12943.27,
+    "total": 12943.27
+   },
+   {
+    "cargo": "Tecnico Legislativo VIII (Secr Legisl)",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 12627.58,
+    "max": 12627.58,
+    "total": 12627.58
+   },
+   {
+    "cargo": "Técnico legislativo VII (Secr. Geral)",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 12627.58,
+    "max": 12627.58,
+    "total": 12627.58
+   },
+   {
+    "cargo": "Coordenador de Comunicação Social",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 10623.14,
+    "max": 10623.14,
+    "total": 10623.14
+   },
+   {
+    "cargo": "Chefe de Gabinete da Presidência",
+    "tipo": "comissionados",
+    "qtd": 1,
+    "min": 10377.83,
+    "max": 10377.83,
+    "total": 10377.83
+   },
+   {
+    "cargo": "Diretor Financeiro",
+    "tipo": "comissionados",
+    "qtd": 1,
+    "min": 10377.83,
+    "max": 10377.83,
+    "total": 10377.83
+   },
+   {
+    "cargo": "Redatora de Debates (Secr.Legislativa)",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 9624.04,
+    "max": 9624.04,
+    "total": 9624.04
+   },
+   {
+    "cargo": "Agente de Manut e Vigilância Patrimonial",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 8506.25,
+    "max": 8506.25,
+    "total": 8506.25
+   },
+   {
+    "cargo": "Tecnico em Serviços Administrativos",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 8506.25,
+    "max": 8506.25,
+    "total": 8506.25
+   },
+   {
+    "cargo": "Tecnico Legislativo III (Recepção Geral)",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 5590.27,
+    "max": 5590.27,
+    "total": 5590.27
+   },
+   {
+    "cargo": "Motorista",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 5320.9,
+    "max": 5320.9,
+    "total": 5320.9
+   },
+   {
+    "cargo": "Vigilante Patrimonial",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 5191.11,
+    "max": 5191.11,
+    "total": 5191.11
+   },
+   {
+    "cargo": "Controlador Interno",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 3859.88,
+    "max": 3859.88,
+    "total": 3859.88
+   },
+   {
+    "cargo": "Coordenador de Tecnologia da Informação",
+    "tipo": "efetivos",
+    "qtd": 1,
+    "min": 0.0,
+    "max": 0.0,
+    "total": 0.0
+   }
+  ],
+  "resumo": {
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 149172.11
+   },
+   "comissionados": {
+    "qtd": 31,
+    "custo": 192462.31
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
+  }
+ }
+}

@@ -794,6 +794,11 @@ def main():
             camara_contratos.main([hoje.year - 1, hoje.year] if hoje.month == 1 else [hoje.year])
         except Exception as e:  # noqa: BLE001
             print(f"ERRO contratos da Câmara: {e}", file=sys.stderr)
+        try:
+            import camara_pessoal
+            camara_pessoal.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO pessoal da Câmara: {e}", file=sys.stderr)
         if datetime.now(BRT).day == 1 or os.environ.get("VEREADORES"):
             try:
                 import vereadores
