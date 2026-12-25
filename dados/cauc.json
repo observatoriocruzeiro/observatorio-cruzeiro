@@ -1,8 +1,8 @@
 {
  "fonte": "Tesouro Nacional, CAUC (Serviço Auxiliar de Informações para Transferências Voluntárias)",
  "consulta": "https://cauc.tesouro.gov.br",
- "data_pesquisa": "2026-12-23",
- "coletado_em": "2026-12-24",
+ "data_pesquisa": "2026-12-24",
+ "coletado_em": "2026-12-25",
  "itens": [
   {
    "codigo": "1.1",
@@ -16,9 +16,9 @@
    "codigo": "1.2",
    "nome": "Pagamento de precatórios",
    "grupo": "certidao",
-   "situacao": "pendente",
+   "situacao": "desabilitado",
    "validade": null,
-   "valor": "!"
+   "valor": "Desabilitado"
   },
   {
    "codigo": "1.3",
@@ -33,8 +33,8 @@
    "nome": "Empréstimos e financiamentos com a União",
    "grupo": "certidao",
    "situacao": "ok",
-   "validade": "2026-12-23",
-   "valor": "23/12/26"
+   "validade": "2026-12-24",
+   "valor": "24/12/26"
   },
   {
    "codigo": "1.5",
@@ -49,16 +49,16 @@
    "nome": "Prestação de contas de convênios (SIAFI)",
    "grupo": "contas",
    "situacao": "ok",
-   "validade": "2026-12-23",
-   "valor": "23/12/26"
+   "validade": "2026-12-24",
+   "valor": "24/12/26"
   },
   {
    "codigo": "2.1.2",
    "nome": "Prestação de contas de convênios (Transferegov)",
    "grupo": "contas",
    "situacao": "ok",
-   "validade": "2026-12-23",
-   "valor": "23/12/26"
+   "validade": "2026-12-24",
+   "valor": "24/12/26"
   },
   {
    "codigo": "3.1.1",
@@ -137,24 +137,24 @@
    "nome": "Cadastro da Dívida Pública",
    "grupo": "relatorios",
    "situacao": "ok",
-   "validade": "2026-12-23",
-   "valor": "23/12/26"
+   "validade": "2026-12-24",
+   "valor": "24/12/26"
   },
   {
    "codigo": "3.6",
    "nome": "Transparência das contas na internet",
    "grupo": "relatorios",
    "situacao": "ok",
-   "validade": "2026-12-23",
-   "valor": "23/12/26"
+   "validade": "2026-12-24",
+   "valor": "24/12/26"
   },
   {
    "codigo": "3.7",
    "nome": "Sistema único de contabilidade (Siafic)",
    "grupo": "relatorios",
    "situacao": "ok",
-   "validade": "2026-12-23",
-   "valor": "23/12/26"
+   "validade": "2026-12-24",
+   "valor": "24/12/26"
   },
   {
    "codigo": "4.1",
@@ -185,8 +185,8 @@
    "nome": "Mínimo de 15% em saúde",
    "grupo": "limites",
    "situacao": "ok",
-   "validade": "2026-12-23",
-   "valor": "23/12/26"
+   "validade": "2026-12-24",
+   "valor": "24/12/26"
   },
   {
    "codigo": "5.3",
@@ -229,5 +229,13 @@
    "valor": "30/01/27"
   }
  ],
- "mudancas": []
+ "mudancas": [
+  {
+   "data": "2026-12-24",
+   "codigo": "1.2",
+   "nome": "Pagamento de precatórios",
+   "de": "pendente",
+   "para": "desabilitado"
+  }
+ ]
 }
