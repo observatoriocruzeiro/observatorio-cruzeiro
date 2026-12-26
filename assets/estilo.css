@@ -640,3 +640,36 @@ body{padding-bottom:64px}
 .tab-ativ tbody th,.tab-ativ thead th:first-child{position:sticky;left:0;background:#fff;z-index:1}
 #cm-estag-txt p{margin:0 0 10px}
 .plano-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}.plano-card{background:#fff;border-radius:14px;padding:20px 22px;border:1px solid var(--linha,#e3e3dc)}.plano-card h3{margin:8px 0 2px;font-size:19px}.plano-ano{color:#666;font-size:14px;margin:0 0 10px}.plano-topo{display:flex;justify-content:space-between;align-items:center;gap:8px}.plano-tema{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#555}.plano-sit{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px}.plano-sit.vigente{background:#e3f3df;color:#1d6b16}.plano-sit.andamento{background:#fff3d6;color:#7a5a00}.plano-sit.revisao{background:#fde4dc;color:#a8361a}.plano-sit.cinza{background:#ececea;color:#555}.plano-acoes{background:#f6f6f2;border-radius:8px;padding:10px 12px;font-size:14px;margin:10px 0}
+/* ---- Mapa "O que tem na sua rua?" ---- */
+.mp-busca{position:relative;display:flex;gap:10px;max-width:660px;margin-top:4px}
+.mp-busca input{flex:1 1 auto;min-width:0;padding:15px 16px;border-radius:8px;border:0;font:inherit;font-size:17px;color:var(--tinta)}
+.mp-busca button{background:var(--azul);color:var(--tinta);border:0;padding:0 22px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}
+#mp-sug{position:absolute;z-index:1200;top:100%;left:0;right:0;margin:6px 0 0;padding:6px;list-style:none;background:#fff;color:var(--tinta);border:1px solid var(--borda);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);max-height:320px;overflow:auto}
+#mp-sug li{padding:11px 12px;border-radius:7px;cursor:pointer;font-size:16px}#mp-sug li small{display:block;color:var(--muted);font-size:13px}
+#mp-sug li:hover,#mp-sug li[aria-selected="true"]{background:var(--tint)}
+.mp-sec{padding-top:28px}
+.mp-tipos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.mp-tipos button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--borda);border-radius:999px;background:#fff;font:inherit;font-size:15px;font-weight:600;color:var(--muted);cursor:pointer}
+.mp-tipos button i{width:13px;height:13px;border-radius:50%;border:2px solid var(--c);background:transparent}
+.mp-tipos button[aria-pressed="true"]{border-color:var(--c);color:var(--tinta)}.mp-tipos button[aria-pressed="true"] i{background:var(--c)}
+.mp-filtros{max-width:560px}
+.mp-grade{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px;align-items:start}
+#mp-mapa{height:600px;border:1px solid var(--borda);border-radius:12px;background:#E6E4E0;z-index:0}
+#mp-lista{max-height:600px;overflow:auto;background:#fff;border:1px solid var(--borda);border-radius:12px;padding:18px 20px;outline-offset:2px}
+#mp-lista h2{margin:0 0 4px;font-size:23px}#mp-lista h3,.mp-pop h3{margin:18px 0 6px;font-size:17px}
+#mp-lista .mp-sub{margin:0 0 12px;color:var(--muted);font-size:15px}
+.mp-it{border-top:1px solid #E8E5E2;padding:12px 0;font-size:15px;line-height:1.45}
+.mp-it p{margin:4px 0;overflow-wrap:anywhere}
+.mp-tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700}.mp-tag i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.mp-val{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}
+.mp-it small{color:var(--muted);font-size:13px}.mp-it a{font-weight:600}
+.mp-onde{border:0;background:none;padding:6px 0;font:inherit;font-weight:600;color:var(--verde);text-decoration:underline;cursor:pointer;text-align:left}
+.mp-aprox{display:inline-block;background:#FFF4CC;color:#6B5300;font-size:12px;font-weight:700;padding:3px 7px;border-radius:4px}
+.mp-it details summary,.mp-pag>summary{cursor:pointer;font-weight:600;padding:8px 0}
+.mp-pag{border-top:1px solid #E8E5E2}
+.mp-ic{display:flex;align-items:center;justify-content:center;box-sizing:border-box;border-radius:50%;background:var(--c);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45);font:700 12px Inter,sans-serif}
+.mp-ic.ap{background:#fff;color:var(--c);border:2px dashed var(--c)}
+.mp-pop p{margin:4px 0!important}
+.mp-pop{max-height:300px;overflow:auto;font-family:Inter,sans-serif}.mp-pop h2{margin:0 0 4px;font-size:18px}
+.leaflet-popup-content{margin:14px 16px!important}
+@media (max-width:860px){.mp-grade{grid-template-columns:minmax(0,1fr)}#mp-mapa{height:62vh;min-height:360px}#mp-lista{max-height:none}}

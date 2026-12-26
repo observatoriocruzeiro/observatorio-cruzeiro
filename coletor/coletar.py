@@ -884,6 +884,11 @@ def main():
                     salvar_licitacoes(chave, ent["id"], a_)
                 except Exception as e:  # noqa: BLE001
                     print(f"ERRO licitações {a_}: {e}", file=sys.stderr)
+        try:
+            import mapa  # por último: usa licitações, contratos e emendas já atualizados
+            mapa.main()
+        except (SystemExit, Exception) as e:  # noqa: BLE001
+            print(f"ERRO mapa: {e}", file=sys.stderr)
 
 
 def coletar_ano(ano):
