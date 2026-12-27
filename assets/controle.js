@@ -85,5 +85,9 @@
       $('#mp-tema').onchange = desenhaMP;
       $('#mp-qtd').textContent = MP.length + ' recomendações';
       desenhaMP(); novosDoPortal(); desenhaTCE(d.tce); desenhaSAAE(d.tce_saae || []); desenhaSAAE(d.tce_camara || [], 'tce-camara-lista'); desenhaMPCamara(d.mp_camara || []);
+      var irr = function (L) { return (L || []).filter(function (a) { return /^Irregulares/.test(a.decisao); }).length; }, julg = function (L) { return (L || []).filter(function (a) { return !/an[aá]lise/i.test(a.decisao); }).length; };
+      var r = $('#res-pref'); if (r) r.textContent = MP.length + ' recomendações do MP · ' + d.tce.length + ' relatórios do TCE';
+      r = $('#res-cam'); if (r) r.textContent = irr(d.tce_camara) + ' de ' + julg(d.tce_camara) + ' contas irregulares · ' + (d.mp_camara || []).length + ' ação do MP';
+      r = $('#res-saae'); if (r) r.textContent = irr(d.tce_saae) + ' de ' + julg(d.tce_saae) + ' contas irregulares na 1ª decisão';
     });
 })();
