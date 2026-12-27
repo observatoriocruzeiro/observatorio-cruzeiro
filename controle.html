@@ -64,12 +64,13 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="filtros"><label>Tema<select id="mp-tema"><option value="">Todos</option></select></label></div>
 <div id="mp-lista" class="ctrl-lista"></div>
 <div id="mp-novos"></div>
-<div id="mp-lista" class="ctrl-lista"></div>
-<div id="mp-novos"></div>
 <h3 class="h3-painel">Tribunal de Contas: acompanhamento das contas</h3>
 <p class="sub">O TCE acompanha as contas da Prefeitura ao longo do ano e publica relatórios de instrução. Abaixo, os pontos principais do relatório de dezembro de cada ano, de 2018 até hoje: em vermelho, o que descumpre a lei ou gerou alerta do Tribunal; em laranja, pontos de atenção; em verde, o que foi cumprido.</p>
 <div id="tce-lista" class="ctrl-lista"></div>
 <div class="explica"><b>O que é o limite do art. 167-A?</b> A Constituição compara as despesas correntes (salários, contas, custeio) com as receitas correntes do ano. Quando passam de 95%, o município é alertado para adotar medidas de ajuste, como não criar cargos nem dar aumentos. Acima de 100%, a Prefeitura gasta no dia a dia mais do que arrecada no dia a dia.</div>
+<h3 class="h3-painel" id="justica-prefeitura">Ações na Justiça <span class="selo-ano" id="aj-prefeitura-qtd"></span></h3>
+<p class="sub">Ações civis públicas, de improbidade administrativa e ações populares no Fórum de Cruzeiro em que a Prefeitura é parte. Um robô consulta o TJSP toda semana e as novas entram sozinhas. Ação na Justiça não é condenação: o número leva ao processo no TJSP, onde se vê o andamento.</p>
+<div class="aj" id="aj-prefeitura"></div>
 </section>
 
 <section class="wrap sec orgao-sec" aria-labelledby="t-cam" id="camara">
@@ -80,6 +81,9 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <h3 class="h3-painel" id="mp-camara">Ministério Público: ações</h3>
 <p class="sub">Não encontramos recomendações do MP à Câmara publicadas. Abaixo, a ação judicial do MP sobre a Câmara.</p>
 <div id="mp-camara-lista" class="ctrl-lista"></div>
+<h3 class="h3-painel" id="justica-camara">Ações na Justiça <span class="selo-ano" id="aj-camara-qtd"></span></h3>
+<p class="sub">Ações civis públicas, de improbidade administrativa e ações populares no Fórum de Cruzeiro em que a Câmara é parte. Um robô consulta o TJSP toda semana e as novas entram sozinhas. Ação na Justiça não é condenação: o número leva ao processo no TJSP, onde se vê o andamento.</p>
+<div class="aj" id="aj-camara"></div>
 </section>
 
 <section class="wrap sec orgao-sec" aria-labelledby="t-saae" id="saae">
@@ -87,11 +91,14 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <h3 class="h3-painel">Tribunal de Contas: julgamento das contas anuais</h3>
 <p class="sub">O TCE julga todo ano as contas do SAAE. De 2016 a 2024, <b>todas foram julgadas irregulares na primeira decisão</b>. Quatro reprovações já são definitivas (2018, 2019, 2022 e 2023); 2016, 2017, 2020 e 2021 viraram "regulares com ressalvas" em recurso, e 2024 ainda cabe recurso. Cada cartão tem o link da decisão no site do TCE. Veja também <a href="saae.html#caixa">como o caixa do SAAE virou dívida</a>.</p>
 <div id="tce-saae-lista" class="ctrl-lista"></div>
+<h3 class="h3-painel" id="justica-saae">Ações na Justiça <span class="selo-ano" id="aj-saae-qtd"></span></h3>
+<p class="sub">Ações civis públicas, de improbidade administrativa e ações populares no Fórum de Cruzeiro em que o SAAE é parte. Um robô consulta o TJSP toda semana e as novas entram sozinhas. Ação na Justiça não é condenação: o número leva ao processo no TJSP, onde se vê o andamento.</p>
+<div class="aj" id="aj-saae"></div>
 </section>
 
 <section class="wrap sec" id="fonte">
 <h2>De onde vêm os documentos</h2>
-<p class="sub">Recomendações do MP: site oficial da Prefeitura de Cruzeiro (cruzeiro.sp.gov.br), onde foram publicadas por ordem da Promotoria. O site é vasculhado todos os dias; o que aparecer de novo entra automaticamente na lista, com a data em que encontramos. Relatórios do TCE: sistema Audesp do Tribunal de Contas do Estado de São Paulo. Não publicamos procedimentos que não tenham sido tornados públicos pelos próprios órgãos.</p>
+<p class="sub">Recomendações do MP: site oficial da Prefeitura de Cruzeiro (cruzeiro.sp.gov.br), onde foram publicadas por ordem da Promotoria. O site é vasculhado todos os dias; o que aparecer de novo entra automaticamente na lista, com a data em que encontramos. Relatórios do TCE: sistema Audesp do Tribunal de Contas do Estado de São Paulo. Ações na Justiça: consulta processual pública do TJSP (e-SAJ, 1º grau, Foro de Cruzeiro), feita toda semana; só os órgãos públicos aparecem pelo nome, e as demais partes ficam como "pessoa física/outra parte". Não publicamos procedimentos que não tenham sido tornados públicos pelos próprios órgãos.</p>
 <p>Achou uma recomendação que não está aqui? Mande o link pelo e-mail <b>observatoriocruzeiro@gmail.com</b>, pelo direct do Instagram ou pelo Messenger do Facebook.</p>
 </section>
 <script src="assets/controle.js?v=__V__"></script>

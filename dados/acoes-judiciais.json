@@ -1,0 +1,1988 @@
+{
+ "atualizado": "2026-12-26",
+ "fonte": "TJSP — e-SAJ, consulta processual pública de 1º grau, Foro de Cruzeiro",
+ "criterio": "Processos em que Prefeitura/Município, Câmara ou SAAE de Cruzeiro são parte; classes: ação civil pública, improbidade administrativa, ação popular.",
+ "processos": [
+  {
+   "numero": "1501977-62.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Fornecimento de medicamentos",
+   "distribuicao": "30/09/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006CTP0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1001652-47.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Serviços",
+   "distribuicao": "23/08/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006C5R0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 150.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501439-81.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "16/07/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006BJ60000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 0,01",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501419-90.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "14/07/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006BHW0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 0,01",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501341-96.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "24/06/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006B8X0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501313-31.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "19/06/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006B6G0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "Estado de São Paulo"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000974-32.2026.8.26.0156",
+   "classe": "Ação Popular",
+   "assunto": "Responsabilidade Fiscal",
+   "distribuicao": "18/05/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006AN30000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 10.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501067-35.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "05/05/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0006AEH0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000618-37.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Internação compulsória",
+   "distribuicao": "01/04/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00069UK0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1500850-89.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Internação compulsória",
+   "distribuicao": "30/03/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00069SZ0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1500696-71.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "13/03/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00069HA0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000440-88.2026.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Obrigações",
+   "distribuicao": "11/03/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00069FA0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000075-34.2026.8.26.0156",
+   "classe": "Ação Civil de Improbidade Administrativa",
+   "assunto": "Dano ao Erário",
+   "distribuicao": "19/01/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00068DN0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 47.236,76",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000035-52.2026.8.26.0156",
+   "classe": "Ação Civil de Improbidade Administrativa",
+   "assunto": "Dano ao Erário",
+   "distribuicao": "13/01/2026",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C000688Q0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 38.144,42",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1502832-75.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Direitos da Personalidade",
+   "distribuicao": "19/12/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C000681A0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1502818-91.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Área de Preservação Permanente",
+   "distribuicao": "17/12/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00067ZS0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "SAAE de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura",
+    "saae"
+   ]
+  },
+  {
+   "numero": "1502515-77.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Dano Ambiental",
+   "distribuicao": "23/10/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C000670Q0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "SAAE de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "saae"
+   ]
+  },
+  {
+   "numero": "1004420-77.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "15/10/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00066V00000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "Estado de São Paulo"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1502030-77.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Posturas Municipais",
+   "distribuicao": "26/08/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00065LO0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501417-57.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Saneamento",
+   "distribuicao": "31/05/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00063GL0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [
+    "Em grau de recurso"
+   ],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "SAAE de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura",
+    "saae"
+   ]
+  },
+  {
+   "numero": "1501292-89.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Parcelamento do Solo",
+   "distribuicao": "14/05/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005W3B0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "SAAE de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Gestor",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura",
+    "saae"
+   ]
+  },
+  {
+   "numero": "1001378-20.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Ordem Urbanística",
+   "distribuicao": "20/03/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005UAM0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "SAAE de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura",
+    "saae"
+   ]
+  },
+  {
+   "numero": "1001351-37.2025.8.26.0156",
+   "classe": "Ação Civil de Improbidade Administrativa",
+   "assunto": "Dano ao Erário",
+   "distribuicao": "20/03/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005U9H0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 154.134,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1500739-42.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Direitos da Personalidade",
+   "distribuicao": "06/03/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005TU40000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000972-96.2025.8.26.0156",
+   "classe": "Ação Civil de Improbidade Administrativa",
+   "assunto": "Dano ao Erário",
+   "distribuicao": "26/02/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005TOG0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqte",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1500225-89.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Tratamento médico-hospitalar",
+   "distribuicao": "23/01/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005SK60000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Estado de São Paulo"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "Estado de São Paulo"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000028-94.2025.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Responsabilidade Fiscal",
+   "distribuicao": "07/01/2025",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005S2S0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Câmara Municipal de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "camara",
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1006395-71.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Fauna",
+   "distribuicao": "12/12/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005RLL0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1006070-96.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Ordem Urbanística",
+   "distribuicao": "24/11/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005QRM0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1004414-07.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Violação aos Princípios Administrativos",
+   "distribuicao": "02/09/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005MY30000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 300.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1004264-26.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Improbidade Administrativa",
+   "distribuicao": "26/08/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005MLG0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 3.730.338,58",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1502261-41.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "23/08/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005MJJ0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1003548-96.2024.8.26.0156",
+   "classe": "Ação Civil de Improbidade Administrativa",
+   "assunto": "Dano ao Erário",
+   "distribuicao": "17/07/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005L470000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 4.500.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501698-47.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Direitos da Personalidade",
+   "distribuicao": "28/05/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005J2A0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501648-21.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Direitos da Personalidade",
+   "distribuicao": "23/05/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005ITN0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1002171-90.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "08/05/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005HWF0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1501455-06.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Moradia",
+   "distribuicao": "03/05/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005HT50000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1002086-07.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Liminar",
+   "distribuicao": "03/05/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005HSP0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000744-58.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Improbidade Administrativa",
+   "distribuicao": "20/02/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005EZC0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 233.329,23",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000683-03.2024.8.26.0156",
+   "classe": "Ação Popular",
+   "assunto": "Ato Lesivo ao Patrimônio Artístico, Estético, Histórico ou Turístico",
+   "distribuicao": "17/02/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005EVG0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 55.746.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000209-32.2024.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Práticas Abusivas",
+   "distribuicao": "22/01/2024",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005E420000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1006402-97.2023.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Ordem Urbanística",
+   "distribuicao": "19/12/2023",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005DLF0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 10.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1005971-63.2023.8.26.0156",
+   "classe": "Ação Popular",
+   "assunto": "Ato Lesivo ao Patrimônio Artístico, Estético, Histórico ou Turístico",
+   "distribuicao": "05/12/2023",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005D3R0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1005118-54.2023.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Improbidade Administrativa",
+   "distribuicao": "31/10/2023",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0005BNW0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 31.410,59",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1001986-86.2023.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Meio Ambiente",
+   "distribuicao": "08/05/2023",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C000536J0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1001759-96.2023.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Dano ao Erário",
+   "distribuicao": "26/04/2023",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00052G00000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 412.431,38",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "LitisAtiv.",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000841-92.2023.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Assistência Social",
+   "distribuicao": "28/02/2023",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0004Y4D0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1002985-73.2022.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Pessoas com deficiência",
+   "distribuicao": "03/08/2022",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0004KRH0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "0000592-95.2022.8.26.0156",
+   "classe": "Ação Popular",
+   "assunto": "Atos Administrativos",
+   "distribuicao": "29/03/2022",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0004BXS0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000963-42.2022.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "INFRAESTRUTURA",
+   "distribuicao": "24/03/2022",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0004BOU0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1000129-39.2022.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "INFRAESTRUTURA",
+   "distribuicao": "20/01/2022",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00047H80000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1004141-04.2019.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Violação aos Princípios Administrativos",
+   "distribuicao": "30/10/2019",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0002RV20000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 10.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1003376-33.2019.8.26.0156",
+   "classe": "Ação Popular",
+   "assunto": "Violação aos Princípios Administrativos",
+   "distribuicao": "05/09/2019",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C0002OPS0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Câmara Municipal de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    }
+   ],
+   "orgaos": [
+    "camara",
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1003576-74.2018.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Dano ao Erário",
+   "distribuicao": "01/11/2018",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00029G70000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 3.595.305,39",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqda",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "1001825-52.2018.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Tratamento Médico-Hospitalar",
+   "distribuicao": "14/06/2018",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4C00022I40000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "2ª Vara Cível",
+   "valor": "R$ 1.000.000,00",
+   "situacao": [],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "pessoa física/outra parte"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "Prefeitura de Cruzeiro"
+    },
+    {
+     "polo": "TerIntCer",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "0006321-59.2009.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "Locação / Permissão / Concessão / Autorização / Cessão de Uso",
+   "distribuicao": "03/08/2009",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4CZ0904VL0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 50.000,00",
+   "situacao": [
+    "Extinto"
+   ],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura"
+   ]
+  },
+  {
+   "numero": "0002639-09.2003.8.26.0156",
+   "classe": "Ação Civil Pública",
+   "assunto": "DIREITO PROCESSUAL CIVIL E DO TRABALHO-Liquidação / Cumprimento / Execução-Obrigação de Fazer / Não Fazer",
+   "distribuicao": "11/08/2003",
+   "link": "https://esaj.tjsp.jus.br/cpopg/show.do?processo.codigo=4CZ03021B0000&processo.foro=156",
+   "visto_em": "2026-12-26",
+   "vara": "1ª Vara Cível",
+   "valor": "R$ 4.000.000,00",
+   "situacao": [
+    "Extinto"
+   ],
+   "partes": [
+    {
+     "polo": "Reqte",
+     "nome": "Ministério Público de SP"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "SAAE de Cruzeiro"
+    },
+    {
+     "polo": "Reqdo",
+     "nome": "Prefeitura de Cruzeiro"
+    }
+   ],
+   "orgaos": [
+    "prefeitura",
+    "saae"
+   ]
+  }
+ ]
+}

@@ -73,6 +73,47 @@
         }).join('') + '</ul><p class="ctrl-links"><a href="' + esc(a.pdf) + '" rel="noopener">Relatório completo do TCE (PDF)</a></p></article>';
     }).join('');
   }
+
+  // Ações na Justiça (TJSP e-SAJ), por órgão
+  var AJ_CL = function (c) { return /Improbidade/i.test(c) ? 'Improbidade' : (/Popular/i.test(c) ? 'Ação popular' : 'Ação civil pública'); };
+  var AJ_IND = /Pessoas com defici|Interna[çc][ãa]o compuls|medicamento|Tratamento m[ée]dico|Sa[úu]de|Vaga|Educa[çc][ãa]o Especial|Idos|Crian/i;
+  function desenhaAcoes(A, org) {
+    var el = document.getElementById('aj-' + org); if (!el) return;
+    var L = (A.processos || []).filter(function (p) { return (p.orgaos || []).indexOf(org) >= 0; });
+    var q = document.getElementById('aj-' + org + '-qtd'); if (q) q.textContent = L.length + (L.length === 1 ? ' ação' : ' ações');
+    if (!L.length) { el.innerHTML = '<p class="sub">Nenhuma ação desses tipos encontrada na última consulta (' + dt(A.atualizado) + ').</p>'; return; }
+    var cont = {}; L.forEach(function (p) { var c = AJ_CL(p.classe); cont[c] = (cont[c] || 0) + 1; });
+    var ind = L.filter(function (p) { return AJ_IND.test(p.assunto); }).length;
+    var anos = {}; L.forEach(function (p) { anos[p.distribuicao.slice(6)] = 1; });
+    var autor = function (p) {
+      var at = (p.partes || []).filter(function (x) { return /Reqte|Autor|Exeqte|Requerente/i.test(x.polo); }).map(function (x) { return x.nome; });
+      at = at.filter(function (v, i) { return at.indexOf(v) === i; });
+      return at.length ? at.join(', ') : '—';
+    };
+    var h = '<div class="aj-kpis">' + ['Ação civil pública', 'Improbidade', 'Ação popular'].map(function (c) {
+      return '<div class="aj-kpi"><b>' + (cont[c] || 0) + '</b><span>' + c + '</span></div>';
+    }).join('') + '</div>';
+    if (ind) h += '<p class="nota-box">' + ind + ' das ações tratam de atendimento a uma pessoa específica (remédio, internação, tratamento, acessibilidade). Nesses casos, o pedido na Justiça é para garantir atendimento a alguém. Não mostramos quem é.</p>';
+    if (L.length > 6) h += '<div class="filtros aj-filtros"><label>Tipo<select data-f="cl"><option value="">Todos</option><option>Ação civil pública</option><option>Improbidade</option><option>Ação popular</option></select></label>' +
+      '<label>Ano<select data-f="ano"><option value="">Todos</option>' + Object.keys(anos).sort().reverse().map(function (a) { return '<option>' + a + '</option>'; }).join('') + '</select></label></div>';
+    h += '<div class="tab-wrap"><table class="tab aj-tab"><thead><tr><th>Processo</th><th>Tipo</th><th>Assunto</th><th>Quem entrou</th><th>Distribuição</th><th>Vara</th></tr></thead><tbody></tbody></table></div><p class="aj-mais"></p>' +
+      '<p class="ctrl-pub">Consulta ao TJSP em ' + dt(A.atualizado) + '. Mandados de segurança e processos de cobrança ficam de fora.</p>';
+    el.innerHTML = h;
+    var lim = 15;
+    function render() {
+      var sc = el.querySelector('[data-f=cl]'), sa = el.querySelector('[data-f=ano]'), fc = sc ? sc.value : '', fa = sa ? sa.value : '';
+      var F = L.filter(function (p) { return (!fc || AJ_CL(p.classe) === fc) && (!fa || p.distribuicao.slice(6) === fa); });
+      el.querySelector('tbody').innerHTML = F.slice(0, lim).map(function (p) {
+        var sit = (p.situacao || []).length ? ' <span class="aj-sit">' + esc(p.situacao.join(', ')) + '</span>' : '';
+        return '<tr><td><a href="' + esc(p.link) + '" rel="noopener" target="_blank">' + esc(p.numero) + '</a>' + sit + '</td><td data-l="Tipo">' + esc(AJ_CL(p.classe)) + '</td><td data-l="Assunto">' + esc(p.assunto || '—') + '</td><td data-l="Quem entrou">' + esc(autor(p)) + '</td><td data-l="Distribuição">' + esc(p.distribuicao) + '</td><td data-l="Vara">' + esc(p.vara || '') + '</td></tr>';
+      }).join('') || '<tr><td colspan="6">Nenhuma ação com esse filtro.</td></tr>';
+      var m = el.querySelector('.aj-mais');
+      m.innerHTML = F.length > lim ? '<button class="link-btn" type="button">Mostrar mais ' + Math.min(15, F.length - lim) + ' de ' + (F.length - lim) + ' →</button>' : '';
+      var b = m.querySelector('button'); if (b) b.onclick = function () { lim += 15; render(); };
+    }
+    el.querySelectorAll('select').forEach(function (s) { s.onchange = function () { lim = 15; render(); }; });
+    render();
+  }
   fetch('dados/controle-mp-portal.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { itens: [] }; }).catch(function () { return { itens: [] }; })
     .then(function (p) {
       PORTAL = p.itens || []; FORA = p.fora_do_ar || {};
@@ -89,5 +130,11 @@
       var r = $('#res-pref'); if (r) r.textContent = MP.length + ' recomendações do MP · ' + d.tce.length + ' relatórios do TCE';
       r = $('#res-cam'); if (r) r.textContent = irr(d.tce_camara) + ' de ' + julg(d.tce_camara) + ' contas irregulares · ' + (d.mp_camara || []).length + ' ação do MP';
       r = $('#res-saae'); if (r) r.textContent = irr(d.tce_saae) + ' de ' + julg(d.tce_saae) + ' contas irregulares na 1ª decisão';
+      fetch('dados/acoes-judiciais.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (A) {
+        if (!A) return;
+        ['prefeitura', 'camara', 'saae'].forEach(function (o) { desenhaAcoes(A, o); });
+        var n = function (o) { return A.processos.filter(function (p) { return (p.orgaos || []).indexOf(o) >= 0; }).length; };
+        [['#res-pref', 'prefeitura'], ['#res-cam', 'camara'], ['#res-saae', 'saae']].forEach(function (x) { var e = $(x[0]); if (e) e.textContent += ' · ' + n(x[1]) + ' na Justiça'; });
+      });
     });
 })();
