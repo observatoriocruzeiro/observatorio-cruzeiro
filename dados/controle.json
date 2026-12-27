@@ -633,5 +633,302 @@
    ],
    "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=1145/989/16&offset=0"
   }
+ ],
+ "tce_camara": [
+  {
+   "periodo": "2024",
+   "processo": "TC-5104/989/24",
+   "decisao": "Em análise",
+   "final": false,
+   "situacao": "Ainda sem julgamento. Em julho de 2026 a Câmara pediu mais prazo para apresentar justificativas.",
+   "pontos": [
+    {
+     "n": "atencao",
+     "t": "Contas em instrução no TCE. Em 22/07/2026 o relator deu mais 10 dias para a Câmara se defender dos apontamentos da fiscalização."
+    }
+   ],
+   "docs": [],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=5104/989/24&offset=0"
+  },
+  {
+   "periodo": "2023",
+   "processo": "TC-5186/989/23",
+   "decisao": "Irregulares",
+   "final": false,
+   "situacao": "Decisão de 30/09/2025 (Segunda Câmara do TCE)",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Excesso de cargos em comissão e estrutura de pessoal inadequada, problema repetido de anos anteriores."
+    },
+    {
+     "n": "alerta",
+     "t": "Horas extras pagas com habitualidade e controle interno precário."
+    },
+    {
+     "n": "atencao",
+     "t": "O TCE mandou avisar o Corpo de Bombeiros: o prédio da Câmara não tinha AVCB (auto de vistoria)."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20084380.pdf"
+    },
+    {
+     "rotulo": "Relatório e voto",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20084381.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=5186/989/23&offset=0"
+  },
+  {
+   "periodo": "2022",
+   "processo": "TC-4952/989/22",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão de 18/03/2025; recurso negado pelo Pleno em 06/08/2025",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Número de servidores excessivo para o porte do município, gratificações impróprias e contratações sem observar a lei."
+    },
+    {
+     "n": "alerta",
+     "t": "Controle interno inoperante e descumprimento do art. 21, II, da Lei de Responsabilidade Fiscal."
+    },
+    {
+     "n": "alerta",
+     "t": "O TCE mandou cópia da decisão ao Ministério Público Estadual."
+    },
+    {
+     "n": "ok",
+     "t": "Limites constitucionais cumpridos: despesa total de 4,16% (limite 7%) e folha de 50,06% (limite 70%)."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/967893.pdf"
+    },
+    {
+     "rotulo": "Relatório e voto",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/967892.pdf"
+    },
+    {
+     "rotulo": "Acórdão do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20075779.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=4952/989/22&offset=0"
+  },
+  {
+   "periodo": "2021",
+   "processo": "TC-6616/989/20",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão de 05/12/2023; recurso negado (publicado em 31/10/2024)",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Contratações em desacordo com os princípios da legalidade, impessoalidade, moralidade e economicidade."
+    },
+    {
+     "n": "alerta",
+     "t": "Horas extras habituais e sem controle."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/944998.pdf"
+    },
+    {
+     "rotulo": "Relatório e voto",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/944965.pdf"
+    },
+    {
+     "rotulo": "Acórdão do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/961829.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=6616/989/20&offset=0"
+  },
+  {
+   "periodo": "2020",
+   "processo": "TC-3921/989/20",
+   "decisao": "Regulares",
+   "final": true,
+   "situacao": "Decisão de 26/09/2023 (Primeira Câmara do TCE)",
+   "pontos": [
+    {
+     "n": "ok",
+     "t": "Contas julgadas regulares: limites constitucionais e da Lei de Responsabilidade Fiscal atendidos. É o único ano regular de 2016 a 2023."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/936735.pdf"
+    },
+    {
+     "rotulo": "Relatório e voto",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/933959.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=3921/989/20&offset=0"
+  },
+  {
+   "periodo": "2019",
+   "processo": "TC-5573/989/19",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão da Segunda Câmara (publicada em 22/07/2022); recurso negado pelo Pleno em 01/11/2023",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Excesso de servidores para o porte do município, problema já condenado em anos anteriores, sem as providências cobradas pelo Tribunal."
+    },
+    {
+     "n": "alerta",
+     "t": "Cargos em comissão em desacordo com a Constituição."
+    },
+    {
+     "n": "alerta",
+     "t": "Gastos com publicidade com variação expressiva, sem comprovação de que eram necessários."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Acórdão do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/939370.pdf"
+    },
+    {
+     "rotulo": "Voto do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/939369.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=17359/989/22&offset=0"
+  },
+  {
+   "periodo": "2018",
+   "processo": "TC-5232/989/18",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão de 24/10/2023; recurso negado pelo Pleno em 31/07/2024",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Falhas no quadro de pessoal, promoções e progressões sem valor de referência e gratificações sem justificativa técnica."
+    },
+    {
+     "n": "alerta",
+     "t": "Horas extras excessivas, problemas em diárias, adiantamentos, licitações e contratos."
+    },
+    {
+     "n": "atencao",
+     "t": "Controle interno, transparência e fidedignidade dos dados também apontados."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/941740.pdf"
+    },
+    {
+     "rotulo": "Relatório e voto",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/941711.pdf"
+    },
+    {
+     "rotulo": "Acórdão do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/956454.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=5232/989/18&offset=0"
+  },
+  {
+   "periodo": "2017",
+   "processo": "TC-6187/989/16",
+   "decisao": "Irregulares, com multa e devolução",
+   "final": false,
+   "situacao": "Decisão de 05/07/2022 (publicada em 18/08/2022)",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Pagamentos a servidores acima do teto constitucional: o TCE mandou o presidente da Câmara à época devolver R$ 81.005,15 aos cofres municipais, com correção."
+    },
+    {
+     "n": "alerta",
+     "t": "Multa de 200 UFESPs ao responsável."
+    },
+    {
+     "n": "alerta",
+     "t": "Cargos comissionados sem exigência de nível superior e contribuições previdenciárias indevidas."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/882521.pdf"
+    },
+    {
+     "rotulo": "Relatório e voto",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/882404.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=6187/989/16&offset=0"
+  },
+  {
+   "periodo": "2016",
+   "processo": "TC-4997/989/16",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão de 30/11/2021; recurso negado pelo Pleno em 08/06/2022",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Falhas graves no quadro de pessoal: número elevado de cargos efetivos e comissionados."
+    },
+    {
+     "n": "alerta",
+     "t": "Recontratação dos mesmos servidores exonerados no ano anterior e descontrole na venda de férias."
+    },
+    {
+     "n": "alerta",
+     "t": "Pagamento a servidores inativos acima do teto."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Parecer",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/853790.pdf"
+    },
+    {
+     "rotulo": "Relatório e voto",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/849538.pdf"
+    },
+    {
+     "rotulo": "Acórdão do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/876798.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=4997/989/16&offset=0"
+  }
+ ],
+ "mp_camara": [
+  {
+   "data": "2026-12-18",
+   "titulo": "Aumento do subsídio dos vereadores anulado em 1ª instância",
+   "processo": "Ação civil pública 1000028-94.2025.8.26.0156 (2ª Vara Cível de Cruzeiro)",
+   "autor": "Ministério Público do Estado de São Paulo",
+   "resumo": "O MP pediu na Justiça a anulação do aumento do subsídio dos vereadores aprovado em dezembro de 2024. A sentença de 18/12/2026 julgou o pedido parcialmente procedente e anulou a Resolução 315, de 18/12/2024, porque a Lei de Diretrizes Orçamentárias de 2025 não autorizou especificamente o aumento (Constituição, art. 169, § 1º; Lei de Responsabilidade Fiscal, art. 21).",
+   "pontos": [
+    "O subsídio volta a R$ 5.590,66 (vereador) e R$ 7.454,22 (presidente) 30 dias depois da intimação pessoal da Câmara, com multa de R$ 1.000 por dia se não cumprir.",
+    "O juiz não aceitou os argumentos de que o aumento foi votado depois da eleição nem o do percentual.",
+    "A devolução do que já foi pago não foi julgada, porque não estava no pedido do MP.",
+    "Cabe recurso: a decisão ainda não é definitiva."
+   ],
+   "link": "https://esaj.tjsp.jus.br/cpopg/search.do?conversationId=&cbPesquisa=NUMPROC&numeroDigitoAnoUnificado=1000028-94.2025&foroNumeroUnificado=0156&dadosConsulta.valorConsultaNuUnificado=1000028-94.2025.8.26.0156&dadosConsulta.tipoNuProcesso=UNIFICADO"
+  }
  ]
 }

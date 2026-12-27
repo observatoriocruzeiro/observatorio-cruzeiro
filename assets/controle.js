@@ -47,15 +47,21 @@
           (p.sumiu_da_busca_em ? ' · <b>saiu do site em ' + dt(p.sumiu_da_busca_em) + '</b>' : '') + '</li>';
       }).join('') + '</ul>';
   }
-  function desenhaSAAE(T) {
-    var el = document.getElementById('tce-saae-lista'); if (!el) return;
+  function desenhaSAAE(T, id) {
+    var el = document.getElementById(id || 'tce-saae-lista'); if (!el) return;
     el.innerHTML = T.map(function (a) {
       var irr = /^Irregulares/.test(a.decisao), def = a.final && irr && !/recurso/.test(a.decisao);
       return '<article class="ctrl ctrl-tce"><p class="ctrl-meta">' + esc(a.processo) + ' · ' + esc(a.situacao) + '</p>' +
         '<h3>Contas de ' + esc(a.periodo) + ' <span class="selo ' + (def ? 'selo-sem' : irr ? 'selo-atencao' : 'selo') + '">' + esc(a.decisao) + '</span></h3><ul class="ctrl-pontos">' +
         a.pontos.map(function (p) { return '<li class="cp-' + p.n + '">' + esc(p.t) + '</li>'; }).join('') + '</ul><p class="ctrl-links">' +
-        a.docs.map(function (d) { return '<a href="' + esc(d.url) + '" rel="noopener">' + esc(d.rotulo) + (/TCE/.test(d.rotulo) ? '' : ' (TCE)') + '</a>'; }).join(' · ') +
-        ' · <a href="' + esc(a.consulta) + '" rel="noopener">Consultar o processo no TCE</a></p></article>';
+        a.docs.map(function (d) { return '<a href="' + esc(d.url) + '" rel="noopener">' + esc(d.rotulo) + (/TCE/.test(d.rotulo) ? '' : ' (TCE)') + '</a>'; }).join(' · ') + (a.docs.length ? ' · ' : '') +
+        '<a href="' + esc(a.consulta) + '" rel="noopener">Consultar o processo no TCE</a></p></article>';
+    }).join('');
+  }
+  function desenhaMPCamara(L) {
+    var el = document.getElementById('mp-camara-lista'); if (!el) return;
+    el.innerHTML = L.map(function (m) {
+      return '<article class="ctrl"><p class="ctrl-meta">' + dt(m.data) + ' · ' + esc(m.autor) + '</p><h3>' + esc(m.titulo) + '</h3><p class="ctrl-meta">' + esc(m.processo) + '</p><p>' + esc(m.resumo) + '</p><ul>' + m.pontos.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul><p class="ctrl-links"><a href="' + esc(m.link) + '" rel="noopener" target="_blank">Consultar o processo no TJSP →</a></p></article>';
     }).join('');
   }
   function desenhaTCE(T) {
@@ -78,6 +84,6 @@
       $('#mp-tema').innerHTML += Object.keys(temas).sort().map(function (t) { return '<option>' + esc(t) + '</option>'; }).join('');
       $('#mp-tema').onchange = desenhaMP;
       $('#mp-qtd').textContent = MP.length + ' recomendações';
-      desenhaMP(); novosDoPortal(); desenhaTCE(d.tce); desenhaSAAE(d.tce_saae || []);
+      desenhaMP(); novosDoPortal(); desenhaTCE(d.tce); desenhaSAAE(d.tce_saae || []); desenhaSAAE(d.tce_camara || [], 'tce-camara-lista'); desenhaMPCamara(d.mp_camara || []);
     });
 })();
