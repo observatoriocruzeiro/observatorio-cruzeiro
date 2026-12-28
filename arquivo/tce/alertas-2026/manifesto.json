@@ -1,0 +1,31 @@
+{
+  "processo": "TC 3682/989/26",
+  "municipio": "Cruzeiro-SP",
+  "lista": "https://transparencia.tce.sp.gov.br/municipio/cruzeiro/2026/relatorio-alerta",
+  "arquivos": [
+    {
+      "arquivo": "alertas-19988046.pdf",
+      "descricao": "Alerta LRF - outubro/2026 (gerado em 05/12/2026)",
+      "origem": "https://audesp.tce.sp.gov.br/alertas/19988046.pdf",
+      "baixado_em": "2026-12-28",
+      "bytes": 28108,
+      "sha256": "ad811d3c31be5dac6a896cd4f3f5d1e4bcef531fb12f77ef75b8aeeedd2fe9b9"
+    },
+    {
+      "arquivo": "instrucoes-19988051.pdf",
+      "descricao": "Instrução - outubro/2026",
+      "origem": "https://audesp.tce.sp.gov.br/instrucoes/19988051.pdf",
+      "baixado_em": "2026-12-28",
+      "bytes": 42249,
+      "sha256": "cafe209238259c2278b39c1890f03f5b0e48f3cc9032e206e07671f460fc969b"
+    },
+    {
+      "arquivo": "instrucoes-19765360.pdf",
+      "descricao": "Instrução - agosto/2026",
+      "origem": "https://audesp.tce.sp.gov.br/instrucoes/19765360.pdf",
+      "baixado_em": "2026-12-28",
+      "bytes": 61224,
+      "sha256": "c34c7027171f6ac47f328191c31b8eba57c36129cd9fade2876c367e75813085"
+    }
+  ]
+}
