@@ -69,7 +69,6 @@
       nota: 'Transferir pode ser o certo, quando falta especialista ou equipamento. O dado não traz o motivo.' });
     grafico({ fim: F, t: 'Moradores internados em outra cidade', sub: 'De cada 100 moradores de Cruzeiro internados pelo SUS em São Paulo, quantos foram para fora.', fmt: pc, series: [{ n: 'Fora de Cruzeiro', cor: VERDE, p: serie(function (a) { var m = d.anos[a].moradores_cruzeiro; return 100 - 100 * m.em_cruzeiro / m.internacoes; }) }] });
     grafico({ fim: F, t: 'Internações que passaram pela UTI', sub: 'De cada 100 internados na Santa Casa.', fmt: pc, series: [{ n: 'Com UTI', cor: VERDE, p: serie(function (a) { return 100 * h(a, SC).uti / h(a, SC).n; }) }] });
-    grafico({ fim: F, t: 'Dívidas e obrigações', sub: 'Em R$ milhões, no fim de cada ano, sem descontar a inflação.', fmt: mi, series: [{ n: 'Total', cor: VERDE, p: pts(DIVIDA) }], nota: 'Inclui valores reservados para possíveis perdas em processos: R$ 25,8 milhões em 2024. Os balanços publicados começam em 2017.' });
     grafico({ fim: F, t: 'Gasto com serviços de terceiros', sub: 'Em R$ milhões por ano, sem descontar a inflação. Inclui os médicos.', fmt: mi, series: [{ n: 'Serviços de terceiros', cor: VERDE, p: pts(TERC) }], nota: 'Os balanços publicados começam em 2017 e não dizem quem recebeu.' });
   }).catch(function () { caixa.innerHTML = '<p class="sub">Não foi possível carregar os gráficos agora.</p>'; });
 })();
