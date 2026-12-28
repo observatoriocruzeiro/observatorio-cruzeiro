@@ -832,6 +832,11 @@ def main():
             controle_mp.main()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO recomendações do MP: {e}", file=sys.stderr)
+        try:
+            import decretos
+            decretos.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO decretos: {e}", file=sys.stderr)
         if (datetime.now(BRT).weekday() == 0 or os.environ.get("ESAJ")
                 or not os.path.exists(os.path.join(SAIDA, "acoes-judiciais.json"))):
             try:
