@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T09:47",
+ "atualizado": "2026-12-29T09:38",
  "fonte": "Pagamentos: TCE-SP (Prefeitura). Emendas: Portal da Transparência. Publicações: site da Prefeitura. Situação cadastral: Receita Federal (via BrasilAPI).",
  "entidades": [
   {
@@ -134,7 +134,7 @@
      "como": "Convênio"
     },
     "2026": {
-     "empenhado": 75897064.57,
+     "empenhado": 80749238.25,
      "pago": 66159057.05,
      "valor": 66159057.05,
      "so_empenho": false,

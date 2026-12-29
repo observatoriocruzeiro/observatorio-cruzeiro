@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "fonte": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/emendas-parlamentares",
  "emendas": [
   {
@@ -9852,6 +9852,46 @@
    "ocorrencias": []
   },
   {
+   "id": "447",
+   "esfera": "federal",
+   "ano": 2026,
+   "numero": "36000820002202600",
+   "autor": "MARCO FELICIANO",
+   "situacao": "Em Execução",
+   "indicado": 1000000.0,
+   "objeto": "INCREMENTO AO CUSTEIO DE SERVIÇOS DA ATENÇÃO ESPECIALIZADA À SAÚDE",
+   "tipo": "Individual (Finalidade Definida)",
+   "exercicio": "2026",
+   "prazo": "0",
+   "beneficiario": "FUNDO MUNICIPAL DE SAÚDE - 10.394.007/0001-99",
+   "area": "Saúde",
+   "lei": "Lei 12082/2026",
+   "repassado": 0.0,
+   "rendimento": 0.0,
+   "empenhado": 1000000.0,
+   "liquidado": 1000000.0,
+   "pago": 0.0,
+   "empenhos": [
+    {
+     "empenho": "13371",
+     "data": "23/12/2026",
+     "credor": "SANTA CASA DE MISERICORDIA DE CRUZEIRO - 47.431.697/0001-19",
+     "historico": "Objeto a transferência de recursos a título de incremento temporário de custeio da Média e Alta Complexidade (MAC), proveniente da Emenda Parlamentar Federal nº 37300002, Proposta InvestSUS nº 36000786141202600, destinado, como incentivo complementar ao custeio, à urgência e emergência do Hospital Santa Casa Cruzeiro, para aquisição de insumos, contratação de serviços especializados (médicos, métodos diagnósticos e locações) e aperfeiçoamento das práticas assistenciais, com implantação de protoc",
+     "empenhado": 1000000.0,
+     "liquidado": 1000000.0,
+     "pago": 0.0
+    }
+   ],
+   "anexos": [
+    {
+     "id": "139",
+     "nome": "SAÚDE",
+     "grupo": "Outros"
+    }
+   ],
+   "ocorrencias": []
+  },
+  {
    "id": "194",
    "esfera": "federal",
    "ano": 2026,
@@ -10717,7 +10757,7 @@
    "ano": 2026,
    "numero": "2026.413.20001",
    "autor": "Tabata Amaral",
-   "situacao": "Em Formalização",
+   "situacao": "Em Execução",
    "indicado": 300000.0,
    "objeto": "ADEQUAÇÃO E AMBIENCIA SALAS CENTRO CIRURGICO/VISA E CIRURGIAS ELETIVAS AUMENTO - REGISTRO",
    "tipo": "Individual (Finalidade Definida)",
@@ -10728,10 +10768,20 @@
    "lei": "Lei 101/2000",
    "repassado": 300000.0,
    "rendimento": 2413.6,
-   "empenhado": 0.0,
-   "liquidado": 0.0,
+   "empenhado": 300000.0,
+   "liquidado": 300000.0,
    "pago": 0.0,
-   "empenhos": [],
+   "empenhos": [
+    {
+     "empenho": "13369",
+     "data": "23/12/2026",
+     "credor": "SANTA CASA DE MISERICORDIA DE CRUZEIRO - 47.431.697/0001-19",
+     "historico": "Objeto a transferência de recursos a título de incremento temporário de custeio da Média e Alta Complexidade (MAC), proveniente da Emenda Parlamentar Federal nº 41320001 (Deputada Federal Tabata Amaral), Proposta InvestSUS nº 36000789294202600, para aplicação na adequação sanitária e de ambiência do Centro Cirúrgico do Hospital Santa Casa Cruzeiro, com vistas ao funcionamento pleno seguro das duas salas cirúrgicas já construídas e ao atendimento dos apontamentos do Relatório CREMESP nº 731/2026 ",
+     "empenhado": 300000.0,
+     "liquidado": 300000.0,
+     "pago": 0.0
+    }
+   ],
    "anexos": [],
    "ocorrencias": []
   },
@@ -10928,7 +10978,7 @@
    "ano": 2026,
    "numero": "2026.373.00002",
    "autor": "Miguel Lombardi",
-   "situacao": "Em Formalização",
+   "situacao": "Em Execução",
    "indicado": 1400000.0,
    "objeto": "INCREMENTO MAC.",
    "tipo": "Individual (Finalidade Definida)",
@@ -10939,10 +10989,20 @@
    "lei": "Lei 101/2000",
    "repassado": 0.0,
    "rendimento": 0.0,
-   "empenhado": 0.0,
-   "liquidado": 0.0,
+   "empenhado": 1400000.0,
+   "liquidado": 1400000.0,
    "pago": 0.0,
-   "empenhos": [],
+   "empenhos": [
+    {
+     "empenho": "13370",
+     "data": "23/12/2026",
+     "credor": "SANTA CASA DE MISERICORDIA DE CRUZEIRO - 47.431.697/0001-19",
+     "historico": "Objeto a transferência de recursos a título de incremento temporário de custeio da Média e Alta Complexidade (MAC), proveniente da Emenda Parlamentar Federal nº 37300002, Proposta InvestSUS nº 36000786141202600, destinado, como incentivo complementar ao custeio, à urgência e emergência do Hospital Santa Casa Cruzeiro, para aquisição de insumos, contratação de serviços especializados (médicos, métodos diagnósticos e locações) e aperfeiçoamento das práticas assistenciais, com implantação de protoc",
+     "empenhado": 1400000.0,
+     "liquidado": 1400000.0,
+     "pago": 0.0
+    }
+   ],
    "anexos": [],
    "ocorrencias": []
   },
@@ -11044,7 +11104,7 @@
    "ano": 2026,
    "numero": "2026.322.83129",
    "autor": "ANDRÉ BUENO",
-   "situacao": "Em Formalização",
+   "situacao": "Em Execução",
    "indicado": 1000000.0,
    "objeto": "Custeio - Atenção Especializada.",
    "tipo": "Individual (Finalidade Definida)",
@@ -11055,10 +11115,20 @@
    "lei": "Lei 101/2000",
    "repassado": 0.0,
    "rendimento": 0.0,
-   "empenhado": 0.0,
-   "liquidado": 0.0,
+   "empenhado": 1000000.0,
+   "liquidado": 1000000.0,
    "pago": 0.0,
-   "empenhos": [],
+   "empenhos": [
+    {
+     "empenho": "13367",
+     "data": "23/12/2026",
+     "credor": "SANTA CASA DE MISERICORDIA DE CRUZEIRO - 47.431.697/0001-19",
+     "historico": "Recurso destinado a locação de equipamentos de monitoramento, manutenção e suporte à vida, com manutenção preventiva e corretiva, em diferentes setores do hospital; Convenio 01/2026. - Termo Aditivo 13/2026.",
+     "empenhado": 1000000.0,
+     "liquidado": 1000000.0,
+     "pago": 0.0
+    }
+   ],
    "anexos": [],
    "ocorrencias": []
   },
@@ -11068,7 +11138,7 @@
    "ano": 2026,
    "numero": "2026.067.83353",
    "autor": "MARTA COSTA",
-   "situacao": "Em Formalização",
+   "situacao": "Em Execução",
    "indicado": 100351.0,
    "objeto": "Custeio - Atenção Especializada.",
    "tipo": "Individual (Finalidade Definida)",
@@ -11079,10 +11149,20 @@
    "lei": "Lei 101/2000",
    "repassado": 0.0,
    "rendimento": 0.0,
-   "empenhado": 0.0,
-   "liquidado": 0.0,
+   "empenhado": 100351.0,
+   "liquidado": 100351.0,
    "pago": 0.0,
-   "empenhos": [],
+   "empenhos": [
+    {
+     "empenho": "13368",
+     "data": "23/12/2026",
+     "credor": "SANTA CASA DE MISERICORDIA DE CRUZEIRO - 47.431.697/0001-19",
+     "historico": "Recurso destinado a locação de equipamentos de diagnóstico por imagem. Convenio 01/2026. - Termo Aditivo 13/2026.",
+     "empenhado": 100351.0,
+     "liquidado": 100351.0,
+     "pago": 0.0
+    }
+   ],
    "anexos": [],
    "ocorrencias": []
   },
