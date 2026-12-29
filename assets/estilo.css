@@ -708,3 +708,4 @@ body{padding-bottom:64px}
 @media(max-width:600px){.sm-graf svg{width:640px;max-width:none}.sm-graf svg text{font-size:18px}}
 #investimentos{scroll-margin-top:90px}
 .hero .sn-obs,.hero .sn-obs b{color:#151515}.sn-obs{display:inline-block;margin-top:12px;background:#DDF1FC;border-radius:8px;padding:9px 14px;font-size:16px}
+@media(min-width:700px){.obras-lista.sn-2{grid-template-columns:1fr 1fr}}
