@@ -252,14 +252,14 @@
     var V = [];
     for (var a = 0; a <= 13; a++) {
       var c = AT.contagem[a]; if (!c) continue;
-      var t = { a: a, IND: 0, REQ: 0, RI: 0, RIr: 0, PL: 0, PLa: 0, PDL: 0, PES: 0 };
+      var t = { a: a, IND: 0, REQ: 0, RI: 0, RIr: 0, PL: 0, PLa: 0, PDL: 0, PES: 0, APL: 0, TIT: 0, PDO: 0 };
       anos.forEach(function (y) { var o = c[y] || {}; for (var k in t) if (k !== 'a') t[k] += o[k] || 0; });
       if (t.IND + t.REQ + t.RI + t.PL + t.PDL + t.PES) V.push(t);
     }
-    V.sort(function (x, y) { return (y.PL + y.RI + y.IND + y.REQ) - (x.PL + x.RI + x.IND + x.REQ); });
-    var h = '<thead><tr><th>Vereador</th><th>Indicações</th><th>Requerimentos</th><th>Req. de informação</th><th>Projetos de lei <small>(aprovados)</small></th><th>Decretos legislativos</th><th>Votos de pesar</th></tr></thead><tbody>';
+    V.sort(function (x, y) { return (y.PL + y.RI + y.IND) - (x.PL + x.RI + x.IND); });
+    var h = '<thead><tr><th>Vereador</th><th>Indicações</th><th>Requerimentos de informação</th><th>Projetos de lei <small>(aprovados)</small></th><th>Outros decretos legislativos</th><th>Títulos de cidadão <small>(concedidos)</small></th><th>Votos de aplauso <small>(e congratulação)</small></th><th>Votos de pesar</th></tr></thead><tbody>';
     h += V.map(function (t) {
-      return '<tr><th><button type="button" class="link-btn" data-at="' + t.a + '">' + esc(AT.autores[t.a]) + '</button>' + (t.a === 13 ? ' <small>(até 2025)</small>' : '') + '</th><td>' + t.IND + '</td><td>' + t.REQ + '</td><td>' + t.RI + (t.RI ? ' <small>(' + t.RIr + ' com resposta)</small>' : '') + '</td><td>' + t.PL + (t.PL ? ' <small>(' + t.PLa + ')</small>' : '') + '</td><td>' + t.PDL + '</td><td>' + t.PES + '</td></tr>';
+      return '<tr><th><button type="button" class="link-btn" data-at="' + t.a + '">' + esc(AT.autores[t.a]) + '</button>' + (t.a === 13 ? ' <small>(até 2025)</small>' : '') + '</th><td>' + t.IND + '</td><td>' + t.RI + (t.RI ? ' <small>(' + t.RIr + ' com resposta)</small>' : '') + '</td><td>' + t.PL + (t.PL ? ' <small>(' + t.PLa + ')</small>' : '') + '</td><td>' + t.PDO + '</td><td>' + t.TIT + '</td><td>' + t.APL + '</td><td>' + t.PES + '</td></tr>';
     }).join('') + '</tbody>';
     $('#at-tab').innerHTML = h;
     $('#at-tab').querySelectorAll('[data-at]').forEach(function (b) { b.onclick = function () { detalhe(+b.dataset.at, anos); }; });
