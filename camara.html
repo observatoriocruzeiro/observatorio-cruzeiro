@@ -158,6 +158,14 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="filtros"><label>Ano<select id="at-ano"><option value="2026">2026</option><option value="2025">2025</option><option value="ambos">2025 e 2026</option></select></label></div>
 <div class="tab-wrap"><table class="tab-ativ" id="at-tab"></table></div>
 <div id="at-det"></div>
+<div class="box" id="cj" style="margin:16px 0 28px">
+<style>#cj-tab th,#cj-tab td{white-space:normal;padding-left:6px;padding-right:6px}</style>
+<h3 class="h3-painel">O que fizeram em conjunto</h3>
+<p id="cj-res"></p>
+<div class="tab-wrap"><table class="tab-ativ" id="cj-tab" style="min-width:0;width:100%"></table></div>
+<details class="contrato" style="margin-top:14px"><summary><strong id="cj-rot"></strong></summary><div class="c-corpo"><ul class="at-lista" id="cj-lista"></ul></div></details>
+<p class="nota-mini"><b>Observação:</b> os dados são os oficiais, do sistema de processo legislativo da Câmara (Sem Papel), e a contagem segue os autores registrados em cada documento. Conta como conjunto o que tem dois ou mais vereadores, ou a bancada, como autores. Se um vereador ajudou, apoiou ou votou a favor sem constar como autor, isso não aparece no registro e, por isso, não entra aqui. Na tabela acima, cada documento conjunto conta para todos os que assinaram. Consulta em 29/12/2026.</p>
+</div>
 <h3 class="h3-painel" id="temas">O que eles pedem</h3>
 <p>Os temas das indicações e dos requerimentos de informação: <b id="tm-rot"></b>. Escolha um vereador na lista ou clique no nome dele na tabela.</p>
 <div class="filtros"><label>Vereador<select id="tm-quem"></select></label></div>

@@ -267,7 +267,23 @@
     var tv = $('#tm-quem'), era = tv.value;
     tv.innerHTML = '<option value="T">Todos os vereadores</option>' + V.slice().sort(function (x, y) { return AT.autores[x.a].localeCompare(AT.autores[y.a]); }).map(function (t) { return '<option value="' + t.a + '">' + esc(AT.autores[t.a]) + '</option>'; }).join('');
     if (era && tv.querySelector('option[value="' + era + '"]')) tv.value = era;
-    temas();
+    temas(); conjunto(anos);
+  }
+  // ===== Assinados em conjunto =====
+  function conjunto(anos) {
+    var C = AT.conjunto, box = $('#cj'); if (!C) { box.hidden = true; return; }
+    var q = C.quadro[anos[0]].map(function (x, i) { return [x[0]].concat([1, 2].map(function (k) { return anos.reduce(function (t, y) { return t + C.quadro[y][i][k]; }, 0); })); });
+    var tot = q.reduce(function (t, x) { return t + x[1]; }, 0), cj = q.reduce(function (t, x) { return t + x[2]; }, 0);
+    var L = C.docs.filter(function (x) { return anos.indexOf(String(x.ano)) >= 0; }), hom = cj - L.length;
+    var ord = ['Projeto de lei', 'Requerimento de informação', 'Indicação', 'Decreto legislativo', 'Outro requerimento'];
+    L.sort(function (a, b) { return ord.indexOf(a.t) - ord.indexOf(b.t) || (a.data < b.data ? 1 : -1); });
+    $('#cj-res').innerHTML = 'Em ' + anos.join(' e ') + ', <b>' + cj + ' de ' + tot.toLocaleString('pt-BR') + '</b> documentos (' + (cj / tot * 100).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + '%) têm a assinatura de dois ou mais vereadores. Destes, <b>' + hom + '</b> são homenagens (votos de aplauso, votos de pesar, títulos ou diplomas).';
+    $('#cj-tab').innerHTML = '<thead><tr><th>Tipo</th><th>Total</th><th>Em conjunto</th></tr></thead><tbody>' + q.map(function (x) { return '<tr><th>' + x[0] + '</th><td>' + x[1].toLocaleString('pt-BR') + '</td><td><b>' + x[2] + '</b></td></tr>'; }).join('') + '</tbody>';
+    $('#cj-rot').textContent = 'Ver os ' + L.length + ' que não são homenagem, e quem assinou';
+    $('#cj-lista').innerHTML = L.map(function (x) {
+      var todos = x.au.length >= 13 ? 'todos os 13 vereadores' : autores(x.au);
+      return '<li>' + (x.ok ? '<span class="at-st ok">Aprovado</span> ' : x.resp ? '<span class="at-st ok">Respondido</span> ' : '') + '<b>' + x.t + ' ' + x.n + '/' + x.ano + '</b> · ' + dt(x.data) + ' · ' + esc(x.em) + ' <small>(' + todos + ')</small> <a href="' + spDoc(x.id) + '" rel="noopener" target="_blank">íntegra →</a></li>';
+    }).join('');
   }
   // ===== Temas: o que pedem as indicações e os requerimentos de informação =====
   var CT = ['#257de0', '#f47230', '#00b894', '#6a4ce2', '#f2a600', '#ee7fac', '#0b6e75', '#9a5b2e', '#8c1d40', '#5b7f1f'];
