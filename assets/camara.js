@@ -16,7 +16,7 @@
       var p = function (ang, rad) { return (c + rad * Math.cos(ang)).toFixed(2) + ' ' + (c + rad * Math.sin(ang)).toFixed(2); };
       var d = f >= 0.9999 ? 'M ' + p(-Math.PI / 2, R) + ' A ' + R + ' ' + R + ' 0 1 1 ' + p(Math.PI * 1.5 - 0.0001, R) + ' L ' + p(Math.PI * 1.5 - 0.0001, r) + ' A ' + r + ' ' + r + ' 0 1 0 ' + p(-Math.PI / 2, r) + ' Z'
         : 'M ' + p(a0, R) + ' A ' + R + ' ' + R + ' 0 ' + big + ' 1 ' + p(a1, R) + ' L ' + p(a1, r) + ' A ' + r + ' ' + r + ' 0 ' + big + ' 0 ' + p(a0, r) + ' Z';
-      var cor = x.outros ? CINZA : CORES[i % CORES.length];
+      var cor = x.outros ? CINZA : x.corf || CORES[i % CORES.length];
       a0 = a1; x.cor = cor; x.pct = Math.round(f * 100);
       return '<path d="' + d + '" fill="' + cor + '" stroke="#fff" stroke-width="2"><title>' + esc(x.nome) + ': ' + fmt(x.v) + ' (' + x.pct + '%)</title></path>';
     }).join('');
@@ -264,8 +264,33 @@
     $('#at-tab').innerHTML = h;
     $('#at-tab').querySelectorAll('[data-at]').forEach(function (b) { b.onclick = function () { detalhe(+b.dataset.at, anos); }; });
     $('#at-det').innerHTML = '';
+    var tv = $('#tm-quem'), era = tv.value;
+    tv.innerHTML = '<option value="T">Todos os vereadores</option>' + V.slice().sort(function (x, y) { return AT.autores[x.a].localeCompare(AT.autores[y.a]); }).map(function (t) { return '<option value="' + t.a + '">' + esc(AT.autores[t.a]) + '</option>'; }).join('');
+    if (era && tv.querySelector('option[value="' + era + '"]')) tv.value = era;
+    temas();
+  }
+  // ===== Temas: o que pedem as indicações e os requerimentos de informação =====
+  var CT = ['#257de0', '#f47230', '#00b894', '#6a4ce2', '#f2a600', '#ee7fac', '#0b6e75', '#9a5b2e', '#8c1d40', '#5b7f1f'];
+  function graTema(nomes, v, o) {
+    var tot = v.reduce(function (t, x) { return t + x; }, 0), nf = nomes.length;
+    if (!tot) return '<p class="nota-mini">' + o.zero + '</p>';
+    var L = nomes.map(function (n, i) { return { i: i, nome: n, v: v[i], corf: CT[i % CT.length] }; }).filter(function (x) { return x.i < nf - 2 && x.v > 0; }).sort(function (a, b) { return b.v - a.v; });
+    var top = L.slice(0, o.max), resto = tot - top.reduce(function (t, x) { return t + x.v; }, 0), sd = v[nf - 1];
+    var it = top.map(function (x) { return { nome: x.nome + ' (' + x.v + ')', v: x.v, corf: x.corf }; });
+    if (resto) it.push({ nome: 'Outros temas (' + resto + ')', v: resto, outros: true });
+    return '<p class="nota-mini"><b>' + tot + '</b> ' + (tot === 1 ? o.um : o.varios) + ' no período.</p>' + pizza(it, 12, function (n) { return n; }) + (sd ? '<p class="nota-mini">Em ' + sd + ', o resumo publicado não diz o assunto (“na forma que menciona”). Estão em “Outros temas”.</p>' : '');
+  }
+  function temas() {
+    var T = AT.temas, sel = $('#at-ano').value, anos = sel === 'ambos' ? ['2025', '2026'] : [sel], q = $('#tm-quem').value || 'T';
+    var a = T.ind.nomes.map(function (_, i) { return anos.reduce(function (t, y) { return t + ((T.ind.v[y][q] || [])[i] || 0); }, 0); });
+    var b = T.ri.map(function () { return 0; });
+    AT.ri.forEach(function (x) { if (anos.indexOf(String(x.ano)) >= 0 && (q === 'T' || x.au.indexOf(+q) >= 0)) b[x.t]++; });
+    $('#tm-ind').innerHTML = graTema(T.ind.nomes, a, { max: 6, um: 'indicação', varios: 'indicações', zero: 'Nenhuma indicação no período.' });
+    $('#tm-ri').innerHTML = graTema(T.ri, b, { max: 9, um: 'requerimento de informação', varios: 'requerimentos de informação', zero: 'Nenhum requerimento de informação no período.' });
+    $('#tm-rot').textContent = (q === 'T' ? 'todos os vereadores' : AT.autores[q]) + ', ' + (sel === 'ambos' ? '2025 e 2026' : sel);
   }
   function detalhe(a, anos) {
+    $('#tm-quem').value = a; temas();
     var pl = AT.pl.filter(function (x) { return x.au.indexOf(a) >= 0 && anos.indexOf(String(x.ano)) >= 0; });
     var ri = AT.ri.filter(function (x) { return x.au.indexOf(a) >= 0 && anos.indexOf(String(x.ano)) >= 0; });
     var h = '<div class="box at-det"><div class="at-det-topo"><h3 class="h3-painel">' + esc(AT.autores[a]) + '</h3><button type="button" class="link-btn" id="at-fechar">Fechar ✕</button></div>';
@@ -298,11 +323,12 @@
   }
   fetch('dados/camara-atividade.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
     AT = d;
+    AT.ri.sort(function (x, y) { return x.data < y.data ? 1 : x.data > y.data ? -1 : y.n - x.n; });
     $('#at-data').textContent = dt(d.atualizado);
     $('#at-exec').textContent = d.executivo.pl_2025_2026 + ' projetos de lei em 2025 e 2026, ' + d.executivo.pl_aprovados + ' aprovados';
     var ids = {}; d.ri.forEach(function (x) { x.au.forEach(function (a) { if (a <= 13) ids[a] = 1; }); });
     $('#ri-autor').innerHTML += Object.keys(ids).sort(function (a, b) { return d.autores[a].localeCompare(d.autores[b]); }).map(function (a) { return '<option value="' + a + '">' + esc(d.autores[a]) + '</option>'; }).join('');
-    $('#at-ano').onchange = atividade; atividade();
+    $('#at-ano').onchange = atividade; $('#tm-quem').onchange = temas; atividade();
     ['#ri-autor', '#ri-ano', '#ri-sit'].forEach(function (s) { $(s).onchange = function () { RIM = 20; reqs(); }; });
     $('#ri-busca').oninput = function () { RIM = 20; reqs(); };
     $('#ri-mais').onclick = function () { RIM += 40; reqs(); };
