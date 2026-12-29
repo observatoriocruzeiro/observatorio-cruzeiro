@@ -29,6 +29,24 @@
       return '<article class="obra"><p class="pub-meta">SAAE</p><h3>' + esc(o.nome) + '</h3><p>' + esc(o.resumo) + '</p><dl class="obra-num"><div><dt>Já pago</dt><dd>' + mi(pago) + '</dd></div><div><dt>Contratos atuais</dt><dd>' + mi(vigor) + '</dd></div><div><dt>Último pagamento</dt><dd>' + dt(ult) + '</dd></div><div><dt>Prazo mais longo</dt><dd>' + dt(fim) + '</dd></div></dl><p><a href="saae.html#obras">Ver contratos e pagamentos</a></p></article>';
     }).join('');
   }
+  /* Área de cada ETA, riscada com a cor da estação. */
+  function areas(E) {
+    var ns = 'http://www.w3.org/2000/svg', s = document.createElementNS(ns, 'svg'), G = {};
+    s.setAttribute('width', 0); s.setAttribute('height', 0); s.setAttribute('aria-hidden', 'true'); s.style.position = 'absolute';
+    s.innerHTML = '<defs>' + E.map(function (e, n) { return '<pattern id="hx-' + e.k + '" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(' + [45, 135, 90][n] + ')"><rect width="9" height="9" fill="' + e.cor + '" fill-opacity=".1"/><rect width="2.4" height="9" fill="' + e.cor + '" fill-opacity=".6"/></pattern>'; }).join('') + '</defs>';
+    document.body.appendChild(s);
+    E.forEach(function (e) {
+      G[e.k] = L.geoJSON(e.geo, { style: { color: e.cor, weight: 2, dashArray: e.k === 'eta05' ? '6 5' : null, fillColor: 'url(#hx-' + e.k + ')', fillOpacity: 1 } })
+        .bindPopup('<h3>' + esc(e.nome) + '</h3><p><b>De onde vem a água:</b> ' + esc(e.agua) + '</p><p>' + esc(e.bairros) + '</p>', { maxWidth: 260, maxHeight: 240 }).addTo(mapa);
+    });
+    $('#sn-etas').innerHTML = E.map(function (e, n) {
+      return '<article style="--c:' + e.cor + '"><h4><i style="background:repeating-linear-gradient(' + [45, 135, 90][n] + 'deg,' + e.cor + ' 0 2px,transparent 2px 6px)"></i>' + esc(e.nome) + '</h4><p><b>Água:</b> ' + esc(e.agua) + '</p><p>' + esc(e.bairros) + '.</p><button type="button" data-k="' + e.k + '">Ver no mapa</button></article>';
+    }).join('');
+    $('#sn-etas').addEventListener('click', function (ev) {
+      var b = ev.target.closest('button'); if (!b) return;
+      mapa.fitBounds(G[b.dataset.k].getBounds().pad(0.05)); $('#sn-mapa').scrollIntoView({ block: 'center' });
+    });
+  }
   function pin(c, k) { return '<span class="sn-pin' + (k === 'obra' ? ' obra' : '') + '" style="--c:' + c + '"></span>'; }
 
   function desenhar(enquadrar) {
@@ -84,5 +102,6 @@
     });
     mapa.setView([-22.576, -44.96], 13);
     abrir(new URLSearchParams(location.search).get('aba'));
+    if ($('#sn-etas')) json('dados/mapa-etas.json').then(areas).catch(function (e) { console.error(e); });
   }).catch(function (e) { console.error(e); $('#sn-texto').textContent = 'Não foi possível carregar o mapa. Tente de novo em instantes.'; });
 })();
