@@ -53,7 +53,7 @@
     var L_ = D.itens.filter(function (i) { return i.aba === aba.k && ligadas[i.c]; });
     camada.clearLayers(); marcas = [];
     L_.forEach(function (i, n) {
-      var m = L.marker([i.lat, i.lon], { title: i.nome, alt: i.nome, icon: L.divIcon({ html: pin(cor(i.c)[2], i.c), className: '', iconSize: i.c === 'obra' ? [22, 22] : [18, 18], popupAnchor: [0, -8] }) });
+      var m = L.marker([i.lat, i.lon], { title: i.nome, alt: i.nome, icon: L.divIcon({ html: pin(cor(i.c)[2], i.c), className: '', iconSize: i.c === 'obra' ? [22, 22] : [18, 18], iconAnchor: i.c === 'obra' ? [11, 11] : [9 - (i.dx || 0), 9], popupAnchor: [i.dx || 0, -8] }) });
       m.bindPopup(function () { return balao(i); }, { maxWidth: Math.min(300, mapa.getSize().x - 110), autoPanPaddingTopLeft: [50, 12] });
       m.addTo(camada); marcas[n] = m;
     });
