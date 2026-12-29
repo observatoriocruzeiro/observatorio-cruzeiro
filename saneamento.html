@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Saneamento: a água de Cruzeiro | Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="De onde vem a água de Cruzeiro, quanto se perde na distribuição, quem é responsável e o que o plano de saneamento prometeu.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/estilo.css?v=__V__">
+<script>
+/* Se o navegador mostrar uma versão guardada do site, recarrega com a nova. */
+(function(){var v='__V__';if(v.indexOf('__')===0)return;
+fetch('versao.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=n.trim();
+if(n&&n!==v&&sessionStorage.getItem('rec')!==n){try{sessionStorage.setItem('rec',n)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toString());}}).catch(function(){});})();
+</script>
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img class="logo-full" src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro" width="894" height="335"></a>
+<div class="top-acoes"><a href="quemsomos.html">Quem somos</a><a class="btn" href="index.html#observador">Seja um observador</a></div>
+<nav aria-label="Principal" class="nav-grupos">
+<div class="ng"><span class="ng-rot">Órgãos</span><a href="prefeitura.html">Prefeitura</a><a href="saae.html">SAAE</a><a href="camara.html">Câmara</a><a href="esc.html">ESC</a><a href="santacasa.html">Santa Casa</a></div>
+<div class="ng"><span class="ng-rot">Temas</span><a href="educacao.html">Educação</a><a href="saneamento.html" aria-current="page">Saneamento</a><span class="ng-breve" title="Em breve">Saúde</span><span class="ng-breve" title="Em breve">Obras</span><span class="ng-breve" title="Em breve">Turismo</span><span class="ng-breve" title="Em breve">Desenvolvimento Econômico</span><span class="ng-breve" title="Em breve">Assistência Social</span><span class="ng-breve" title="Em breve">Meio Ambiente</span><span class="ng-breve" title="Em breve">Cultura</span><span class="ng-leg">em cinza: em breve</span></div>
+<div class="ng"><span class="ng-rot">Acompanhamento</span><a href="orcamento.html">Orçamento</a><a href="planos.html">Planos</a><a href="decretos.html">Decretos</a><a href="emendas.html">Emendas</a><a href="convenios.html">Convênios</a><a href="terceiro-setor.html">Terceiro Setor</a><a href="frota.html">Frota</a><a href="publicacoes.html">Publicações</a><a href="licitacoes.html">Licitações</a><a href="casos.html">Casos</a><a href="controle.html">MP e TCE</a><a href="agenda.html">Agenda</a></div>
+</nav>
+</div>
+</header>
+<div class="aviso-site" role="note"><div class="wrap"><b>Site em construção.</b> Os dados vêm de fontes oficiais e são conferidos, mas podem conter erros ou diferenças entre fontes. Encontrou alguma discrepância? Avise em <a href="mailto:observatoriocruzeiro@gmail.com?subject=Corre%C3%A7%C3%A3o%20no%20site">observatoriocruzeiro@gmail.com</a> que corrigimos.</div></div>
+
+<section class="hero hero-painel">
+<div class="wrap">
+<div class="hero-txt">
+<p class="eyebrow-claro">Saneamento</p>
+<h1>A água de Cruzeiro</h1>
+<p>De onde vem, quanto se perde no caminho e o que o plano prometeu. Esgoto, drenagem e resíduos (lixo) entram em um segundo momento.</p>
+</div>
+<a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
+</div>
+</section>
+<main>
+<nav class="sn-idx" aria-label="Nesta página"><a href="#quem">Quem cuida</a><a href="#hoje">Como está</a><a href="#mapa">Mapa</a><a href="#plano">O plano</a><a href="#fonte">Fontes</a></nav>
+<section class="wrap sec" id="quem" aria-labelledby="t-quem">
+<h2 id="t-quem">Quem cuida do quê</h2>
+<p class="sub">Saneamento é água, esgoto, lixo e drenagem. Em Cruzeiro, uma parte é do SAAE e outra é da Prefeitura.</p>
+<div class="obras-lista">
+<article class="obra"><p class="pub-meta">SAAE</p><h3>Água</h3><p>Captar, tratar e levar a água até as casas.</p><span class="plano-sit vigente">nesta página</span></article>
+<article class="obra"><p class="pub-meta">SAAE</p><h3>Esgoto</h3><p>Coletar e tratar o esgoto.</p><span class="plano-sit cinza">em um segundo momento</span></article>
+<article class="obra"><p class="pub-meta">SAAE</p><h3>Resíduos (lixo)</h3><p>Coletar o lixo e dar o destino final.</p><span class="plano-sit cinza">em um segundo momento</span></article>
+<article class="obra"><p class="pub-meta">Prefeitura</p><h3>Drenagem</h3><p>Cuidar da água da chuva: galerias, bocas de lobo e alagamentos. É da Secretaria de Obras.</p><span class="plano-sit cinza">em um segundo momento</span></article>
+</div>
+<div class="explica"><p><b>A responsabilidade geral é do município.</b> Mesmo quando o SAAE executa o serviço, cabe ao município ter um plano e definir quem regula (Lei federal 11.445/2007, art. 9º). <a href="saae.html#regulacao">Cruzeiro ainda não tem regulador</a>.</p>
+<p><b>A drenagem pode mudar de mãos.</b> A lei municipal autoriza a Prefeitura a passar esse serviço, todo ou em parte, para o SAAE. Não localizamos ato que tenha feito isso. Em 2025, quem respondeu pela drenagem ao governo federal foi a Secretaria de Obras.</p>
+<p class="nota-mini">Fontes: <a href="https://pmcruzeiro.geosiap.net.br/pmcruzeiro/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=225&amp;tipo=32" rel="noopener" target="_blank">Lei municipal 5.112/2021</a> (lixo no art. 29, drenagem no art. 30); Lei municipal 1.277/1977, que criou o SAAE para cuidar de água e esgoto, citada no <a href="https://www.saaecruzeiro.com.br/web/upload//PLANO%20DE%20SANEAMENTO%20B%C3%81SICO.pdf" rel="noopener" target="_blank">plano de 2020</a>, p. 140; <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/2026" rel="noopener" target="_blank">SINISA</a>. Consulta em 29/12/2026.</p></div>
+</section>
+<section class="wrap sec" id="hoje" aria-labelledby="t-hoje">
+<h2 id="t-hoje">Como está hoje <span class="selo-ano">dados de 2025</span></h2>
+<p class="sub">Números da água que o próprio SAAE declarou ao governo federal.</p>
+<div class="kpi kpi-alerta"><b>72,9%</b><span>da água se perde na distribuição</span><small>No Estado, 33,5%. Conta vazamentos, fraudes e falhas de medição. <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/2026" rel="noopener" target="_blank">Fonte: SINISA 2025, indicador IAG2013</a></small></div>
+<div class="kpi"><b>100%</b><span>da população da cidade tem rede de água</span><small>Declarado pelo SAAE. <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/2026" rel="noopener" target="_blank">Fonte: SINISA 2025</a></small></div>
+<div class="kpi kpi-atencao"><b>0%</b><span>da água que entra na rede é medida</span><small>O volume é uma estimativa do SAAE. <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/2026" rel="noopener" target="_blank">Fonte: SINISA 2025</a></small></div>
+</div>
+<h3 class="h3-painel">O que o plano prometeu e o que aconteceu</h3>
+<div class="sm-duo">
+<div class="sm-c"><h4>Água perdida</h4>
+<div class="sm-l ruim"><span class="sm-r">2022</span><span class="sm-t"><i style="width:50.58%"></i></span><b>50,6%</b></div><div class="sm-l ruim"><span class="sm-r">2023</span><span class="sm-t"><i style="width:60.69%"></i></span><b>60,7%</b></div><div class="sm-l ruim"><span class="sm-r">2024</span><span class="sm-t"><i style="width:62.31%"></i></span><b>62,3%</b></div><div class="sm-l ruim"><span class="sm-r">2025</span><span class="sm-t"><i style="width:72.85%"></i></span><b>72,9%</b></div>
+<div class="sm-l meta"><span class="sm-r">Meta 2024</span><span class="sm-t"><i style="width:60%"></i></span><b>60%</b></div><div class="sm-l meta"><span class="sm-r">Meta 2029</span><span class="sm-t"><i style="width:50%"></i></span><b>50%</b></div>
+<p class="nota-mini">Metas do sistema da ETA 01, que atende a maior parte da cidade. Para as ETAs 03 e 04, eram 37% e 35%.</p></div>
+</div>
+<div class="explica"><h3>Cuidado ao ler estes números</h3>
+<p><b>Como se chega aos 72,9%:</b> em 2025, o SAAE declarou que entraram 14,83 bilhões de litros na rede. Foram consumidos 3,94 bilhões e usados sem cobrança 0,08 bilhão. Faltam 10,80 bilhões, ou 72,9% do total.</p>
+<p><b>Água perdida:</b> o SAAE declarou que não mede a água que entra na rede (0% de macromedição). Também declarou 1,87 bilhão de litros de água tratada recebida de outro sistema. O volume equivale a 59 litros por segundo, perto dos 56 da captação do Rio do Braço, que abastece a ETA 04. Pode ser essa água, mas o SINISA não informa a origem. A perda é calculada sobre uma estimativa, e a subida de 2025 pode vir em parte da forma de calcular.</p>
+<p class="nota-mini">Fontes: <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/2026" rel="noopener" target="_blank">SINISA, Ministério das Cidades</a> (2025); <a href="https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20155079.pdf" rel="noopener" target="_blank">sentença do TCE-SP, TC-2276/989/24</a> (perdas de 2022 a 2024); <a href="https://www.saaecruzeiro.com.br/web/upload//PLANO%20DE%20SANEAMENTO%20B%C3%81SICO.pdf" rel="noopener" target="_blank">plano de 2020</a> (metas, quadro 25). Consulta em 29/12/2026.</p></div>
+</section>
+<section class="wrap sec" id="mapa" aria-labelledby="t-mapa">
+<h2 id="t-mapa">No mapa</h2>
+<div class="abas" role="tablist" aria-label="Assunto" id="sn-abas" hidden></div>
+<div role="tabpanel" id="sn-painel">
+<p class="sub" id="sn-texto"></p>
+<div class="mp-tipos" id="sn-tipos" role="group" aria-label="O que mostrar no mapa"></div>
+<div class="mp-grade">
+<div class="mp-quadro"><div id="sn-mapa" class="sn-mapa" role="region" aria-label="Mapa do saneamento de Cruzeiro"></div><p class="mp-dica" id="sn-dica" hidden>Use dois dedos para mover o mapa</p></div>
+<div id="sn-lista" class="sn-lista"></div>
+</div>
+</div>
+</section>
+<section class="wrap sec" id="plano" aria-labelledby="t-plano">
+<h2 id="t-plano">O plano de saneamento</h2>
+<p class="sub">O que o município se comprometeu a fazer até 2041.</p>
+<div class="explica">
+<p><b>Como foi aprovado:</b> pelo <a href="https://pmcruzeiro.geosiap.net.br/pmcruzeiro/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=4319&amp;tipo=32" rel="noopener" target="_blank">Decreto 85, de 15/06/2022</a>, com base na <a href="https://pmcruzeiro.geosiap.net.br/pmcruzeiro/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=225&amp;tipo=32" rel="noopener" target="_blank">Lei municipal 5.112/2021</a>. O decreto não diz qual é o documento. Ao governo federal, a Prefeitura indicou a <a href="https://www.saaecruzeiro.com.br/web/upload//PLANO%20DE%20SANEAMENTO%20B%C3%81SICO.pdf" rel="noopener" target="_blank">revisão de 2020, publicada pelo SAAE</a>.</p>
+<p><b>Revisão:</b> a lei municipal manda revisar o plano no máximo a cada 4 anos. Contados do decreto, eles se completaram em 15/06/2026. Não localizamos decreto de revisão no portal da Prefeitura, onde faltam números de 2026.</p>
+<p><b>Quem fiscaliza:</b> em 2025, a Prefeitura declarou não ter entidade reguladora para água, esgoto, lixo ou drenagem. <a href="saae.html#regulacao">Entenda</a>.</p></div>
+<h3 class="h3-painel">Ações do plano</h3>
+<p class="sub">O plano de 2020 tem 185 ações numeradas. Destas, 106 são de abastecimento de água, em três listas. Já procuramos provas sobre 14 delas, reunidas abaixo em 8 assuntos. A lista completa vem em seguida.</p>
+<div class="explica"><p><b>Os prazos.</b> O plano não dá uma data para cada ação. Ele divide o investimento em quatro períodos: imediato (até 2024), curto (2025 a 2029), médio (2030 a 2033) e longo (2034 a 2041). Na ETA 05, os anos são outros: 2019 a 2022, 2023 a 2027, 2028 a 2031 e 2032 a 2039.</p><p>As ações e os investimentos estão em quadros separados. Ligamos um ao outro pelo nome. Onde não havia correspondência clara, não pusemos prazo.</p><p class="nota-mini"><b>Sem dado público</b> não quer dizer que não foi feita: quer dizer que não achamos prova nas licitações, nos contratos e nos pagamentos que acompanhamos.</p></div>
+<h4 class="ac-t">O que já pesquisamos</h4><ul class="ac-l">
+<li><div><small class="ac-c">Ação 1.1.6 (ETA 01); Ação 1.1.6 (ETAs 03 e 04)</small><b>Medir a água que entra na rede</b><p class="ac-p">Prazo no plano: 2020 a 2029. Custo previsto: R$ 64 mil (ETA 01); R$ 30 mil (ETAs 03 e 04).</p><p>O SAAE declarou 0% de macromedição em 2025.</p><small><a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/2026" rel="noopener" target="_blank">SINISA</a></small></div><span class="plano-sit revisao">sem medição até 2025</span></li>
+<li><div><small class="ac-c">Ação 1.1.1 (ETA 01); Ação 1.1.1 (ETAs 03 e 04)</small><b>Fazer um plano para reduzir as perdas</b><p class="ac-p">O plano não traz prazo claro para esta ação.</p><p>O SAAE disse ao Tribunal que o plano estava concluído, com apresentação prevista para janeiro de 2026. Não localizamos o documento publicado.</p><small><a href="https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20155079.pdf" rel="noopener" target="_blank">TCE-SP</a></small></div><span class="plano-sit andamento">em andamento</span></li>
+<li><div><small class="ac-c">Ação 1.1.5 (ETA 01); Ação 1.1.5 (ETAs 03 e 04)</small><b>Colocar e trocar hidrômetros</b><p class="ac-p">Prazo no plano: 2020 a 2041. Custo previsto: R$ 7,31 mi (ETA 01); R$ 2,17 mi (ETAs 03 e 04).</p><p>Compra de hidrômetros homologada em 2025, por R$ 295,5 mil. Não sabemos quantos foram instalados.</p><small>Processo 83/2025 do SAAE</small></div><span class="plano-sit andamento">em andamento</span></li>
+<li><div><small class="ac-c">Ação 1.1.9 (ETA 01); Ação 1.1.9 (ETAs 03 e 04)</small><b>Controlar bombas e reservatórios a distância</b><p class="ac-p">O plano não traz prazo claro para esta ação.</p><p>Licitação aberta em 2026 para ampliar e modernizar o sistema.</p><small>Processo 96/2026 do SAAE</small></div><span class="plano-sit andamento">em andamento</span></li>
+<li><div><small class="ac-c">Ação 3.2.1 (ETA 01); Ação 3.1.1 (ETAs 03 e 04)</small><b>Obter a licença ambiental das ETAs 01, 03 e 04</b><p class="ac-p">Prazo no plano: 2020 a 2024. Custo previsto: R$ 100 mil (ETA 01); R$ 200 mil (ETAs 03 e 04).</p><p>Contrato de R$ 1,16 milhão, assinado em 01/12/2026, para estudos, projetos e licenciamento das unidades do SAAE. O objeto não detalha quais.</p><small>Contrato 15/2026 do SAAE</small></div><span class="plano-sit andamento">em andamento</span></li>
+<li><div><small class="ac-c">Ações 3.3.4, 3.3.5 (ETA 01)</small><b>Duplicar e reformar o reservatório da ETA 01</b><p class="ac-p">Prazo no plano: 2020 a 2033. Custo previsto: R$ 2,06 mi com o projeto.</p></div><span class="plano-sit cinza">sem dado público</span></li>
+<li><div><small class="ac-c">Ação 3.2.5 (ETA 01)</small><b>Reativar o tratamento de água do Rio Batedor</b><p class="ac-p">O plano não traz prazo claro para esta ação.</p></div><span class="plano-sit cinza">sem dado público</span></li>
+<li><div><small class="ac-c">Ação 1.1.7 (água, zona rural)</small><b>Construir a ETA 05, para tratar a água dos bairros Brejetuba e Várzea Alegre</b><p class="ac-p">Prazo no plano: 2019 a 2027. Custo previsto: R$ 2,60 mi, só a estação e o reservatório.</p><p>O plano prevê a estação no Alto Brejetuba, para cerca de 1.390 moradores dos dois bairros. O SAAE disse ao Tribunal que fornece água bruta, sem tratamento, aos imóveis da área rural, sem cobrar, e que vai começar a implantar uma estação na localidade. A sentença não diz o nome do bairro. Não achamos contrato de obra.</p><small><a href="https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20155079.pdf" rel="noopener" target="_blank">TCE-SP</a></small></div><span class="plano-sit cinza">sem dado público</span></li>
+</ul>
+<h3 class="h3-painel">A lista completa da água: 106 ações</h3><p class="sub">Toque em um sistema para abrir. Os números são os do plano, inclusive onde ele repete ou erra a sequência.</p>
+<details class="ac-d"><summary>Água: sistema da ETA 01 <span>51 ações · quadro 28</span></summary>
+<p class="ac-pj"><b>Projeto 1 – Controle e redução de perdas</b><small>Programa 1 – perdas reduzidas</small></p><ul class="ac-m">
+<li><span>1.1.1</span><div>Elaborar plano de redução de perdas.</div></li>
+<li><span>1.1.2</span><div>Elaborar cadastro técnico do SAA, com mapeamento georreferenciado.<small>Prazo no plano: 2020 a 2029.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.3</span><div>Combater as perdas físicas de água, identificando e eliminando vazamentos visíveis.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.4</span><div>Elaborar plano de redução do tempo de conserto de vazamentos.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.5</span><div>Implantar combate à perda comercial, colocando e trocando hidrômetros e atualizando o cadastro.<small>Prazo no plano: 2020 a 2041. Custo previsto: R$ 7,31 mi.</small></div></li>
+<li><span>1.1.6</span><div>Adquirir equipamentos de macromedição.<small>Prazo no plano: 2020 a 2029. Custo previsto: R$ 64 mil.</small></div></li>
+<li><span>1.1.7</span><div>Adquirir equipamentos para pesquisas de vazamentos não visíveis, pesquisa de vazamentos na rede de distribuição e nos ramais domiciliares (haste de escuta, geofone, correlacionador de ruídos, sensores de ruídos, locador de massa metálica, locador de tubulação metálica e não metálica, barra de perfuração, manômetros, etc.).<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 11 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.8</span><div>Reformar o local de implantação do centro de controle operacional.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.9</span><div>Implantar controle por telemetria e telecomando nas unidades de bombeamento e de reservação, reduzindo extravasamentos.</div></li>
+</ul><p class="ac-pj"><b>Projeto 2 - Educação ambiental para redução do consumo</b><small>Programa 1 – perdas reduzidas</small></p><ul class="ac-m">
+<li><span>1.2.1</span><div>Elaborar plano de educação ambiental com orientações aos usuários sobre a preservação dos mananciais, a redução de consumo, o reuso e os cuidados necessários em situações de risco à saúde.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.2.2</span><div>Executar plano de educação ambiental.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.2.3</span><div>Acompanhar e atualizar constantemente o plano.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 1 - Conservação e manutenção dos mananciais</b><small>Programa 2 – qualidade da água</small></p><ul class="ac-m">
+<li><span>2.1.1</span><div>Instituir sistema de obtenção/renovação de outorga de usos da água para os rios Batedor e Passa Vinte, a fim de atender à Lei Federal n. 9.433/97 no seu art. 12.<small>Prazo no plano: 2034 a 2041. Custo previsto: R$ 100 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.2</span><div>Avaliar impactos de estruturas/instalações potencialmente poluidoras dos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.3</span><div>Desenvolver mecanismos que permitam a identificação dos demais usos dos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.4</span><div>Estabelecer programa de monitoramento e controle do processo de eutrofização nos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.5</span><div>Implantar monitoramento de cianobactérias e cianotoxinas no sistema de captação, conforme exigências do Anexo XX da Portaria de Consolidação n. 5/2017.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.6</span><div>Elaborar projeto de limpeza e desassoreamento nos rios Batedor e Passa Vinte.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.7</span><div>Elaborar estudo para seleção das espécies de plantio, executar plantio e realizar monitoramento pós- plantio no entorno dos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.8</span><div>Instalar medidor de vazão na captação dos rios Batedor e Passa Vinte.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 17 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 2 - Aquisição e manutenção do sistema de captação de água bruta</b><small>Programa 2 – qualidade da água</small></p><ul class="ac-m">
+<li><span>2.2.1</span><div>Renovar as licenças ambientais de operação das unidades de captação dos rios Batedor e Passa Vinte.<small>Prazo no plano: 2030 a 2033. Custo previsto: R$ 200 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.2</span><div>Elaborar programa de manutenção preventiva para as unidades de captação dos rios Batedor e Passa Vinte.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.3</span><div>Elaborar estudos e projetos para a atualização dos sistemas de captação dos rios Batedor e Passa Vinte.<small>Prazo no plano: 2020 a 2033. Custo previsto: R$ 3,12 mi com a obra.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.4</span><div>Executar obras para a atualização dos sistemas de captação dos rios Batedor e Passa Vinte, após conclusão dos estudos e projetos.<small>Prazo no plano: 2020 a 2033. Custo previsto: R$ 3,12 mi com o projeto.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.5</span><div>Implantar comando de controle e realizar melhorias na infraestrutura da área de captação do rio Batedor.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 1 - Atualização e manutenção das estações elevatórias de água tratada</b><small>Programa 3 – água para todos</small></p><ul class="ac-m">
+<li><span>3.1.1</span><div>Realizar a manutenção nas bombas da EEAT Itagaçaba para conter vazamentos.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 8 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.2</span><div>Instalar equipamentos de proteção contra incêndio na EEAT Itagaçaba.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 300.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.3</span><div>Adquirir bomba reserva para as EEAT Itagaçaba, Distrito Industrial e Metalúrgicos.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.4</span><div>Ação de segurança das instalações. O texto está no plano.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 2 - Atualização e manutenção do sistema de tratamento</b><small>Programa 3 – água para todos</small></p><ul class="ac-m">
+<li><span>3.2.1</span><div>Realizar a licença ambiental de operação da unidade de tratamento ETA 01.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 100 mil.</small></div></li>
+<li><span>3.2.2</span><div>Estabelecer programa de manutenção preventiva na estação de tratamento ETA 01.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.3</span><div>Monitorar atendimento ao padrão de potabilidade conforme o Anexo XX da Portaria de Consolidação n. 5/2017.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.4</span><div>Elaborar projeto e executar obras na infraestrutura geral da estação de tratamento ETA 01.<small>Prazo no plano: 2020 a 2041. Custo previsto: R$ 2,15 mi.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.5</span><div>Elaborar projeto e executar obra de reativação do sistema de tratamento do Rio Batedor.</div></li>
+<li><span>3.2.6</span><div>Implantar sistema de tratamento e destinação do lodo.<small>Prazo no plano: 2020 a 2041. Custo previsto: R$ 737 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.7</span><div>Instalar sistema de proteção contra descargas atmosféricas (SPDA).<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 3 - Atualização e manutenção do sistema de reservação</b><small>Programa 3 – água para todos</small></p><ul class="ac-m">
+<li><span>3.3.1</span><div>Elaborar estudos e projetos para a atualização do sistema de reservação de água tratada.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.2</span><div>Elaborar estudos para a implantação de sistema de automação nos reservatórios de água tratada.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.3</span><div>Estabelecer programa de manutenção preventiva e limpeza dos reservatórios de água tratada.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.4</span><div>Elaborar estudos e projetos para duplicação e reforma do reservatório da ETA 01.<small>Prazo no plano: 2020 a 2033. Custo previsto: R$ 2,06 mi com a obra.</small></div></li>
+<li><span>3.3.5</span><div>Realizar a duplicação e reforma na estrutura do reservatório da ETA 01.<small>Prazo no plano: 2020 a 2033. Custo previsto: R$ 2,06 mi com o projeto.</small></div></li>
+<li><span>3.3.6</span><div>Realizar a troca do medidor de nível no reservatório da Sede Operacional.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.7</span><div>Realizar a manutenção da tubulação de saída do reservatório da Sede Operacional para conter vazamentos.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 11 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.8</span><div>Ação de segurança das instalações. O texto está no plano.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 4 - Ampliação e manutenção do sistema de distribuição</b><small>Programa 3 – água para todos</small></p><ul class="ac-m">
+<li><span>3.4.1</span><div>Elaborar estudo de concepção para a ampliação da rede de distribuição.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.4.2</span><div>Realizar a manutenção da rede na região Central e no bairro Itagaçaba.<small>Prazo no plano: 2020 a 2033. Custo previsto: R$ 729 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.4.3</span><div>Elaborar estudos para implantação da macromedição na rede.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.4.4</span><div>Elaborar estudos para ampliação da hidrometração.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.4.5</span><div>Elaborar estudos para padronização das ligações prediais.<small>Prazo no plano: 2020 a 2033. Custo previsto: R$ 614 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.4.6</span><div>Acompanhar e monitorar o crescimento vegetativo.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.4.7</span><div>Realizar o mapeamento georreferenciado da rede de distribuição.<small>Prazo no plano: 2020 a 2029. Custo previsto: R$ 314 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul></details>
+<details class="ac-d"><summary>Água: sistema das ETAs 03 e 04 <span>48 ações · quadro 29</span></summary>
+<p class="ac-pj"><b>Projeto 1 – Controle e redução de perdas</b><small>Programa 1 – perdas reduzidas</small></p><ul class="ac-m">
+<li><span>1.1.1</span><div>Elaborar plano de redução de perdas.</div></li>
+<li><span>1.1.2</span><div>Elaborar cadastro técnico do SAA, com mapeamento georreferenciado.<small>Prazo no plano: 2020 a 2029.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.3</span><div>Combater as perdas físicas de água, identificando e eliminando vazamentos visíveis.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.4</span><div>Elaborar plano de redução do tempo de conserto de vazamentos.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.5</span><div>Implantar combate à perda comercial, colocando e trocando hidrômetros e atualizando o cadastro.<small>Prazo no plano: 2020 a 2041. Custo previsto: R$ 2,17 mi.</small></div></li>
+<li><span>1.1.6</span><div>Adquirir equipamentos de macromedição.<small>Prazo no plano: 2020 a 2029. Custo previsto: R$ 30 mil.</small></div></li>
+<li><span>1.1.7</span><div>Adquirir equipamentos para pesquisas de vazamentos não visíveis, pesquisa de vazamentos na rede de distribuição e nos ramais domiciliares.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 4 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.8</span><div>Implantar um centro de controle operacional.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.9</span><div>Implantar controle por telemetria e telecomando nas unidades de bombeamento e de reservação, reduzindo extravasamentos.</div></li>
+</ul><p class="ac-pj"><b>Projeto 2 - Educação ambiental para redução do consumo</b><small>Programa 1 – perdas reduzidas</small></p><ul class="ac-m">
+<li><span>1.2.1</span><div>Elaborar plano de educação ambiental com orientações aos usuários sobre a preservação dos mananciais, a redução de consumo, o reuso e os cuidados necessários em situações de risco à saúde.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.2.2</span><div>Executar plano de educação ambiental.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.2.3</span><div>Acompanhar e atualizar constantemente o plano.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 1 - Conservação e manutenção dos mananciais</b><small>Programa 2 – qualidade da água</small></p><ul class="ac-m">
+<li><span>2.1.1</span><div>Instituir sistema de obtenção/renovação de outorga de usos da água para os rios Água Limpa e do Braço, a fim de atender à Lei Federal n. 9.433/97 no seu art. 12.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.2</span><div>Avaliar impactos de estruturas/instalações potencialmente poluidoras dos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.3</span><div>Desenvolver mecanismos que permitam a identificação dos demais usos dos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.4</span><div>Estabelecer programa de monitoramento e controle do processo de eutrofização nos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.5</span><div>Implantar monitoramento de cianobactérias e cianotoxinas no sistema de captação, conforme exigências do Anexo XX da Portaria de Consolidação n. 5/2017.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.6</span><div>Elaborar projeto de limpeza e desassoreamento nos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.7</span><div>Elaborar estudo para seleção das espécies de plantio, executar plantio e realizar monitoramento pós- plantio no entorno dos mananciais.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.1.8</span><div>Instalar medidor de vazão na captação dos rios Água Limpa e do Braço.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 2 - Aquisição e manutenção do sistema de captação de água bruta</b><small>Programa 2 – qualidade da água</small></p><ul class="ac-m">
+<li><span>2.2.1</span><div>Renovar as licenças ambientais de operação das unidades de captação dos rios Água Limpa e do Braço.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.2</span><div>Elaborar programa de manutenção preventiva nas unidades de captação dos rios Água Limpa e do Braço.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.3</span><div>Elaborar estudos e projetos para a atualização dos sistemas de captação dos rios Água Limpa e do Braço.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.4</span><div>Executar obras para a atualização dos sistemas de captação dos rios Água Limpa e do Braço, após conclusão dos estudos e projetos.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.5</span><div>Realizar a aquisição de bomba reserva para a área de captação do rio Água Limpa.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.6</span><div>Elaborar estudos e projetos para a reforma da barragem na área de captação do rio do Braço e executar obras.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.7</span><div>Realizar o monitoramento da vazão na área de captação do rio do Braço.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.8</span><div>Realizar a manutenção das tubulações de saídas da área de captação do rio do Braço.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 11 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>2.2.9</span><div>Ação de segurança das instalações. O texto está no plano.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 1 - Atualização e manutenção do sistema de tratamento</b><small>Programa 3 – água para todos</small></p><ul class="ac-m">
+<li><span>3.1.1</span><div>Realizar as licenças ambientais de operação das unidades de tratamento ETA 03 e ETA 04.<small>Prazo no plano: 2020 a 2024. Custo previsto: R$ 200 mil.</small></div></li>
+<li><span>3.1.2</span><div>Estabelecer programa de manutenção preventiva nas estações de tratamento.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.3</span><div>Monitorar atendimento ao padrão de potabilidade conforme Anexo XX da Portaria de Consolidação n. 5/2017.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.4</span><div>Elaborar projeto e executar obras na infraestrutura geral das estações de tratamento 03 e 04.<small>Prazo no plano: 2025 a 2041. Custo previsto: R$ 7,50 mi.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.5</span><div>Sinalizar a área das ETA 03 e ETA 04 com placa de identificação.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.6</span><div>Implantar sistema de tratamento e destinação do lodo na ETA 03 e 04, contemplando um reservatório que armazene a água da lavagem dos filtros, visando seu reuso ou retorno ao sistema de tratamento das ETAs.<small>Prazo no plano: 2020 a 2041. Custo previsto: R$ 1,47 mi.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.7</span><div>Instalar sistema de proteção contra descargas atmosféricas (SPDA).<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.1.8</span><div>Realizar a troca do controlador lógico programável (CLP) na ETA 04.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 2 - Atualização e manutenção do sistema de reservação</b><small>Programa 3 – água para todos</small></p><ul class="ac-m">
+<li><span>3.2.1</span><div>Elaborar estudos e projetos para a atualização do sistema de reservação de água tratada.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.2</span><div>Elaborar estudos para a implantação de sistema de automação nos reservatórios de água tratada.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.3</span><div>Estabelecer programa de manutenção preventiva e limpeza dos reservatórios de água tratada.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.4</span><div>Ação de segurança das instalações. O texto está no plano.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.2.5</span><div>Realizar estudo para construção de reservatórios ao longo da adutora da ETA 04, visando diminuir a perda de água quando o reservatório está cheio.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul><p class="ac-pj"><b>Projeto 3 - Ampliação e manutenção do sistema de distribuição</b><small>Programa 3 – água para todos</small></p><ul class="ac-m">
+<li><span>3.3.1</span><div>Elaborar estudo de concepção para a ampliação da rede de distribuição.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.2</span><div>Elaborar estudos para implantação da macromedição na rede.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.3</span><div>Elaborar estudos para ampliação da hidrometração.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.4</span><div>Elaborar estudos para padronização das ligações prediais.<small>Prazo no plano: 2020 a 2033. Custo previsto: R$ 174 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.5</span><div>Acompanhar e monitorar o crescimento vegetativo.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>3.3.6</span><div>Realizar o mapeamento georreferenciado da rede de distribuição.<small>Prazo no plano: 2020 a 2029. Custo previsto: R$ 90 mil.</small><small class="ac-nv">Situação ainda não verificada</small></div></li>
+</ul></details>
+<details class="ac-d"><summary>Água: zona rural (Brejetuba, Várzea Alegre e Monteiros) <span>7 ações · quadro 30</span></summary>
+<p class="ac-pj"><b>Projeto 1 - Água na zona rural</b><small>Programa 1 - zona rural</small></p><ul class="ac-m">
+<li><span>1.1.1</span><div>Instituir sistema de outorga de usos da água para atender a Lei n. 9.433/97 no art. 12º.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.2</span><div>Ação de segurança das instalações. O texto está no plano.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.3</span><div>Elaborar programa de manutenção preventiva.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.4</span><div>Verificar juntamente com o proprietário da área a possibilidade de elaboração de estudos e projetos para a atualização dos sistemas de captação do ribeirão dos Monteiros.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.5</span><div>Executar obras para a atualização dos sistemas de captação do ribeirão dos Monteiros, após a conclusão dos estudos e projetos.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.6</span><div>Monitorar atendimento ao padrão de potabilidade, conforme anexo XX da Portaria de Consolidação n. 5/2017.<small class="ac-nv">Situação ainda não verificada</small></div></li>
+<li><span>1.1.7</span><div>Executar a construção da estação de tratamento de água 05 (ETA05) e melhorias na captação do rio Brejetuba.<small>Prazo no plano: 2019 a 2027. Custo previsto: R$ 2,60 mi, só a estação e o reservatório.</small></div></li>
+</ul></details>
+<p class="nota-mini">Fonte: <a href="https://www.saaecruzeiro.com.br/web/upload//PLANO%20DE%20SANEAMENTO%20B%C3%81SICO.pdf" rel="noopener" target="_blank">Plano Municipal de Saneamento Básico, 2020</a>, quadros 28 a 30 (ações) e 83 a 87 (prazos e custos, em valores de 2020). Consulta em 29/12/2026.</p>
+
+</section>
+<section class="wrap sec" id="contas"><div class="explica"><b>E o dinheiro do SAAE?</b> Receita, gastos, dívida, contratos e pessoal estão na página do <a href="saae.html">SAAE</a>. </div></section>
+<section class="wrap sec" id="fonte"><h2>De onde vêm os dados</h2>
+<p>Os números de atendimento e perdas são do SINISA, do Ministério das Cidades, preenchido pelo SAAE. Quando o Tribunal de Contas registrou número diferente, avisamos.</p>
+<p>No mapa, as coordenadas são do <a href="https://www.saaecruzeiro.com.br/web/upload//PLANO%20DE%20SANEAMENTO%20B%C3%81SICO.pdf" rel="noopener">Plano Municipal de Saneamento Básico de 2020</a>, publicado no site do SAAE. As vazões e a população atendida são da <a href="https://www.snirh.gov.br/" rel="noopener">Agência Nacional de Águas (ANA)</a>. As licitações e os contratos vêm do Portal da Transparência. Consulta em <span id="sn-data"></span>.</p>
+<ul class="lista-dev">
+<li><b>O plano retrata 2020.</b> A situação de uma estação ou de uma rua pode ter mudado depois.</li>
+<li>Se achar um ponto errado, avise em <a href="mailto:observatoriocruzeiro@gmail.com?subject=Saneamento%3A%20ponto%20errado">observatoriocruzeiro@gmail.com</a>.</li>
+</ul></section>
+
+<script src="assets/leaflet/leaflet.js"></script>
+<script src="assets/saneamento.js?v=__V__"></script>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+</div>
+<div class="links">
+<a href="#fonte">Como fazemos</a>
+<a class="social" href="https://instagram.com/observatoriocruzeiro" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@observatoriocruzeiro</span></a>
+<a class="social" href="https://www.facebook.com/observatoriocruzeiro" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg><span>Facebook</span></a>
+</div>
+</div>
+</footer>
+
+<script src="assets/compartilhar.js?v=__V__"></script>
+</body>
+</html>
