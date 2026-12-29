@@ -707,4 +707,4 @@ body{padding-bottom:64px}
 .sm-graf{margin:18px 0}.sm-graf h3{margin:0 0 8px;font-size:18px}.sm-graf svg{display:block;width:100%;height:auto}.sm-leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin-bottom:6px}.sm-leg i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-1px}.sm-graf summary{cursor:pointer;font-weight:600;padding:8px 0}.sm-rol{overflow-x:auto}.sm-rol table{border-collapse:collapse;font-size:14px;width:100%}.sm-rol th,.sm-rol td{padding:5px 8px;border-bottom:1px solid var(--borda);text-align:right}.sm-rol th:first-child{text-align:left}
 @media(max-width:600px){.sm-graf svg{width:640px;max-width:none}.sm-graf svg text{font-size:18px}}
 #investimentos{scroll-margin-top:90px}
-.sn-obs{display:inline-block;margin-top:12px;background:#DDF1FC;color:#151515;border-radius:8px;padding:9px 14px;font-size:16px}
+.hero .sn-obs,.hero .sn-obs b{color:#151515}.sn-obs{display:inline-block;margin-top:12px;background:#DDF1FC;border-radius:8px;padding:9px 14px;font-size:16px}
