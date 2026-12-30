@@ -68,7 +68,20 @@
       var vals = Array.from(new Set(L.map(function (x) { return x[campo]; }))).filter(Boolean).sort();
       $(sel).innerHTML += vals.map(function (v) { return '<option>' + esc(v) + '</option>'; }).join('');
     }
-    opcoes('#f-sec', 'secretaria'); opcoes('#f-tipo', 'tipo');
+    // Modalidade: o portal grafa diferente em cada ano ("Pregão - Eletrônico" x "Pregão eletrônico")
+    function modN(m) {
+      var t = semAcento(m || '');
+      if (!t) return '';
+      if (t.indexOf('pregao') >= 0) return t.indexOf('eletron') >= 0 ? 'Pregão eletrônico' : 'Pregão presencial';
+      if (t.indexOf('concorrencia') >= 0) return t.indexOf('eletron') >= 0 ? 'Concorrência eletrônica' : 'Concorrência presencial';
+      if (t.indexOf('convite') >= 0) return 'Convite';
+      if (t.indexOf('tomada') >= 0) return 'Tomada de preços';
+      if (t.indexOf('leilao') >= 0) return 'Leilão';
+      if (t.indexOf('concurso') >= 0) return 'Concurso';
+      return m;
+    }
+    L.forEach(function (x) { x._mod = modN(x.modalidade); });
+    opcoes('#f-sec', 'secretaria'); opcoes('#f-mod', '_mod'); opcoes('#f-tipo', 'tipo');
     var sit = '', mostrando = 15;
     document.querySelectorAll('#abas-sit button').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -77,7 +90,7 @@
         mostrando = 15; desenhar();
       });
     });
-    ['#busca', '#f-sec', '#f-tipo', '#f-ord'].forEach(function (s) { $(s).addEventListener('input', function () { mostrando = 15; desenhar(); }); });
+    ['#busca', '#f-sec', '#f-mod', '#f-tipo', '#f-ord'].forEach(function (s) { $(s).addEventListener('input', function () { mostrando = 15; desenhar(); }); });
     $('#mais').addEventListener('click', function () { mostrando += 20; desenhar(); });
     var nl = (notas && notas.licitacoes) || {};
 
@@ -113,11 +126,12 @@
     }
 
     function desenhar() {
-      var q = semAcento($('#busca').value).trim(), sec = $('#f-sec').value, tipo = $('#f-tipo').value;
+      var q = semAcento($('#busca').value).trim(), sec = $('#f-sec').value, mod = $('#f-mod').value, tipo = $('#f-tipo').value;
       var lista = L.filter(function (x) {
         if (sit === '_fim' && !(x.situacao === 'Revogada' || x.situacao === 'Cancelada')) return false;
         if (sit && sit !== '_fim' && x.situacao !== sit) return false;
         if (sec && x.secretaria !== sec) return false;
+        if (mod && x._mod !== mod) return false;
         if (tipo && x.tipo !== tipo) return false;
         if (q && semAcento([x.objeto, x.edital, x.processo, x.vencedores.map(function (v) { return v.nome + ' ' + (v.cnpj || ''); }).join(' ')].join(' ')).indexOf(q) < 0) return false;
         return true;
@@ -146,7 +160,7 @@
         }).join('') + '</ul>' : '';
         return '<details class="contrato"><summary>' +
           '<div class="c-topo"><span class="c-num">Edital ' + esc(x.edital) + '</span><span class="selo ' + (CLASSE_SIT[x.situacao] || 'selo-neutro') + '">' + esc(x.situacao) + '</span>' +
-          '<span class="selo selo-neutro">' + esc(x.tipo || '') + '</span>' + prazo + (nl[x.id] ? '<span class="selo selo-nota">Nota do Observatório</span>' : '') + '</div>' +
+          (x._mod ? '<span class="selo selo-neutro">' + esc(x._mod) + '</span>' : '') + '<span class="selo selo-neutro">' + esc(x.tipo || '') + '</span>' + prazo + (nl[x.id] ? '<span class="selo selo-nota">Nota do Observatório</span>' : '') + '</div>' +
           '<div class="c-linha"><div class="c-quem"><strong>' + esc(obj.length > 170 ? obj.slice(0, 170) + '…' : obj) + '</strong>' +
           '<span>' + esc(x.secretaria) + (venc ? ' · Vencedor: ' + venc : '') + '</span></div>' +
           '<div class="c-valor">' + valor + '</div></div></summary>' +
