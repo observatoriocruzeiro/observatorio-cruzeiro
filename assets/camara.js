@@ -247,6 +247,8 @@
   function autores(au) { return au.map(function (a) { return esc(AT.autores[a] || ''); }).join(', '); }
   function cx(t) { return esc(cap(t)); }
   function atividade() {
+    var lg = $('#at-leg').value; if (lg !== '2025-2028') { antiga(lg); return; }
+    $('#cj').hidden = false; $('#tm-box').hidden = false; $('#tm-ri-box').hidden = false; $('#tm-nd').textContent = ''; $('#at-aviso').innerHTML = ''; $('#at-clique').hidden = false;
     var sel = $('#at-ano').value, anos = sel === 'ambos' ? ['2025', '2026'] : [sel];
     $('#at-ano-rot').textContent = sel === 'ambos' ? '2025 e 2026' : sel;
     var V = [];
@@ -257,9 +259,9 @@
       if (t.IND + t.REQ + t.RI + t.PL + t.PDL + t.PES) V.push(t);
     }
     V.sort(function (x, y) { return (y.PL + y.RI + y.IND) - (x.PL + x.RI + x.IND); });
-    var h = '<thead><tr><th>Vereador</th><th>Indicações</th><th>Requerimentos de informação</th><th>Projetos de lei <small>(aprovados)</small></th><th>Outros decretos legislativos</th><th>Títulos de cidadão <small>(concedidos)</small></th><th>Votos de aplauso <small>(e congratulação)</small></th><th>Votos de pesar</th></tr></thead><tbody>';
+    var h = '<thead><tr><th>Vereador</th><th>Indicações</th><th>Requerimentos de informação</th><th>Projetos de lei <small>(aprovados)</small></th><th>Leis publicadas</th><th>Outros decretos legislativos</th><th>Títulos de cidadão <small>(concedidos)</small></th><th>Votos de aplauso <small>(e congratulação)</small></th><th>Votos de pesar</th></tr></thead><tbody>';
     h += V.map(function (t) {
-      return '<tr><th><button type="button" class="link-btn" data-at="' + t.a + '">' + esc(AT.autores[t.a]) + '</button>' + (t.a === 13 ? ' <small>(até 2025)</small>' : '') + '</th><td>' + t.IND + '</td><td>' + t.RI + (t.RI ? ' <small>(' + t.RIr + ' com resposta)</small>' : '') + '</td><td>' + t.PL + (t.PL ? ' <small>(' + t.PLa + ')</small>' : '') + '</td><td>' + t.PDO + '</td><td>' + t.TIT + '</td><td>' + t.APL + '</td><td>' + t.PES + '</td></tr>';
+      return '<tr><th><button type="button" class="link-btn" data-at="' + t.a + '">' + esc(AT.autores[t.a]) + '</button>' + (t.a === 13 ? ' <small>(até 2025)</small>' : '') + '</th><td>' + t.IND + '</td><td>' + t.RI + (t.RI ? ' <small>(' + t.RIr + ' com resposta)</small>' : '') + '</td><td>' + t.PL + (t.PL ? ' <small>(' + t.PLa + ')</small>' : '') + '</td><td>' + (LEG ? anos.reduce(function (z, y) { return z + ((LEG.leis_atual[t.a] || [])[y - 2025] || 0); }, 0) : '') + '</td><td>' + t.PDO + '</td><td>' + t.TIT + '</td><td>' + t.APL + '</td><td>' + t.PES + '</td></tr>';
     }).join('') + '</tbody>';
     $('#at-tab').innerHTML = h;
     $('#at-tab').querySelectorAll('[data-at]').forEach(function (b) { b.onclick = function () { detalhe(+b.dataset.at, anos); }; });
@@ -268,6 +270,51 @@
     tv.innerHTML = '<option value="T">Todos os vereadores</option>' + V.slice().sort(function (x, y) { return AT.autores[x.a].localeCompare(AT.autores[y.a]); }).map(function (t) { return '<option value="' + t.a + '">' + esc(AT.autores[t.a]) + '</option>'; }).join('');
     if (era && tv.querySelector('option[value="' + era + '"]')) tv.value = era;
     temas(); conjunto(anos);
+  }
+  // ===== Legislaturas anteriores =====
+  var LEG = null, ND = '<span class="nd" title="Não disponibilizado pela Câmara">não disp.</span>';
+  function desde(k) { return k === 'PES' ? 2005 : /IND|PL|RI|APL/.test(k) ? 2023 : 0; }
+  function anosLeg(id) { var a = id.split('-').map(Number), o = []; for (var y = a[0]; y <= a[1]; y++) o.push(y); return o; }
+  function optAnos() {
+    var id = $('#at-leg').value, e = $('#at-ano');
+    e.innerHTML = id === '2025-2028' ? '<option value="2026">2026</option><option value="2025">2025</option><option value="ambos">Toda a legislatura (2025 e 2026)</option>'
+      : '<option value="leg">Toda a legislatura</option>' + anosLeg(id).reverse().map(function (y) { return '<option value="' + y + '">' + y + '</option>'; }).join('');
+    $('#tm-quem').innerHTML = '';
+  }
+  function antiga(id) {
+    var L = LEG.legs.filter(function (x) { return x.id === id; })[0].v, tds = anosLeg(id), sel = $('#at-ano').value, an = sel === 'leg' ? tds : [+sel];
+    $('#at-ano-rot').textContent = sel === 'leg' ? id.replace('-', ' a ') : sel; $('#at-clique').hidden = true; $('#at-det').innerHTML = '';
+    var cs = [['IND', 'Indicações'], ['RI', 'Requerimentos de informação'], ['PL', 'Projetos de lei'], ['LEI', 'Leis publicadas'], ['DEC', 'Outros decretos legislativos <small>(publicados)</small>'], ['TIT', 'Títulos de cidadão <small>(concedidos)</small>'], ['APL', 'Votos de aplauso <small>(e congratulação)</small>'], ['PES', 'Votos de pesar']];
+    var parcial = {}; cs.forEach(function (c) { var n = an.filter(function (y) { return y >= desde(c[0]); }).length; parcial[c[0]] = !n ? 'nd' : n < an.length || (desde(c[0]) === 2023 && an.indexOf(2023) >= 0) ? '*' : ''; });
+    cs = cs.filter(function (c) { return parcial[c[0]] !== 'nd'; }).concat(cs.filter(function (c) { return parcial[c[0]] === 'nd'; }));
+    function som(n, k) { return an.reduce(function (t, y) { return t + (((L[n][k] || [])[y - tds[0]]) || 0); }, 0); }
+    var N = Object.keys(L).map(function (n) { var o = { n: n, t: 0 }; cs.forEach(function (c) { o[c[0]] = som(n, c[0]); o.t += o[c[0]]; }); o.RIr = som(n, 'RIr'); o.o = o.IND + o.RI + o.PL; return o; }).filter(function (o) { return o.t; });
+    N.sort(function (a, b) { return (b.o - a.o) || (b.LEI - a.LEI) || (b.t - a.t) || a.n.localeCompare(b.n); });
+    $('#at-tab').innerHTML = '<thead><tr><th>Vereador</th>' + cs.map(function (c) { return '<th>' + c[1] + (parcial[c[0]] === '*' ? ' *' : '') + '</th>'; }).join('') + '</tr></thead><tbody>' + N.map(function (o) {
+      return '<tr><th class="nv">' + esc(o.n) + '</th>' + cs.map(function (c) { return '<td>' + (parcial[c[0]] === 'nd' ? ND : o[c[0]] + (c[0] === 'RI' && o.RIr ? ' <small>(' + o.RIr + ' com resposta)</small>' : '')) + '</td>'; }).join('') + '</tr>';
+    }).join('') + '</tbody>';
+    var av = [];
+    if (parcial.IND === 'nd') av.push('<b>Não disp.</b> = não disponibilizado. O sistema da Câmara não traz indicações, requerimentos, projetos de lei e votos de aplauso anteriores a outubro de 2023' + (parcial.PES === 'nd' ? ', nem votos de pesar anteriores a 2005' : '') + '. Não dá para contar: <b>não significa zero</b>.');
+    else if (parcial.IND === '*') av.push('<b>* Período incompleto.</b> Indicações, requerimentos, projetos de lei e votos de aplauso só aparecem no sistema da Câmara a partir de outubro e novembro de 2023. Não compare com um ano inteiro.');
+    if (an.indexOf(2023) >= 0) av.push('Em 2023, 67 documentos foram registrados em nome de uma servidora que fazia o protocolo, entre respostas da Prefeitura, pedidos de terceiros e projetos. Como o vereador autor não consta no campo oficial, eles não entram na contagem. As respostas aos requerimentos de 2023 também não puderam ser ligadas às perguntas.');
+    if (an.indexOf(2005) >= 0) av.push('Votos de pesar de 2005: só 2 no sistema, o que indica que o registro estava no começo.');
+    if (an.indexOf(2014) >= 0) av.push('Um dos 21 decretos legislativos de 2014 não abriu no site da Câmara e ficou fora da conta.');
+    av.push('Aparecem só vereadores com ao menos um documento registrado em seu nome no período. A lista <b>não é a composição oficial</b> da Câmara. Lei ou decreto conta no ano da publicação e pode ter sido proposto na legislatura anterior. Os nomes estão como a Câmara registrou.');
+    $('#at-aviso').innerHTML = av.map(function (x) { return '<p class="nota-mini">' + x + '</p>'; }).join('');
+    $('#cj').hidden = true;
+    var tem = an.filter(function (y) { return LEG.temas[y]; }); $('#tm-box').hidden = !tem.length; $('#tm-ri-box').hidden = true;
+    $('#tm-nd').innerHTML = tem.length ? 'Nesta legislatura, só os temas das indicações, a partir de outubro de 2023.' : '<b>Não disponibilizado:</b> as indicações deste período não estão no sistema da Câmara.';
+    if (tem.length) {
+      var tv = $('#tm-quem'), era = tv.value, nomes = {}; tem.forEach(function (y) { Object.keys(LEG.temas[y]).forEach(function (n) { if (n !== 'T') nomes[n] = 1; }); });
+      tv.innerHTML = '<option value="T">Todos os vereadores</option>' + Object.keys(nomes).sort(function (a, b) { return a.localeCompare(b); }).map(function (n) { return '<option>' + esc(n) + '</option>'; }).join('');
+      if (nomes[era]) tv.value = era; temasAnt(tem);
+    }
+  }
+  function temasAnt(tem) {
+    var q = $('#tm-quem').value || 'T';
+    var v = AT.temas.ind.nomes.map(function (_, i) { return tem.reduce(function (t, y) { return t + ((LEG.temas[y][q] || [])[i] || 0); }, 0); });
+    $('#tm-ind').innerHTML = graTema(AT.temas.ind.nomes, v, { max: 6, um: 'indicação', varios: 'indicações', zero: 'Nenhuma indicação no período.' });
+    $('#tm-rot').textContent = (q === 'T' ? 'todos os vereadores' : q) + ', ' + tem.join(' e ');
   }
   // ===== Assinados em conjunto =====
   function conjunto(anos) {
@@ -297,6 +344,7 @@
     return '<p class="nota-mini"><b>' + tot + '</b> ' + (tot === 1 ? o.um : o.varios) + ' no período.</p>' + pizza(it, 12, function (n) { return n; }) + (sd ? '<p class="nota-mini">Em ' + sd + ', o resumo publicado não diz o assunto (“na forma que menciona”). Estão em “Outros temas”.</p>' : '');
   }
   function temas() {
+    if ($('#at-leg').value !== '2025-2028') { var s0 = $('#at-ano').value; temasAnt(['2023', '2024'].filter(function (y) { return s0 === 'leg' || s0 === y; })); return; }
     var T = AT.temas, sel = $('#at-ano').value, anos = sel === 'ambos' ? ['2025', '2026'] : [sel], q = $('#tm-quem').value || 'T';
     var a = T.ind.nomes.map(function (_, i) { return anos.reduce(function (t, y) { return t + ((T.ind.v[y][q] || [])[i] || 0); }, 0); });
     var b = T.ri.map(function () { return 0; });
@@ -337,13 +385,16 @@
     }).join('') || '<p class="nota-mini">Nenhum requerimento encontrado.</p>';
     var b = $('#ri-mais'); b.hidden = L.length <= RIM; b.textContent = 'Ver mais (' + (L.length - RIM) + ')';
   }
-  fetch('dados/camara-atividade.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+  Promise.all([fetch('dados/camara-atividade.json?' + Date.now()).then(function (r) { return r.json(); }), fetch('dados/camara-legislaturas.json?' + Date.now()).then(function (r) { return r.json(); }).catch(function () { return null; })]).then(function (dd) {
+    var d = dd[0]; LEG = dd[1];
     AT = d;
     AT.ri.sort(function (x, y) { return x.data < y.data ? 1 : x.data > y.data ? -1 : y.n - x.n; });
     $('#at-data').textContent = dt(d.atualizado);
     $('#at-exec').textContent = d.executivo.pl_2025_2026 + ' projetos de lei em 2025 e 2026, ' + d.executivo.pl_aprovados + ' aprovados';
     var ids = {}; d.ri.forEach(function (x) { x.au.forEach(function (a) { if (a <= 13) ids[a] = 1; }); });
     $('#ri-autor').innerHTML += Object.keys(ids).sort(function (a, b) { return d.autores[a].localeCompare(d.autores[b]); }).map(function (a) { return '<option value="' + a + '">' + esc(d.autores[a]) + '</option>'; }).join('');
+    $('#at-leg').innerHTML = '<option value="2025-2028">2025 a 2028 (atual)</option>' + (LEG ? LEG.legs.map(function (x) { return '<option value="' + x.id + '">' + x.id.replace('-', ' a ') + '</option>'; }).join('') : '');
+    $('#at-leg').onchange = function () { optAnos(); atividade(); }; optAnos();
     $('#at-ano').onchange = atividade; $('#tm-quem').onchange = temas; atividade();
     ['#ri-autor', '#ri-ano', '#ri-sit'].forEach(function (s) { $(s).onchange = function () { RIM = 20; reqs(); }; });
     $('#ri-busca').oninput = function () { RIM = 20; reqs(); };

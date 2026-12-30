@@ -154,9 +154,10 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </section>
 <section class="wrap sec" aria-labelledby="t-ativ" id="atividade">
 <h2 id="t-ativ">O que cada vereador apresentou</h2>
-<p class="sub">Proposições protocoladas na Câmara em <span id="at-ano-rot">2026</span>, por autor, segundo o sistema de processo legislativo da Câmara (Sem Papel). Clique no nome para ver os projetos de lei e os requerimentos de informação, com o andamento de cada um.</p>
-<div class="filtros"><label>Ano<select id="at-ano"><option value="2026">2026</option><option value="2025">2025</option><option value="ambos">2025 e 2026</option></select></label></div>
+<p class="sub">Proposições protocoladas na Câmara em <span id="at-ano-rot">2026</span>, por autor, segundo o sistema de processo legislativo da Câmara (Sem Papel). <span id="at-clique">Clique no nome para ver os projetos de lei e os requerimentos de informação, com o andamento de cada um.</span></p>
+<div class="filtros"><label>Legislatura<select id="at-leg"><option value="2025-2028">2025 a 2028 (atual)</option></select></label><label>Ano<select id="at-ano"><option value="2026">2026</option></select></label></div>
 <div class="tab-wrap"><table class="tab-ativ" id="at-tab"></table></div>
+<div id="at-aviso"></div>
 <div id="at-det"></div>
 <div class="box" id="cj" style="margin:16px 0 28px">
 <style>#cj-tab th,#cj-tab td{white-space:normal;padding-left:6px;padding-right:6px}</style>
@@ -167,14 +168,19 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p class="nota-mini"><b>Observação:</b> os dados são os oficiais, do sistema de processo legislativo da Câmara (Sem Papel), e a contagem segue os autores registrados em cada documento. Conta como conjunto o que tem dois ou mais vereadores, ou a bancada, como autores. Se um vereador ajudou, apoiou ou votou a favor sem constar como autor, isso não aparece no registro e, por isso, não entra aqui. Na tabela acima, cada documento conjunto conta para todos os que assinaram. Consulta em 29/12/2026.</p>
 </div>
 <h3 class="h3-painel" id="temas">O que eles pedem</h3>
-<p>Os temas das indicações e dos requerimentos de informação: <b id="tm-rot"></b>. Escolha um vereador na lista ou clique no nome dele na tabela.</p>
+<style>@media(max-width:640px){#at-tab tbody th.nv{border-radius:0!important;white-space:normal;min-width:120px;max-width:150px}}.nd{color:#777;font-size:.85em;white-space:nowrap}</style>
+<p class="nota-mini" id="tm-nd"></p>
+<div id="tm-box">
+<p>Os temas das indicações e dos requerimentos de informação: <b id="tm-rot"></b>. Escolha um vereador na lista.</p>
 <div class="filtros"><label>Vereador<select id="tm-quem"></select></label></div>
-<div class="duo-mini"><div class="box"><h4>Indicações: pedidos à Prefeitura</h4><div id="tm-ind"></div></div><div class="box"><h4>Requerimentos de informação: perguntas à Prefeitura</h4><div id="tm-ri"></div></div></div>
+<div class="duo-mini"><div class="box"><h4>Indicações: pedidos à Prefeitura</h4><div id="tm-ind"></div></div><div class="box" id="tm-ri-box"><h4>Requerimentos de informação: perguntas à Prefeitura</h4><div id="tm-ri"></div></div></div>
 <p class="nota-mini">Classificação feita pelo Observatório a partir do resumo que a Câmara publica de cada documento, um tema por documento: quando há mais de um pedido, vale o tipo de serviço principal. É uma leitura aproximada. Consulta em 29/12/2026.</p>
+</div>
 <div class="box nota-box">
 <p><b>Como ler:</b> <b>indicação</b> é um pedido do vereador à Prefeitura (um conserto, uma limpeza, uma obra). <b>Requerimento de informação</b> é uma pergunta oficial à Prefeitura, que tem de responder. <b>Projeto de lei</b> é proposta de nova lei. <b>Decreto legislativo</b> é a decisão da Câmara que não passa pelo prefeito; a coluna “outros” traz os projetos de medalhas, diplomas e demais assuntos, sem os títulos de cidadão. <b>Título de cidadão cruzeirense</b> é a homenagem a quem não nasceu na cidade; aqui contam só os já concedidos. <b>Voto de aplauso ou de congratulação</b> é um elogio, a pessoa ou entidade, levado a votação em plenário. <b>Voto de pesar</b> é homenagem a quem morreu.</p>
 <p><b>Voto de aplauso é requerimento?</b> Na Câmara, sim: o Regimento Interno trata os votos de aplauso como requerimento de plenário. Aqui eles ficam em coluna separada, para não se confundirem com pergunta à Prefeitura. Dos 530 requerimentos de plenário de 2025 e 2026, <b>376 são votos de aplauso ou de congratulação</b>. Os outros 154, como pedidos a órgãos de fora e moções, não estão na tabela.</p>
 <p class="nota-mini">Quantidade não mede qualidade: uma indicação de capina e um projeto de lei contam igual aqui. Projetos assinados por vários vereadores aparecem para cada um. Projetos da Prefeitura: <span id="at-exec"></span>. Fonte: Sem Papel da Câmara, consultado em <span id="at-data"></span>; esta parte é atualizada manualmente. Títulos e votos de aplauso: consulta em 29/12/2026; pedidos protocolados mais de uma vez contam cada vez.</p>
+<p class="nota-mini"><b>Legislaturas anteriores:</b> dados do Sem Papel e da legislação on-line da Câmara, consulta em 30/12/2026, só com o que a Câmara disponibiliza. “Leis publicadas” segue o ano da lei e o autor registrado nela, por isso pode diferir de “projetos aprovados”, que segue o ano do projeto. É a coluna que permite comparar todas as legislaturas. Há autoria de vereador registrada em leis desde 1973.</p>
 </div>
 </section>
 
