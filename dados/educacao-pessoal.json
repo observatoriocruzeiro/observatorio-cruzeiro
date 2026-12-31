@@ -1,8 +1,8 @@
 {
  "competencia": "12/2026",
  "fonte": "Portal da Transparência da Prefeitura — Recursos Humanos, servidores ativos",
- "total": 952,
- "temporarios": 18,
+ "total": 951,
+ "temporarios": 17,
  "tipos": [
   {
    "nome": "Professores efetivos",
@@ -71,16 +71,16 @@
    "total": 12
   },
   {
-   "nome": "Professores temporários (contrato)",
-   "efetivos": 0,
-   "temporarios": 10,
-   "total": 10
-  },
-  {
    "nome": "Motoristas",
    "efetivos": 10,
    "temporarios": 0,
    "total": 10
+  },
+  {
+   "nome": "Professores temporários (contrato)",
+   "efetivos": 0,
+   "temporarios": 9,
+   "total": 9
   }
  ],
  "escolas": [
@@ -495,12 +495,11 @@
   },
   {
    "nome": "JOAO BASTOS SOARES ESCOLA MUNICIPAL",
-   "total": 9,
-   "temporarios": 1,
+   "total": 8,
+   "temporarios": 0,
    "tipos": {
     "Professores substitutos (concursados)": 3,
     "Professores efetivos": 4,
-    "Professores temporários (contrato)": 1,
     "Técnicos em Desenvolvimento Escolar (TDE)": 1
    }
   },
@@ -666,8 +665,8 @@
    "cargo": "PROFESSOR PEB I - TEMPORARIO",
    "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
-   "temporarios": 10,
-   "total": 10
+   "temporarios": 9,
+   "total": 9
   },
   {
    "cargo": "TECNICO EM DESENVOLVIMENTO ESCOLAR-TEMP",
