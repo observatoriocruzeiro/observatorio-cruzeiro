@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "categorias": [
   [
    "combustivel",
@@ -4995,36 +4995,12 @@
    "placas": [
     "EWW-0921"
    ],
-   "mencoes": 10,
-   "valor": 27712.76,
+   "mencoes": 8,
+   "valor": 20902.32,
    "de": "2019-04",
    "ate": "2026-09",
    "samu": false,
    "trecho": "QUISIÇÃO DE PÉÇAS PARA MANUTENÇÃO DO VEICULO EWW 0921 - AMBULANCIA"
-  },
-  {
-   "chave": "STN8B46",
-   "placas": [
-    "STN8B46"
-   ],
-   "mencoes": 18,
-   "valor": 43912.89,
-   "de": "2025-01",
-   "ate": "2026-08",
-   "samu": true,
-   "trecho": "PARA MANUTENÇÃO DO VEÍCULO AMBULÂNCIA MASTER STN 8B46 - SAMU"
-  },
-  {
-   "chave": "EBE9A46",
-   "placas": [
-    "EBE-9046"
-   ],
-   "mencoes": 7,
-   "valor": 24875.65,
-   "de": "2019-05",
-   "ate": "2026-08",
-   "samu": false,
-   "trecho": "ICIPAL DE CRUZEIRO - PARA VEÍCULO AMBULÂNCIA EBE 9046"
   },
   {
    "chave": "UDG4J92",
@@ -5037,6 +5013,30 @@
    "ate": "2026-08",
    "samu": false,
    "trecho": "USÃO DO VEICULO VAN MASTER ALTER L1A - PLACA UDG 4J92 - CHASSIS 93YF62S05TJ428968 - AMBULANCIA - CONFORME PARECE"
+  },
+  {
+   "chave": "STN8B46",
+   "placas": [
+    "STN8B46"
+   ],
+   "mencoes": 8,
+   "valor": 27146.79,
+   "de": "2025-01",
+   "ate": "2026-08",
+   "samu": true,
+   "trecho": "PREFEITURA MUNICIPAL DE CRUZEIRO. AMBULÂNCIA STN-8B46"
+  },
+  {
+   "chave": "EBE9A46",
+   "placas": [
+    "EBE-9046"
+   ],
+   "mencoes": 7,
+   "valor": 24875.65,
+   "de": "2019-05",
+   "ate": "2026-08",
+   "samu": false,
+   "trecho": "ICIPAL DE CRUZEIRO - PARA VEÍCULO AMBULÂNCIA EBE 9046"
   },
   {
    "chave": "EUQ1G91",

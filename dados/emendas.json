@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "fonte": "Arquivos de receitas, despesas e restos a pagar que a Prefeitura de Cruzeiro entrega ao TCE-SP (Audesp).",
  "emendas": [
   {
-   "id": "e61",
+   "id": "e46",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -25,7 +25,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e62",
+   "id": "e47",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -47,7 +47,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e63",
+   "id": "e48",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -69,7 +69,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e45",
+   "id": "e30",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.32",
@@ -91,7 +91,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e46",
+   "id": "e31",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.33",
@@ -113,7 +113,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e47",
+   "id": "e32",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.34",
@@ -135,7 +135,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e48",
+   "id": "e33",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.35",
@@ -157,7 +157,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e49",
+   "id": "e34",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -179,7 +179,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e50",
+   "id": "e35",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -201,7 +201,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e51",
+   "id": "e36",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.07",
@@ -223,7 +223,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e52",
+   "id": "e37",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.08",
@@ -245,7 +245,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e53",
+   "id": "e38",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.03",
@@ -268,7 +268,7 @@
    "coletiva": true
   },
   {
-   "id": "e54",
+   "id": "e39",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.04",
@@ -291,7 +291,7 @@
    "coletiva": true
   },
   {
-   "id": "e55",
+   "id": "e40",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.05",
@@ -314,7 +314,7 @@
    "coletiva": true
   },
   {
-   "id": "e56",
+   "id": "e41",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.06",
@@ -337,7 +337,7 @@
    "coletiva": true
   },
   {
-   "id": "e57",
+   "id": "e42",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.07",
@@ -360,7 +360,7 @@
    "coletiva": true
   },
   {
-   "id": "e58",
+   "id": "e43",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.03",
@@ -383,7 +383,7 @@
    "coletiva": true
   },
   {
-   "id": "e59",
+   "id": "e44",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.04",
@@ -406,7 +406,7 @@
    "coletiva": true
   },
   {
-   "id": "e60",
+   "id": "e45",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.05",
@@ -429,7 +429,7 @@
    "coletiva": true
   },
   {
-   "id": "e38",
+   "id": "e23",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -451,7 +451,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e39",
+   "id": "e24",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -473,7 +473,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e40",
+   "id": "e25",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -495,7 +495,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e41",
+   "id": "e26",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -517,7 +517,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e42",
+   "id": "e27",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -539,7 +539,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e43",
+   "id": "e28",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -561,7 +561,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e44",
+   "id": "e29",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -583,7 +583,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e36",
+   "id": "e21",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.29",
@@ -605,7 +605,119 @@
    "gasto_pago": 0
   },
   {
-   "id": "e28",
+   "id": "e14",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.26",
+   "descricao": "Emenda Parlamentar nº 202544610004 - Ricardo Salles - FNAS - CUSTEIO",
+   "numero": "202544610004",
+   "autor": "Ricardo Salles",
+   "destino": "FNAS",
+   "natureza": "Custeio",
+   "recebido": 600000.0,
+   "rendimentos": 230.78,
+   "recebimentos": [
+    {
+     "mes": "2025-12",
+     "valor": 600000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-12",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e15",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.27",
+   "descricao": "Emenda Parlamentar nº 202537300002 - Miguel Lombardi - FNAS - CUSTEIO",
+   "numero": "202537300002",
+   "autor": "Miguel Lombardi",
+   "destino": "FNAS",
+   "natureza": "Custeio",
+   "recebido": 100000.0,
+   "rendimentos": 61.55,
+   "recebimentos": [
+    {
+     "mes": "2025-12",
+     "valor": 100000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-12",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e18",
+   "esfera": "federal",
+   "tipo": "Individual — transferência especial (Pix)",
+   "codigo_aplicacao": "802.02",
+   "descricao": "Transferência Especial da União - 202541550001-KIM KATAGUIRI",
+   "numero": "202541550001",
+   "autor": "Kim Kataguiri",
+   "destino": null,
+   "natureza": null,
+   "recebido": 495000.0,
+   "rendimentos": 3715.33,
+   "recebimentos": [
+    {
+     "mes": "2025-12",
+     "valor": 495000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-12",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e19",
+   "esfera": "federal",
+   "tipo": "Bancada",
+   "codigo_aplicacao": "900.01",
+   "descricao": "Emenda Parlamentar - Proposta nº 36000702484202500 - COMISSÃO DA SAÚDE - FNS - CUSTEIO",
+   "numero": "36000702484202500",
+   "autor": "Comissão de Saúde (emenda coletiva)",
+   "destino": "FNS",
+   "natureza": "Custeio",
+   "recebido": 2000000.0,
+   "rendimentos": 64.07,
+   "recebimentos": [
+    {
+     "mes": "2025-12",
+     "valor": 2000000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-12",
+   "gasto_pago": 0,
+   "coletiva": true
+  },
+  {
+   "id": "e20",
+   "esfera": "federal",
+   "tipo": "Bancada",
+   "codigo_aplicacao": "900.02",
+   "descricao": "Emenda Parlamentar - Proposta nº 36000710552202500 - COMISSÃO DA SAÚDE - FNS - CUSTEIO",
+   "numero": "36000710552202500",
+   "autor": "Comissão de Saúde (emenda coletiva)",
+   "destino": "FNS",
+   "natureza": "Custeio",
+   "recebido": 300000.0,
+   "rendimentos": 11.54,
+   "recebimentos": [
+    {
+     "mes": "2025-12",
+     "valor": 300000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-12",
+   "gasto_pago": 0,
+   "coletiva": true
+  },
+  {
+   "id": "e49",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.26",
@@ -627,7 +739,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e29",
+   "id": "e50",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.27",
@@ -649,7 +761,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e30",
+   "id": "e51",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.28",
@@ -671,119 +783,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e31",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.26",
-   "descricao": "Emenda Parlamentar nº 202544610004 - Ricardo Salles - FNAS - CUSTEIO",
-   "numero": "202544610004",
-   "autor": "Ricardo Salles",
-   "destino": "FNAS",
-   "natureza": "Custeio",
-   "recebido": 600000.0,
-   "rendimentos": 2818.16,
-   "recebimentos": [
-    {
-     "mes": "2025-12",
-     "valor": 600000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e32",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.27",
-   "descricao": "Emenda Parlamentar nº 202537300002 - Miguel Lombardi - FNAS - CUSTEIO",
-   "numero": "202537300002",
-   "autor": "Miguel Lombardi",
-   "destino": "FNAS",
-   "natureza": "Custeio",
-   "recebido": 100000.0,
-   "rendimentos": 751.57,
-   "recebimentos": [
-    {
-     "mes": "2025-12",
-     "valor": 100000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e33",
-   "esfera": "federal",
-   "tipo": "Individual — transferência especial (Pix)",
-   "codigo_aplicacao": "802.02",
-   "descricao": "Transferência Especial da União - 202541550001-KIM KATAGUIRI",
-   "numero": "202541550001",
-   "autor": "Kim Kataguiri",
-   "destino": null,
-   "natureza": null,
-   "recebido": 495000.0,
-   "rendimentos": 5534.46,
-   "recebimentos": [
-    {
-     "mes": "2025-12",
-     "valor": 495000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e34",
-   "esfera": "federal",
-   "tipo": "Bancada",
-   "codigo_aplicacao": "900.01",
-   "descricao": "Emenda Parlamentar - Proposta nº 36000702484202500 - COMISSÃO DA SAÚDE - FNS - CUSTEIO",
-   "numero": "36000702484202500",
-   "autor": "Comissão de Saúde (emenda coletiva)",
-   "destino": "FNS",
-   "natureza": "Custeio",
-   "recebido": 2000000.0,
-   "rendimentos": 1782.41,
-   "recebimentos": [
-    {
-     "mes": "2025-12",
-     "valor": 2000000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0,
-   "coletiva": true
-  },
-  {
-   "id": "e35",
-   "esfera": "federal",
-   "tipo": "Bancada",
-   "codigo_aplicacao": "900.02",
-   "descricao": "Emenda Parlamentar - Proposta nº 36000710552202500 - COMISSÃO DA SAÚDE - FNS - CUSTEIO",
-   "numero": "36000710552202500",
-   "autor": "Comissão de Saúde (emenda coletiva)",
-   "destino": "FNS",
-   "natureza": "Custeio",
-   "recebido": 300000.0,
-   "rendimentos": 140.91,
-   "recebimentos": [
-    {
-     "mes": "2025-12",
-     "valor": 300000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0,
-   "coletiva": true
-  },
-  {
-   "id": "e27",
+   "id": "e17",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.01",
@@ -793,7 +793,7 @@
    "destino": null,
    "natureza": null,
    "recebido": 831600.0,
-   "rendimentos": 22636.19,
+   "rendimentos": 16907.81,
    "recebimentos": [
     {
      "mes": "2025-11",
@@ -805,7 +805,73 @@
    "gasto_pago": 0
   },
   {
-   "id": "e19",
+   "id": "e10",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.22",
+   "descricao": "Emenda Parlamentar - Proposta nº 36000666492202500 - MIGUEL LOMBARDI - FNS - CUSTEIO",
+   "numero": "36000666492202500",
+   "autor": "Miguel Lombardi",
+   "destino": "FNS",
+   "natureza": "Custeio",
+   "recebido": 200000.0,
+   "rendimentos": 46.75,
+   "recebimentos": [
+    {
+     "mes": "2025-10",
+     "valor": 200000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-10",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e13",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.25",
+   "descricao": "Emenda Parlamentar nº 202544440009 - Paulo Alexandre Barbosa - FNAS - CUSTEIO",
+   "numero": "202544440009",
+   "autor": "Paulo Alexandre Barbosa",
+   "destino": "FNAS",
+   "natureza": "Custeio",
+   "recebido": 200000.0,
+   "rendimentos": 395.95,
+   "recebimentos": [
+    {
+     "mes": "2025-10",
+     "valor": 200000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-10",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e16",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.28",
+   "descricao": "Emenda Parlamentar nº 202537170021 - Márcio Alvino - FNAS - CUSTEIO",
+   "numero": "202537170021",
+   "autor": "Márcio Alvino",
+   "destino": "FNAS",
+   "natureza": "Custeio",
+   "recebido": 100000.0,
+   "rendimentos": 205.67,
+   "recebimentos": [
+    {
+     "mes": "2025-10",
+     "valor": 100000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2025-10",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e52",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.21",
@@ -827,7 +893,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e20",
+   "id": "e53",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.22",
@@ -849,7 +915,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e21",
+   "id": "e54",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.23",
@@ -871,7 +937,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e22",
+   "id": "e55",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.24",
@@ -893,7 +959,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e23",
+   "id": "e56",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.25",
@@ -915,73 +981,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e24",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.22",
-   "descricao": "Emenda Parlamentar - Proposta nº 36000666492202500 - MIGUEL LOMBARDI - FNS - CUSTEIO",
-   "numero": "36000666492202500",
-   "autor": "Miguel Lombardi",
-   "destino": "FNS",
-   "natureza": "Custeio",
-   "recebido": 200000.0,
-   "rendimentos": 570.91,
-   "recebimentos": [
-    {
-     "mes": "2025-10",
-     "valor": 200000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-10",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e25",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.25",
-   "descricao": "Emenda Parlamentar nº 202544440009 - Paulo Alexandre Barbosa - FNAS - CUSTEIO",
-   "numero": "202544440009",
-   "autor": "Paulo Alexandre Barbosa",
-   "destino": "FNAS",
-   "natureza": "Custeio",
-   "recebido": 200000.0,
-   "rendimentos": 4834.97,
-   "recebimentos": [
-    {
-     "mes": "2025-10",
-     "valor": 200000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-10",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e26",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.28",
-   "descricao": "Emenda Parlamentar nº 202537170021 - Márcio Alvino - FNAS - CUSTEIO",
-   "numero": "202537170021",
-   "autor": "Márcio Alvino",
-   "destino": "FNAS",
-   "natureza": "Custeio",
-   "recebido": 100000.0,
-   "rendimentos": 2511.54,
-   "recebimentos": [
-    {
-     "mes": "2025-10",
-     "valor": 100000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2025-10",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e18",
+   "id": "e12",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.24",
@@ -991,7 +991,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 240.56,
+   "rendimentos": 19.7,
    "recebimentos": [
     {
      "mes": "2025-09",
@@ -1003,7 +1003,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e15",
+   "id": "e8",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.20",
@@ -1013,7 +1013,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 300000.0,
-   "rendimentos": 147.3,
+   "rendimentos": 12.07,
    "recebimentos": [
     {
      "mes": "2025-08",
@@ -1025,7 +1025,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e16",
+   "id": "e9",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.21",
@@ -1035,7 +1035,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 3000000.0,
-   "rendimentos": 7196.92,
+   "rendimentos": 7.51,
    "recebimentos": [
     {
      "mes": "2025-08",
@@ -1047,7 +1047,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e17",
+   "id": "e11",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -1057,7 +1057,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 1640.26,
+   "rendimentos": 111.84,
    "recebimentos": [
     {
      "mes": "2025-08",
@@ -1069,7 +1069,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e11",
+   "id": "e4",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.16",
@@ -1079,7 +1079,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 1345.31,
+   "rendimentos": 37.39,
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1091,7 +1091,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e12",
+   "id": "e5",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.17",
@@ -1101,7 +1101,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 441.12,
+   "rendimentos": 36.13,
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1113,7 +1113,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e13",
+   "id": "e6",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.18",
@@ -1123,7 +1123,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 1000000.0,
-   "rendimentos": 3424.05,
+   "rendimentos": 39.8,
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1135,7 +1135,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e14",
+   "id": "e7",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.19",
@@ -1145,7 +1145,7 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 300000.0,
-   "rendimentos": 1281.68,
+   "rendimentos": 51.61,
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1157,7 +1157,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e6",
+   "id": "e57",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.15",
@@ -1179,7 +1179,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e7",
+   "id": "e58",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.16",
@@ -1201,7 +1201,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e8",
+   "id": "e59",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.17",
@@ -1223,7 +1223,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e9",
+   "id": "e60",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.18",
@@ -1245,7 +1245,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e10",
+   "id": "e61",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.19",
@@ -1267,7 +1267,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e4",
+   "id": "e2",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.14",
@@ -1277,7 +1277,7 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 1000000.0,
-   "rendimentos": 952.43,
+   "rendimentos": 181.59,
    "recebimentos": [
     {
      "mes": "2024-12",
@@ -1289,7 +1289,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e5",
+   "id": "e3",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.15",
@@ -1299,7 +1299,7 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 760000.0,
-   "rendimentos": 10152.19,
+   "rendimentos": 4150.81,
    "recebimentos": [
     {
      "mes": "2024-12",
@@ -1340,7 +1340,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e64",
+   "id": "e62",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.13",
@@ -1362,7 +1362,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e3",
+   "id": "e1",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.10",
@@ -1372,7 +1372,7 @@
    "destino": null,
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 13183.05,
+   "rendimentos": 12923.78,
    "recebimentos": [
     {
      "mes": "2024-07",
@@ -1384,7 +1384,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e65",
+   "id": "e63",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.07",
@@ -1406,7 +1406,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e66",
+   "id": "e64",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.11",
@@ -1443,7 +1443,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e67",
+   "id": "e65",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.12",
@@ -1465,7 +1465,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e68",
+   "id": "e66",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.13",
@@ -1487,7 +1487,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e69",
+   "id": "e67",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.14",
@@ -1509,7 +1509,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e70",
+   "id": "e68",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.08",
@@ -1531,7 +1531,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e71",
+   "id": "e69",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.09",
@@ -1553,7 +1553,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e72",
+   "id": "e70",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.10",
@@ -1575,7 +1575,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e73",
+   "id": "e71",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.11",
@@ -1597,7 +1597,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e74",
+   "id": "e72",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.12",
@@ -1619,7 +1619,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e2",
+   "id": "e73",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.06",
@@ -1629,7 +1629,7 @@
    "destino": null,
    "natureza": null,
    "recebido": 250000.0,
-   "rendimentos": 5.78,
+   "rendimentos": 0.0,
    "recebimentos": [
     {
      "mes": "2024-04",
@@ -1641,7 +1641,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e75",
+   "id": "e74",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.05",
@@ -1663,7 +1663,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e76",
+   "id": "e75",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.09",
@@ -1700,7 +1700,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e77",
+   "id": "e76",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -1751,7 +1751,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e78",
+   "id": "e77",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.04",
@@ -1773,7 +1773,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e79",
+   "id": "e78",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.03",
@@ -1795,7 +1795,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e80",
+   "id": "e79",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.02",
@@ -1817,7 +1817,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e81",
+   "id": "e80",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.03",
@@ -1839,7 +1839,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e82",
+   "id": "e81",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.04",
@@ -2020,7 +2020,7 @@
    "gasto_pago": 1080114.91
   },
   {
-   "id": "e83",
+   "id": "e82",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.05",
@@ -2141,7 +2141,7 @@
    "gasto_pago": 459657.4
   },
   {
-   "id": "e1",
+   "id": "e83",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.01",
@@ -2151,7 +2151,7 @@
    "destino": null,
    "natureza": null,
    "recebido": 1140000.0,
-   "rendimentos": 3.38,
+   "rendimentos": 0.0,
    "recebimentos": [
     {
      "mes": "2023-06",

@@ -1350,10 +1350,29 @@
     "qtd": 5,
     "custo": 49719.08
    }
+  },
+  {
+   "competencia": "2026-12",
+   "agentes": {
+    "qtd": 13,
+    "custo": 151829.31
+   },
+   "efetivos": {
+    "qtd": 15,
+    "custo": 149172.11
+   },
+   "comissionados": {
+    "qtd": 23,
+    "custo": 133726.89
+   },
+   "aposentados": {
+    "qtd": 5,
+    "custo": 49719.08
+   }
   }
  ],
  "retrato": {
-  "competencia": "2026-11",
+  "competencia": "2026-12",
   "linhas": [
    {
     "cargo": "Vereador",
@@ -1366,18 +1385,18 @@
    {
     "cargo": "Chefe de Gabinete de Vereador",
     "tipo": "comissionados",
-    "qtd": 12,
+    "qtd": 11,
     "min": 5720.0,
     "max": 5720.0,
-    "total": 68640.0
+    "total": 62920.0
    },
    {
     "cargo": "Assessor Parlamentar",
     "tipo": "comissionados",
-    "qtd": 13,
+    "qtd": 10,
     "min": 5200.0,
     "max": 5200.0,
-    "total": 67600.0
+    "total": 52000.0
    },
    {
     "cargo": "APOSENTADO",
@@ -1396,28 +1415,12 @@
     "total": 21739.28
    },
    {
-    "cargo": "Diretor",
-    "tipo": "comissionados",
-    "qtd": 2,
-    "min": 9587.76,
-    "max": 10377.83,
-    "total": 19965.59
-   },
-   {
     "cargo": "Tecnico Contábil",
     "tipo": "efetivos",
     "qtd": 1,
     "min": 18745.71,
     "max": 18745.71,
     "total": 18745.71
-   },
-   {
-    "cargo": "Assessor da Presidência",
-    "tipo": "comissionados",
-    "qtd": 2,
-    "min": 7072.0,
-    "max": 8429.06,
-    "total": 15501.06
    },
    {
     "cargo": "Supervisor de Recursos Humanos",
@@ -1468,15 +1471,7 @@
     "total": 10623.14
    },
    {
-    "cargo": "Chefe de Gabinete da Presidência",
-    "tipo": "comissionados",
-    "qtd": 1,
-    "min": 10377.83,
-    "max": 10377.83,
-    "total": 10377.83
-   },
-   {
-    "cargo": "Diretor Financeiro",
+    "cargo": "Diretor",
     "tipo": "comissionados",
     "qtd": 1,
     "min": 10377.83,
@@ -1506,6 +1501,14 @@
     "min": 8506.25,
     "max": 8506.25,
     "total": 8506.25
+   },
+   {
+    "cargo": "Assessor da Presidência",
+    "tipo": "comissionados",
+    "qtd": 1,
+    "min": 8429.06,
+    "max": 8429.06,
+    "total": 8429.06
    },
    {
     "cargo": "Tecnico Legislativo III (Recepção Geral)",
@@ -1558,8 +1561,8 @@
     "custo": 149172.11
    },
    "comissionados": {
-    "qtd": 31,
-    "custo": 192462.31
+    "qtd": 23,
+    "custo": 133726.89
    },
    "aposentados": {
     "qtd": 5,

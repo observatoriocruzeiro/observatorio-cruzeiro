@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "fonte": "Portal da Transparência de Cruzeiro — RH › Estagiários",
  "orgaos": {
   "prefeitura": {
@@ -235,6 +235,10 @@
     {
      "mes": "2026-12",
      "total": 203
+    },
+    {
+     "mes": "2027-01",
+     "total": 0
     }
    ],
    "competencia": "2026-12",
@@ -542,6 +546,10 @@
     {
      "mes": "2026-12",
      "total": 28
+    },
+    {
+     "mes": "2027-01",
+     "total": 0
     }
    ],
    "competencia": "2026-12",

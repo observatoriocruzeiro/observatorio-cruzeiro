@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "fonte": "Portal da Transparência de Cruzeiro — Remunerações (Lei de Acesso à Informação)",
  "consulta": "https://pmcruzeiro.geosiap.net.br/pmcruzeiro/websis/portal_transparencia/financeiro/contas_publicas/index.php?consulta=../lei_acesso/lai_remuneracoes",
  "orgaos": {
   "prefeitura": {
-   "pessoas_na_folha": 3029,
+   "pessoas_na_folha": 2861,
    "agentes_politicos": [
     {
      "cargo": "Prefeito",
@@ -16,8 +16,8 @@
     }
    ],
    "comissionados": {
-    "qtd": 191,
-    "custo_mes": 900255.54,
+    "qtd": 192,
+    "custo_mes": 903952.57,
     "linhas": [
      {
       "funcao": "Chefe Gabinete",
@@ -86,10 +86,10 @@
      {
       "funcao": "Assessor de Secretário",
       "nivel": "CC-4",
-      "qtd": 77,
+      "qtd": 78,
       "min": 3697.03,
       "max": 3697.03,
-      "total": 284671.31
+      "total": 288368.34
      },
      {
       "funcao": "Assessor Informática",
@@ -102,51 +102,43 @@
     ]
    },
    "estagiarios": {
-    "qtd": 208,
-    "custo_mes": 238285.9,
+    "qtd": 203,
+    "custo_mes": 232862.87,
     "min": 657.34,
     "max": 1232.52
    },
-   "competencia": "2026-11"
+   "competencia": "2026-12"
   },
   "saae": {
-   "pessoas_na_folha": 156,
+   "pessoas_na_folha": 154,
    "agentes_politicos": [],
    "comissionados": {
     "qtd": 25,
-    "custo_mes": 147066.99,
+    "custo_mes": 121988.42,
     "linhas": [
      {
-      "funcao": "Diretor Serviço Público",
-      "nivel": "RC 01",
+      "funcao": "Assessor Comercial",
+      "nivel": "RC 02",
       "qtd": 1,
-      "min": 13765.08,
-      "max": 13765.08,
-      "total": 13765.08
+      "min": 9487.96,
+      "max": 9487.96,
+      "total": 9487.96
      },
      {
       "funcao": "Chefe de Gabinete",
       "nivel": "RC 01",
       "qtd": 1,
-      "min": 13626.58,
-      "max": 13626.58,
-      "total": 13626.58
+      "min": 8356.94,
+      "max": 8356.94,
+      "total": 8356.94
      },
      {
-      "funcao": "Diretor Presidente",
-      "nivel": "SUBSIDIO",
+      "funcao": "Diretor Serviço Público",
+      "nivel": "RC 01",
       "qtd": 1,
-      "min": 12384.12,
-      "max": 12384.12,
-      "total": 12384.12
-     },
-     {
-      "funcao": "Chefe de Seção Recursos Humanos",
-      "nivel": "RC 03",
-      "qtd": 1,
-      "min": 7750.61,
-      "max": 7750.61,
-      "total": 7750.61
+      "min": 8225.2,
+      "max": 8225.2,
+      "total": 8225.2
      },
      {
       "funcao": "Diretor Comercial",
@@ -157,36 +149,12 @@
       "total": 7382.93
      },
      {
-      "funcao": "Assessor do Diretor Presidente",
-      "nivel": "RC 02",
+      "funcao": "Diretor Presidente",
+      "nivel": "SUBSIDIO",
       "qtd": 1,
-      "min": 6230.98,
-      "max": 6230.98,
-      "total": 6230.98
-     },
-     {
-      "funcao": "Chefe de Seção Atendimento ao Cliente",
-      "nivel": "RC 03",
-      "qtd": 1,
-      "min": 5585.35,
-      "max": 5585.35,
-      "total": 5585.35
-     },
-     {
-      "funcao": "Chefe de Seção Transporte",
-      "nivel": "RC 03",
-      "qtd": 1,
-      "min": 5541.81,
-      "max": 5541.81,
-      "total": 5541.81
-     },
-     {
-      "funcao": "Chefe de Seção Coleta e Destinação",
-      "nivel": "RC 03",
-      "qtd": 1,
-      "min": 5416.85,
-      "max": 5416.85,
-      "total": 5416.85
+      "min": 6565.84,
+      "max": 6565.84,
+      "total": 6565.84
      },
      {
       "funcao": "Diretor Operacional",
@@ -205,6 +173,22 @@
       "total": 5082.99
      },
      {
+      "funcao": "Chefe de Seção G. da Tec. da Informação",
+      "nivel": "RC 03",
+      "qtd": 1,
+      "min": 5031.4,
+      "max": 5031.4,
+      "total": 5031.4
+     },
+     {
+      "funcao": "Chefe de Seção Recursos Humanos",
+      "nivel": "RC 03",
+      "qtd": 1,
+      "min": 5011.6,
+      "max": 5011.6,
+      "total": 5011.6
+     },
+     {
       "funcao": "Assessor da Dívida Ativa",
       "nivel": "RC 02",
       "qtd": 1,
@@ -213,28 +197,20 @@
       "total": 4978.72
      },
      {
-      "funcao": "Chefe de Seção G. da Tec. da Informação",
-      "nivel": "RC 03",
+      "funcao": "Assessor do Diretor Presidente",
+      "nivel": "RC 02",
       "qtd": 1,
-      "min": 4931.4,
-      "max": 4931.4,
-      "total": 4931.4
+      "min": 4978.72,
+      "max": 4978.72,
+      "total": 4978.72
      },
      {
       "funcao": "Chefe de Seção Água",
       "nivel": "RC 03",
       "qtd": 1,
-      "min": 4830.94,
-      "max": 4830.94,
-      "total": 4830.94
-     },
-     {
-      "funcao": "Chefe de Seção Esgoto",
-      "nivel": "RC 03",
-      "qtd": 1,
-      "min": 4691.95,
-      "max": 4691.95,
-      "total": 4691.95
+      "min": 4742.49,
+      "max": 4742.49,
+      "total": 4742.49
      },
      {
       "funcao": "Assessor Institucional",
@@ -245,22 +221,6 @@
       "total": 4546.87
      },
      {
-      "funcao": "Assessor Comercial",
-      "nivel": "RC 02",
-      "qtd": 1,
-      "min": 4483.32,
-      "max": 4483.32,
-      "total": 4483.32
-     },
-     {
-      "funcao": "Chefe de Seção Comunicação",
-      "nivel": "RC 03",
-      "qtd": 1,
-      "min": 4291.89,
-      "max": 4291.89,
-      "total": 4291.89
-     },
-     {
       "funcao": "Diretor Administrativo",
       "nivel": "RC 01",
       "qtd": 1,
@@ -269,15 +229,23 @@
       "total": 4245.71
      },
      {
-      "funcao": "Chefe de Seção Licitação e Contratos",
+      "funcao": "Chefe de Seção Atendimento ao Cliente",
       "nivel": "RC 03",
       "qtd": 1,
-      "min": 4191.88,
-      "max": 4191.88,
-      "total": 4191.88
+      "min": 3678.56,
+      "max": 3678.56,
+      "total": 3678.56
      },
      {
       "funcao": "Chefe de Seção Engenharia",
+      "nivel": "RC 03",
+      "qtd": 1,
+      "min": 3678.56,
+      "max": 3678.56,
+      "total": 3678.56
+     },
+     {
+      "funcao": "Chefe de Seção Esgoto",
       "nivel": "RC 03",
       "qtd": 1,
       "min": 3678.56,
@@ -301,6 +269,14 @@
       "total": 3655.21
      },
      {
+      "funcao": "Chefe de Seção Licitação e Contratos",
+      "nivel": "RC 03",
+      "qtd": 1,
+      "min": 3559.65,
+      "max": 3559.65,
+      "total": 3559.65
+     },
+     {
       "funcao": "Assessor Orçamentário",
       "nivel": "RC 02",
       "qtd": 1,
@@ -312,19 +288,43 @@
       "funcao": "Chefe de Seção Finanças",
       "nivel": "RC 03",
       "qtd": 1,
-      "min": 3383.95,
-      "max": 3383.95,
-      "total": 3383.95
+      "min": 3428.81,
+      "max": 3428.81,
+      "total": 3428.81
+     },
+     {
+      "funcao": "Chefe de Seção Comunicação",
+      "nivel": "RC 03",
+      "qtd": 1,
+      "min": 3177.16,
+      "max": 3177.16,
+      "total": 3177.16
+     },
+     {
+      "funcao": "Chefe de Seção Coleta e Destinação",
+      "nivel": "RC 03",
+      "qtd": 1,
+      "min": 3083.31,
+      "max": 3083.31,
+      "total": 3083.31
+     },
+     {
+      "funcao": "Chefe de Seção Transporte",
+      "nivel": "RC 03",
+      "qtd": 1,
+      "min": 3021.94,
+      "max": 3021.94,
+      "total": 3021.94
      }
     ]
    },
    "estagiarios": {
     "qtd": 28,
-    "custo_mes": 33195.6,
-    "min": 493.0,
-    "max": 1232.51
+    "custo_mes": 35004.27,
+    "min": 657.34,
+    "max": 2212.8
    },
-   "competencia": "2026-11"
+   "competencia": "2026-12"
   }
  }
 }
