@@ -1,8 +1,8 @@
 {
  "fonte": "Tesouro Nacional, CAUC (Serviço Auxiliar de Informações para Transferências Voluntárias)",
  "consulta": "https://cauc.tesouro.gov.br",
- "data_pesquisa": "2026-12-31",
- "coletado_em": "2027-01-01",
+ "data_pesquisa": "2027-01-01",
+ "coletado_em": "2027-01-02",
  "itens": [
   {
    "codigo": "1.1",
@@ -33,8 +33,8 @@
    "nome": "Empréstimos e financiamentos com a União",
    "grupo": "certidao",
    "situacao": "ok",
-   "validade": "2026-12-31",
-   "valor": "31/12/26"
+   "validade": "2027-01-01",
+   "valor": "01/01/27"
   },
   {
    "codigo": "1.5",
@@ -49,16 +49,16 @@
    "nome": "Prestação de contas de convênios (SIAFI)",
    "grupo": "contas",
    "situacao": "ok",
-   "validade": "2026-12-31",
-   "valor": "31/12/26"
+   "validade": "2027-01-01",
+   "valor": "01/01/27"
   },
   {
    "codigo": "2.1.2",
    "nome": "Prestação de contas de convênios (Transferegov)",
    "grupo": "contas",
    "situacao": "ok",
-   "validade": "2026-12-31",
-   "valor": "31/12/26"
+   "validade": "2027-01-01",
+   "valor": "01/01/27"
   },
   {
    "codigo": "3.1.1",
@@ -120,9 +120,9 @@
    "codigo": "3.4.1",
    "nome": "Matriz de saldos contábeis mensal",
    "grupo": "relatorios",
-   "situacao": "ok",
-   "validade": "2026-12-31",
-   "valor": "31/12/26"
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "!"
   },
   {
    "codigo": "3.4.2",
@@ -137,8 +137,8 @@
    "nome": "Cadastro da Dívida Pública",
    "grupo": "relatorios",
    "situacao": "ok",
-   "validade": "2026-12-31",
-   "valor": "31/12/26"
+   "validade": "2027-01-01",
+   "valor": "01/01/27"
   },
   {
    "codigo": "3.6",
@@ -168,9 +168,9 @@
    "codigo": "4.2",
    "nome": "Regularidade previdenciária",
    "grupo": "certidao",
-   "situacao": "ok",
-   "validade": "2027-02-25",
-   "valor": "25/02/27"
+   "situacao": "desabilitado",
+   "validade": null,
+   "valor": "Desabilitado"
   },
   {
    "codigo": "5.1",
@@ -184,9 +184,9 @@
    "codigo": "5.2",
    "nome": "Mínimo de 15% em saúde",
    "grupo": "limites",
-   "situacao": "ok",
-   "validade": "2026-12-31",
-   "valor": "31/12/26"
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "!"
   },
   {
    "codigo": "5.3",
@@ -230,6 +230,27 @@
   }
  ],
  "mudancas": [
+  {
+   "data": "2027-01-01",
+   "codigo": "5.2",
+   "nome": "Mínimo de 15% em saúde",
+   "de": "ok",
+   "para": "pendente"
+  },
+  {
+   "data": "2027-01-01",
+   "codigo": "4.2",
+   "nome": "Regularidade previdenciária",
+   "de": "ok",
+   "para": "desabilitado"
+  },
+  {
+   "data": "2027-01-01",
+   "codigo": "3.4.1",
+   "nome": "Matriz de saldos contábeis mensal",
+   "de": "ok",
+   "para": "pendente"
+  },
   {
    "data": "2026-12-29",
    "codigo": "3.7",
