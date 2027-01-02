@@ -50,6 +50,35 @@ MASCARAS = [
 DOC = re.compile(r"\d{3}\.?\d{3}\.?\d{3}-?\d{2}|\bRG\b\s*(?:n[ºo°.]*)?\s*[\d.xX-]+")
 
 
+# Erros de digitação nas ementas do portal. A ementa fica como está no portal;
+# a grafia correta vai num campo à parte ("grafia") e aparece como nota na página.
+GRAFIA = {
+    "GOMTUR": "COMTUR", "Municipat": "Municipal", "Municlpal": "Municipal", "Muncipal": "Municipal",
+    "Municiais": "Municipais", "Municípior": "Município", "Muniípio": "Município",
+    "ADMINISTRÇÃO": "ADMINISTRAÇÃO", "Alteraçãoo": "Alteração", "Concuro": "Concurso",
+    "DECDETO": "DECRETO", "DEZEMBERO": "DEZEMBRO", "Dectara": "Declara", "Dispôe": "Dispõe",
+    "Dispöes": "Dispõe", "dispöe": "dispõe", "Comissäo": "Comissão", "Convocaçäo": "Convocação",
+    "Repartiçöes": "Repartições", "alteraçäo": "alteração", "ISSON": "ISSQN", "lssQN": "ISSQN",
+    "SOBRB": "SOBRE", "aobre": "sobre", "sore": "sobre", "sobe": "sobre", "SUPENSÃO": "SUSPENSÃO",
+    "Txas": "Taxas", "Quallquer": "Qualquer", "atualizaçâo": "atualização", "calendárlo": "calendário",
+    "feverreiro": "fevereiro", "lgreja": "Igreja", "lndireta": "Indireta", "lnstitui": "Institui",
+    "oexercício": "o exercício", "pagamente": "pagamento", "peovidências": "providências",
+    "porrogação": "prorrogação", "providênias": "providências", "ptazo": "prazo",
+    "querentena": "quarentena", "regulamenteção": "regulamentação", "títutlo": "título",
+    "utilzada": "utilizada", "utlizado": "utilizado", "ãmbito": "âmbito", "Insdústria": "Indústria",
+}
+GRAFIA_RX = re.compile(r"(?<![\wÀ-ÿ])(" + "|".join(map(re.escape, GRAFIA)) + r")(?![\wÀ-ÿ])")
+
+
+def grafias(ementa):
+    vistos = []
+    for m in GRAFIA_RX.finditer(ementa or ""):
+        par = [m.group(1), GRAFIA[m.group(1)]]
+        if par not in vistos:
+            vistos.append(par)
+    return vistos
+
+
 def get(url, tent=3):
     err = None
     for _ in range(tent):
@@ -117,6 +146,9 @@ def main(limite_anexos=None):
              "ementa": mascara(ementa_orig), "temas": tema(ementa_orig)}
         if nota:
             d["nota"] = nota
+        g = grafias(d["ementa"])
+        if g:
+            d["grafia"] = g
         old = antigo.get((numero, data))
         if old and "anexos" in old:
             d["anexos"] = old["anexos"]

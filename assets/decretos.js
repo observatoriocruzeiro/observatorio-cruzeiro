@@ -29,7 +29,7 @@
       if (a && String(d.ano) !== a) return false;
       if (!q) return true;
       if (casaNumero(q, d)) return true;
-      var txt = norm(d.ementa + ' ' + d.numero + ' ' + d.temas.join(' '));
+      var txt = norm(d.ementa + ' ' + d.numero + ' ' + d.temas.join(' ') + ' ' + (d.grafia || []).map(function (g) { return g[1]; }).join(' '));
       return termos.every(function (w) { return txt.indexOf(w) >= 0; });
     });
   }
@@ -42,6 +42,7 @@
       return '<article class="dc-item"><div class="dc-topo"><b>Decreto nº ' + esc(d.numero) + '</b><span>' + esc(d.data || 'sem data') + '</span></div>' +
         '<p>' + esc(d.ementa || '(ementa não cadastrada no portal)') + '</p>' +
         (d.nota ? '<p class="dc-nota">Nota do Observatório: ' + esc(d.nota) + ' Usamos o ano do número.</p>' : '') +
+        (d.grafia ? '<p class="dc-nota">Nota do Observatório: erro de digitação na ementa do portal. ' + d.grafia.map(function (g) { return '\u201c' + esc(g[0]) + '\u201d: leia-se \u201c' + esc(g[1]) + '\u201d'; }).join('; ') + '. Mantivemos o texto do portal.</p>' : '') +
         '<div class="dc-pe">' + d.temas.map(function (x) { return '<span class="dc-tema">' + esc(x) + '</span>'; }).join('') +
         '<span class="dc-links">' + (p ? '<a href="' + esc(p) + '" target="_blank" rel="noopener">PDF</a>' : '<span class="dc-sem">sem PDF no portal</span>') +
         '<a href="' + esc(ficha(d)) + '" target="_blank" rel="noopener">Ficha no portal</a></span></div></article>';
